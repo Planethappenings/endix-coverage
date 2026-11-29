@@ -124,11 +124,13 @@ var FANS = [
   },
   {
     name: 'Cloudual', initials: 'CL', avatar: AV.cloud, meta: 'United States / 110K followers',
-    nums: [['29', 'RPG shorts'], ['236K', 'YouTube views on them'], ['5', 'Paid RPG and 40K shorts in 2026'], ['59K', 'Avg views per short, all platforms']],
-    quote: 'Co-op first: the RPGs you can play with friends, from Baldur\'s Gate 3 and Expedition 33 co-op mods to indie co-op RPGs before they blow up. Warhammer already trusted him with a paid short for Warhammer 40,000: Speed Freeks in May 2026.',
+    nums: [['29', 'RPG shorts'], ['2.76M', 'Best short, all platforms'], ['5', 'Paid RPG and 40K shorts in 2026'], ['59K', 'Avg views per short, all platforms']],
+    quote: 'Co-op first: the RPGs you can play with friends, from Baldur\'s Gate 3 and Expedition 33 co-op mods to indie co-op RPGs before they blow up. His Stage Fright short reached 2.76M views across four platforms, and Warhammer already trusted him with a paid short for Warhammer 40,000: Speed Freeks in May 2026.',
     games: [['Baldur\'s Gate 3', 3], ['Expedition 33', 2], ['Cyberpunk 2077', 2], ['Elden Ring', 2], ['Diablo', 2], ['Dune: Awakening', 1], ['Warhammer 40K', 1]],
     vids: [
-      { id: 'z24QRGXLwD0', t: 'Baldur\'s Gate 3\'s Act 2 Expansion Mod is Now Available', views: 31694, d: 'Sep 2026', short: true },
+      { id: 'UGZ7-Zio62Q', t: 'Overcooked\'s Creators Made a Co-Op Escape Room (Stage Fright)', views: 2755341, d: 'Sep 2026', short: true, all: [12295, 4478, 1894568, 844000] },
+      { id: 'z24QRGXLwD0', t: 'Baldur\'s Gate 3\'s Act 2 Expansion Mod is Now Available', views: 462074, d: 'Sep 2026', short: true, all: [31759, 4112, 98203, 328000] },
+      { id: 'pmZ4qw0orBk', t: '[Ad] This New Co-op Dungeon Crawler Might Beat Baldur\'s Gate 3', views: 316028, d: 'May 2026', short: true, all: [8746, 58400, 193882, 55000] },
       { id: '8di6gSZhVCc', t: '[Ad] This RPG Has a Villain in Your Basement, and It\'s Your Best Employee', views: 26808, d: 'Apr 2026', short: true },
       { id: '4a7MCEAQWnM', t: 'The Indie Co-Op RPG at 300,000 Wishlists Nobody\'s Talking About', views: 25593, d: 'Jun 2026', short: true },
       { id: 'MBhpLIle6B8', t: 'Cyberpunk 2077 Just Got Multiplayer From Modders (Kind Of)', views: 25193, d: 'Sep 2026', short: true },
@@ -138,10 +140,13 @@ var FANS = [
   },
   {
     name: 'Games Explorer', initials: 'GE', avatar: AV.exp, meta: 'Australia / 194K followers',
-    nums: [['29', 'RPG recommendation shorts'], ['349K', 'YouTube views on them'], ['80.5K', 'Best: a new pirate RPG'], ['59K', 'Avg views per short, all platforms']],
-    quote: 'Recommendation shorts that tell RPG fans what to play next: "Disco Elysium meets Groundhog Day", "Minecraft meets Skyrim", the game that inspired The Witcher. Built for the weeks before launch, when players decide what to wishlist.',
+    nums: [['29', 'RPG recommendation shorts'], ['349K', 'YouTube views on them'], ['3.02M', 'Best short, all platforms'], ['59K', 'Avg views per short, all platforms']],
+    quote: 'Recommendation shorts that tell players what to play next: "Disco Elysium meets Groundhog Day", "Minecraft meets Skyrim", the game that inspired The Witcher. His Mouse P.I. For Hire short reached 3.02M views across four platforms. Built for the weeks before launch, when players decide what to wishlist.',
     games: [['Indie RPGs', 14], ['The Elder Scrolls', 3], ['Expedition 33', 2], ['Gothic', 2], ['Kingdom Come', 2], ['Disco Elysium', 1], ['The Witcher', 1], ['Dune: Awakening', 1]],
     vids: [
+      { id: 'qVxnTAKPMdY', t: 'The Misunderstood 1930s Animated FPS (Mouse P.I. For Hire)', views: 3017437, d: 'Apr 2026', short: true, all: [397512, 2600000, 19604, 321] },
+      { id: 'B-xAkf0Oe0I', t: 'The First Multiplayer Story In A Singleplayer Game (Tides Of Tomorrow)', views: 781704, d: 'May 2026', short: true, all: [25335, 689700, 65469, 1200] },
+      { id: 'sBadvXucHXs', t: 'A Hardcore Survival Game Made By A Real Lieutenant! (Road To Vostok)', views: 448263, d: 'Mar 2026', short: true, all: [185615, 90800, 171607, 241] },
       { id: '_9Is1YQnRpA', t: 'NetEase Games Are Making A New Pirate RPG! (Sea Of Remnants)', views: 80464, d: 'Jun 2025', short: true },
       { id: 'UIv3BGLv9Ps', t: 'This Game Is Minecraft But As An RPG And In The Sky! (Everwind)', views: 33067, d: 'Aug 2025', short: true },
       { id: 'eX00Oz2DJr4', t: 'The Witcher Series Was Inspired By A Game That Was Never Finished', views: 31746, d: 'Apr 2026', short: true },
@@ -293,7 +298,7 @@ var BUDGET = [
 
 var METHOD = [
   'RPG and Warhammer history: each channel\'s full YouTube upload history, pulled on November 27, 2026. A video counts when its title names a Warhammer game or an RPG (Baldur\'s Gate 3, Diablo, Path of Exile, Elden Ring, Divinity, The Elder Scrolls, Gothic, Expedition 33 and others), or uses the word RPG. Videos that only name a game in their tags are left out, and so are a few title matches that were not about RPGs.',
-  'Views on the example videos are YouTube views on November 27, 2026. Most short-form creators also post the same shorts on TikTok, Instagram and Facebook, so their real totals are higher.',
+  'Views on the example videos are YouTube views on November 27, 2026, unless marked "All 4 platforms". Those add up the same short\'s views on YouTube, TikTok, Instagram and Facebook, checked on November 29, 2026. Most short-form creators post every short on all four, so the other totals are higher too.',
   'Ettnix: Twitch statistics from SullyGnome, pulled on November 27, 2026: the last 30 days for followers, viewers and hours watched, the last 365 days for RPG streams. RPG means role-playing, action RPG and MMORPG games.',
   'Creator averages: plain average views per video over the last 30 days, pulled on November 27, 2026. Every video counts. Nothing is removed at the top or the bottom. "All platforms" adds up each platform\'s average for one short posted everywhere.',
   'Followers: total across YouTube, TikTok, Instagram, Facebook and Twitch, pulled on November 27, 2026.',

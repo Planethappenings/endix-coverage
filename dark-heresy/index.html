@@ -389,7 +389,7 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 calc(28px + env(safe
 <section id="proof">
   <div class="inner">
     <h2 class="section-title">The Whole Roster Knows RPGs</h2>
-    <p class="section-lead">Their most viewed RPG videos and shorts, plus Retro's biggest game stories. Views are YouTube views only: the shorts also go out on TikTok, Instagram and Facebook.</p>
+    <p class="section-lead">Their most viewed RPG videos and shorts, plus Retro's biggest game stories. Views are YouTube views unless a video is marked "All 4 platforms": those add up YouTube, TikTok, Instagram and Facebook.</p>
     <div class="fans" id="fan-cards"></div>
   </div>
 </section>
@@ -528,8 +528,9 @@ function fan(f) {
       '</tbody></table><p>Source: SullyGnome, last 365 days.</p></div>';
   } else {
     right = '<div class="fan-vids">' + f.vids.map(function (v) {
-      var label = v.wh ? 'Warhammer' : v.tag || '';
-      return '<a class="vid' + (v.wh ? ' wh' : v.tag ? ' tagged' : '') + (v.keep ? ' keep' : '') + '" href="' + yt(v.id, v.short) + '" target="_blank" rel="noopener"><div class="vid-thumb" style="background-image:url(' + thumb(v.id) + ')">' + (v.short ? '<i>SHORT</i>' : '') + '</div>' +
+      var label = v.wh ? 'Warhammer' : v.tag || (v.all ? 'All 4 platforms' : '');
+      var split = v.all ? ' title="YouTube ' + n(v.all[0]) + ' / TikTok ' + n(v.all[1]) + ' / Instagram ' + n(v.all[2]) + ' / Facebook ' + n(v.all[3]) + '"' : '';
+      return '<a class="vid' + (v.wh ? ' wh' : (v.tag || v.all) ? ' tagged' : '') + (v.keep ? ' keep' : '') + '" href="' + yt(v.id, v.short) + '"' + split + ' target="_blank" rel="noopener"><div class="vid-thumb" style="background-image:url(' + thumb(v.id) + ')">' + (v.short ? '<i>SHORT</i>' : '') + '</div>' +
         '<div><div class="vid-title">' + esc(v.t) + '</div><div class="vid-meta"><b class="n">' + n(v.views) + '</b>views / ' + esc(v.d) + (label ? '<em>' + esc(label) + '</em>' : '') + '</div></div></a>';
     }).join('') + '</div>';
   }
