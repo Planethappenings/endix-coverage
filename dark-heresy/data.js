@@ -282,16 +282,16 @@ var CREATORS = [
 // Example budget, organic posts only. Option A: guide series part 1 (episodes 1 to 4). Option B: the full series (episodes 1 to 8).
 // The launch round and streams are the same in both. Views from the plain 30-day averages above.
 var BUDGET = [
-  { tag: 'Option A', who: 'RageGamingVideos', what: 'Guide series part 1: 4 dedicated YouTube videos (episodes 1 to 4), from before launch to launch week', price: 28000, views: '~420,000' },
-  { tag: 'Option B', who: 'RageGamingVideos', what: 'The full guide series: 8 dedicated YouTube videos (episodes 1 to 8), from before launch to week four', price: 56000, views: '~841,000' },
+  { tag: 'Option A', who: 'RageGamingVideos', what: 'Guide series part 1: 4 dedicated YouTube videos (episodes 1 to 4), from before launch to launch week. USD 6,000 per video instead of 7,000, you save USD 4,000.', price: 24000, was: 28000, off: '14% off', views: '~420,000' },
+  { tag: 'Option B', who: 'RageGamingVideos', what: 'The full guide series: 8 dedicated YouTube videos (episodes 1 to 8), from before launch to week four. USD 5,625 per video instead of 7,000, you save USD 11,000.', price: 45000, was: 56000, off: '20% off', views: '~841,000' },
   { who: 'Captain Eggcellent', what: 'Short on YouTube, TikTok, Instagram and Facebook: hidden details and lore, launch week', price: 6500, views: '~573,000' },
-  { who: 'Cloudual', what: 'Short on YouTube, TikTok, Instagram and Facebook: online co-op on launch day', price: 2600, views: '~59,000' },
-  { who: 'Retro For The First Time', what: 'Short on YouTube, TikTok, Instagram and Facebook: launch news', price: 2600, views: '~70,000' },
-  { who: 'Games Explorer', what: 'Short on YouTube, TikTok, Instagram and Facebook: "your next RPG" recommendation', price: 2600, views: '~59,000' },
-  { who: 'Gem Gaming Network', what: 'Short on YouTube, TikTok, Instagram and Facebook: launch day first look', price: 2600, views: '~35,000' },
+  { who: 'Cloudual', what: 'Short on YouTube, TikTok, Instagram and Facebook: online co-op on launch day', price: 1800, views: '~59,000' },
+  { who: 'Retro For The First Time', what: 'Short on YouTube, TikTok, Instagram and Facebook: launch news', price: 2000, views: '~70,000' },
+  { who: 'Games Explorer', what: 'Short on YouTube, TikTok, Instagram and Facebook: "your next RPG" recommendation', price: 1800, views: '~59,000' },
+  { who: 'Gem Gaming Network', what: 'Short on YouTube, TikTok, Instagram and Facebook: launch day first look', price: 1500, views: '~35,000' },
   { who: 'David Jaffe', what: '1 hour live stream + VOD on launch day: a game designer\'s take', price: 2500, views: '~7,500' },
   { who: 'Ettnix', what: '4 hour launch stream on Twitch, USD 300 per hour', price: 1200, views: '~241 avg viewers' },
-  { total: true, who: 'Total', what: 'Option A / Option B', price: '48,600 / 76,600', views: '~1.22M / ~1.64M' }
+  { total: true, who: 'Total', what: 'Option A / Option B', price: '41,300 / 62,300', views: '~1.22M / ~1.64M' }
 ];
 
 var METHOD = [
