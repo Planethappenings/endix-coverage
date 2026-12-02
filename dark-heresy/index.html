@@ -235,16 +235,6 @@ section { padding-block: 76px; }
 .price-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
 .price-notes div { padding: 14px 18px; border: 1px solid var(--gold-border); border-radius: 4px; background: var(--gold-dim); font-size: 13.5px; color: var(--text-2); }
 .price-notes b { color: var(--gold-hi); font-weight: 600; margin-right: 4px; }
-.fallback { display: grid; grid-template-columns: minmax(240px, 330px) 1fr; gap: 48px; align-items: start; margin-top: 44px; }
-.spark-stat { padding: 30px 28px; border: 1px solid var(--gold-border); border-radius: 4px; background: radial-gradient(circle at 30% 20%, rgba(214,64,44,.18), transparent 70%), var(--bg-card); }
-.spark-num { font-size: clamp(42px, 4.8vw, 62px); line-height: 1; color: var(--gold-hi); white-space: nowrap; }
-.spark-label { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-2); margin-top: 12px; }
-.fallback-h { font-family: var(--font-d); font-weight: 700; font-size: 26px; line-height: 1.1; margin-bottom: 10px; }
-.fallback-lead { color: var(--text-2); margin-bottom: 20px; }
-.steps { list-style: none; display: grid; gap: 12px; counter-reset: s; }
-.steps li { position: relative; padding-left: 44px; color: var(--text-2); font-size: 14.5px; }
-.steps li::before { counter-increment: s; content: counter(s, decimal-leading-zero); position: absolute; left: 0; top: -1px; font-family: var(--font-d); font-weight: 700; font-size: 19px; color: var(--red-hi); }
-.steps strong { color: var(--text); font-weight: 600; }
 
 /* METHOD */
 .method-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
@@ -294,7 +284,6 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 calc(28px + env(safe
   .fan-vids { grid-template-columns: 1fr; padding: 12px; }
   .vid { grid-template-columns: 120px 1fr; }
   .whtile { grid-template-columns: 128px 1fr; }
-  .fallback { grid-template-columns: 1fr; gap: 24px; }
   .pkg th, .pkg td { padding: 12px 10px; }
   .pkg .who { font-size: 15px; }
   .aud-main { border-right: 0; border-bottom: 1px solid var(--gold-border); width: 100%; }
@@ -416,7 +405,6 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 calc(28px + env(safe
         <li><b>RageGamingVideos, episodes 2 and 3:</b> 10 things to do early, and all 5 archetypes ranked.</li>
         <li><b>Shorts</b> from Cloudual, Gem and Retro on YouTube, TikTok, Instagram and Facebook.</li>
         <li><b>Live:</b> David Jaffe and Ettnix stream the launch.</li>
-        <li><b>Spark Ads</b> on the posts that do best.</li>
       </ul><div class="tl-roster" data-avs="rage cloud gem retro jaffe ett"></div></div>
       <div class="tl"><div class="tl-when">Launch Week</div><div class="tl-head">Loadouts And Levels</div><ul>
         <li><b>RageGamingVideos, episode 4:</b> the best loadout early.</li>
@@ -434,7 +422,7 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 calc(28px + env(safe
 <section class="alt" id="budget">
   <div class="inner">
     <h2 class="section-title">Budget: What It Could Look Like</h2>
-    <p class="section-lead">Here's one example. Two options for Rage's guide series, a launch round with the rest of the roster, and an optional TikTok Spark Ads budget on top. You can scale any part of it up or down.</p>
+    <p class="section-lead">Here's one example. Two options for Rage's guide series, and a launch round with the rest of the roster. You can scale any part of it up or down.</p>
     <div class="pkg-wrap">
       <table class="pkg">
         <thead><tr><th>Creator and deliverable</th><th class="num">Price (USD)</th><th class="num">Estimated views</th></tr></thead>
@@ -443,26 +431,9 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 calc(28px + env(safe
     </div>
     <div class="price-notes">
       <div><b>Flexible pricing.</b> Prices follow each creator's average views and average live viewers over the last 30 days.</div>
-      <div><b>Usage rights.</b> If you want to use the videos in your own channels or ads, the price changes.</div>
+      <div><b>Usage rights.</b> If you want to use the videos on your own channels, the price changes.</div>
     </div>
-    <div class="fallback">
-      <div class="spark-stat">
-        <div class="spark-num n">330-500K</div>
-        <div class="spark-label">Estimated targeted views from an example USD 5,000 in TikTok Spark Ads</div>
-      </div>
-      <div>
-        <h3 class="fallback-h">And A Backup Plan</h3>
-        <p class="fallback-lead">Spark Ads boost the creator's own post instead of running a separate ad. They're also our backup if a post doesn't get the views we expected.</p>
-        <ol class="steps">
-          <li><strong>Everything goes live as normal posts first.</strong> No ads at the start.</li>
-          <li><strong>We check after 48 hours.</strong> Each post is compared with the views we expected.</li>
-          <li><strong>If a post is below target,</strong> the Spark Ads budget goes behind it to lift it.</li>
-          <li><strong>If a post beats its target,</strong> we put the budget behind it instead and push it further.</li>
-          <li><strong>You see every view.</strong> The creators share their Spark codes, so the numbers come straight from TikTok Ads Manager.</li>
-        </ol>
-      </div>
-    </div>
-    <p class="note">All numbers are estimates, based on each creator's plain 30-day average and 2026 TikTok ad benchmarks. Real results will vary and aren't guaranteed. The Spark Ads budget is just an example and can be any amount.</p>
+    <p class="note">All numbers are estimates, based on each creator's plain 30-day average. Real results will vary and aren't guaranteed.</p>
   </div>
 </section>
 

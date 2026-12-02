@@ -279,7 +279,7 @@ var CREATORS = [
   }
 ];
 
-// Example budget. Option A: guide series part 1 (episodes 1 to 4). Option B: the full series (episodes 1 to 8).
+// Example budget, organic posts only. Option A: guide series part 1 (episodes 1 to 4). Option B: the full series (episodes 1 to 8).
 // The launch round and streams are the same in both. Views from the plain 30-day averages above.
 var BUDGET = [
   { tag: 'Option A', who: 'RageGamingVideos', what: 'Guide series part 1: 4 dedicated YouTube videos (episodes 1 to 4), from before launch to launch week', price: 28000, views: '~420,000' },
@@ -291,9 +291,7 @@ var BUDGET = [
   { who: 'Gem Gaming Network', what: 'Short on YouTube, TikTok, Instagram and Facebook: launch day first look', price: 2600, views: '~35,000' },
   { who: 'David Jaffe', what: '1 hour live stream + VOD on launch day: a game designer\'s take', price: 2500, views: '~7,500' },
   { who: 'Ettnix', what: '4 hour launch stream on Twitch, USD 300 per hour', price: 1200, views: '~241 avg viewers' },
-  { sub: true, who: 'Organic subtotal', what: 'Option A / Option B', price: '48,600 / 76,600', views: '~1.22M / ~1.64M' },
-  { ads: true, who: 'TikTok Spark Ads (example)', what: 'Aimed at RPG and strategy fans aged 18 to 44 in the US, Canada and UK. Also our backup plan.', price: 5000, views: '~330,000 to 500,000' },
-  { total: true, who: 'Total', what: 'Option A / Option B', price: '53,600 / 81,600', views: '~1.55M to 1.72M / ~1.97M to 2.14M' }
+  { total: true, who: 'Total', what: 'Option A / Option B', price: '48,600 / 76,600', views: '~1.22M / ~1.64M' }
 ];
 
 var METHOD = [
@@ -302,5 +300,5 @@ var METHOD = [
   'Ettnix\'s Twitch numbers come from SullyGnome, pulled November 27, 2026. Followers, viewers and hours watched cover the last 30 days. RPG streams cover the last 365 days and include RPGs, action RPGs and MMORPGs.',
   'Averages are plain average views per video over the last 30 days, pulled November 27, 2026. Every video counts, and we don\'t drop the best or worst ones. "All platforms" means we added each platform\'s average together, for one short posted everywhere.',
   'Followers are the total across YouTube, TikTok, Instagram, Facebook and Twitch, pulled November 27, 2026.',
-  'Estimated views are estimates, not promises, and any single video can land above or below. Rage\'s Baldur\'s Gate 3 guides averaged 159K views each, so his current 105K average is a fair starting point. The Spark Ads range is based on 2026 TikTok benchmarks of USD 10 to 15 per 1,000 impressions.'
+  'Estimated views are estimates, not promises, and any single video can land above or below. Rage\'s Baldur\'s Gate 3 guides averaged 159K views each, so his current 105K average is a fair starting point.'
 ];
