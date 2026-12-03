@@ -1,7 +1,7 @@
 // Warhammer 40,000: Dark Heresy pitch data.
 // RPG and Warhammer history: each channel's full YouTube upload history, pulled November 27, 2026 (title matches only).
 // Views shown are YouTube views on that date. Ettnix: Twitch, SullyGnome, last 365 days.
-// Creator averages and followers: plain 30-day averages pulled November 27, 2026.
+// Creator averages: plain 30-day averages pulled December 3, 2026. Followers: November 27, 2026.
 var AV = {
   rage: 'https://yt3.googleusercontent.com/3TlufKydntExNT_c7TULN3BosQs2ClqYTDrLSl_xCF-jhriazbq8XzD9C377agd_PLSjqHdp=s176-c-k-c0x00ffffff-no-rj',
   cap: 'https://yt3.googleusercontent.com/ytc/AIdro_lF06n7yXV4O7GDR0xRe2En7-n6X2Mio6ymHT1o8vVdZ-g=s176-c-k-c0x00ffffff-no-rj',
@@ -17,13 +17,13 @@ var HERO = [
   ['333M', 'Views on RageGamingVideos\' RPG guides'],
   ['26.7M', 'Views on his 168 Baldur\'s Gate 3 guides'],
   ['1.44M', 'Views on one "do this early" guide'],
-  ['8', 'Creators ready for launch day']
+  ['8', 'Total creators ready to spread awareness for launch day']
 ];
 
 var VALUE = [
-  { num: '333M', h: 'RPGs Are What He Does', t: 'Rage has posted over 2,580 RPG videos since 2011, and they\'ve pulled 333M views. Elden Ring, Diablo, Baldur\'s Gate 3, Path of Exile 2, Dragon\'s Dogma 2, Expedition 33. If it\'s a big RPG, he\'s covered it.' },
-  { num: '1.44M', h: 'Guides Get Searched For Years', t: 'His Baldur\'s Gate 3 "do this early" guide went up in August 2023 and it\'s at 1.44M views today. People keep searching for the best class and the best build long after launch, so a good guide keeps selling the game.' },
-  { num: '11', h: 'Already At Home In Warhammer', t: 'Rage has played Space Marine 2 and Vermintide 2. Captain Eggcellent dug up Boltgun\'s Easter eggs. And Warhammer paid Cloudual for a Speed Freeks short in May.' }
+  { num: '333M', h: 'RPGs Are What He Does', t: 'Rage has posted over 2,580 RPG videos since 2011, and they\'ve pulled over 333M views so far. Elden Ring, Diablo, Baldur\'s Gate 3, Path of Exile 2, Dragon\'s Dogma 2, Expedition 33. If it\'s a big RPG, he\'s covered it.' },
+  { num: '1.44M', h: 'Guides Get Searched For Years', t: 'Rage\'s Baldur\'s Gate 3 "do this early" guide went up in August 2023 and sits at 1.44M views today. People keep searching for the best class and the best build long after launch, so a good guide keeps selling the game.' },
+  { num: '4', h: 'Of Our Creators Are Already At Home In Warhammer', t: 'Rage has played Space Marine 2 and Vermintide 2. Captain Eggcellent dug up Boltgun\'s Easter eggs. Cloudual has already been part of a sponsored campaign for Speed Freeks in May. David Jaffe covered Space Marine 2 at Gamescom.' }
 ];
 
 // The proposed guide series on RageGamingVideos. Each episode is backed by one of his own videos in the same format.
@@ -103,7 +103,7 @@ var FANS = [
   },
   {
     name: 'Retro For The First Time', initials: 'RF', avatar: AV.retro, meta: 'Canada / 244K followers',
-    nums: [['99', 'RPG news shorts'], ['554K', 'YouTube views on them'], ['682K', 'Best game story: Silksong'], ['70K', 'Avg views per short, all platforms']],
+    nums: [['99', 'RPG news shorts'], ['554K', 'YouTube views on them'], ['682K', 'Best game story: Silksong'], ['81K', 'Avg views per short, all platforms']],
     quote: 'Gaming news every day, always on camera, and his game stories spread. Silksong\'s review bombing got 682K views on YouTube, Mario Kart World 622K and Subnautica 2 510K. He covers RPG news too, from Expedition 33\'s Game of the Year drama to Mass Effect, Avowed, The Witcher 3 and the Gothic 1 Remake.',
     games: [['Mass Effect', 5], ['The Witcher', 5], ['The Elder Scrolls', 5], ['Expedition 33', 3], ['Diablo', 3], ['Avowed', 1], ['Gothic', 1]],
     vids: [
@@ -124,7 +124,7 @@ var FANS = [
   },
   {
     name: 'Cloudual', initials: 'CL', avatar: AV.cloud, meta: 'United States / 110K followers',
-    nums: [['29', 'RPG shorts'], ['2.76M', 'Best short, all platforms'], ['5', 'Paid RPG and 40K shorts in 2026'], ['59K', 'Avg views per short, all platforms']],
+    nums: [['29', 'RPG shorts'], ['2.76M', 'Best short, all platforms'], ['5', 'Paid RPG and 40K shorts in 2026'], ['65K', 'Avg views per short, all platforms']],
     quote: 'He\'s all about games you play with friends, RPGs included: Baldur\'s Gate 3 and Expedition 33 co-op mods, and indie co-op RPGs before anyone else is talking about them. His Stage Fright short hit 2.76M views across four platforms, and Warhammer already paid him for a Speed Freeks short in May 2026.',
     games: [['Baldur\'s Gate 3', 3], ['Expedition 33', 2], ['Cyberpunk 2077', 2], ['Elden Ring', 2], ['Diablo', 2], ['Dune: Awakening', 1], ['Warhammer 40K', 1]],
     vids: [
@@ -140,7 +140,7 @@ var FANS = [
   },
   {
     name: 'Games Explorer', initials: 'GE', avatar: AV.exp, meta: 'Australia / 194K followers',
-    nums: [['29', 'RPG recommendation shorts'], ['349K', 'YouTube views on them'], ['3.02M', 'Best short, all platforms'], ['59K', 'Avg views per short, all platforms']],
+    nums: [['29', 'RPG recommendation shorts'], ['349K', 'YouTube views on them'], ['3.02M', 'Best short, all platforms'], ['85K', 'Avg views per short, all platforms']],
     quote: 'He tells players what to play next, with shorts like "Disco Elysium meets Groundhog Day", "Minecraft meets Skyrim" and the game that inspired The Witcher. His Mouse P.I. For Hire short hit 3.02M views across four platforms. That\'s exactly what you want in the weeks before launch, when people decide what to wishlist.',
     games: [['Indie RPGs', 14], ['The Elder Scrolls', 3], ['Expedition 33', 2], ['Gothic', 2], ['Kingdom Come', 2], ['Disco Elysium', 1], ['The Witcher', 1], ['Dune: Awakening', 1]],
     vids: [
@@ -187,7 +187,7 @@ var FANS = [
   {
     name: 'Ettnix', initials: 'ET', avatar: AV.ett, meta: 'Sweden / 168K followers', twitch: true,
     nums: [['1,430', 'Hours of RPG streams'], ['404K', 'Hours watched on them'], ['3,556', 'Peak viewers, Mistfall Hunter'], ['47%', 'Of his stream time']],
-    quote: 'He\'s known for shooters, but almost half his streaming this past year was RPGs: Mistfall Hunter, AION 2, Torchlight: Infinite, Last Epoch, Diablo IV and Titan Quest II. His average viewers are up 50% in the last 30 days, and Dark Heresy\'s online co-op would make a great launch stream.',
+    quote: 'He\'s known for shooters, but almost half his streaming this past year was RPGs: Mistfall Hunter, AION 2, Torchlight: Infinite, Last Epoch, Diablo IV and Titan Quest II. His average viewers are up 78% in the last 30 days, and Dark Heresy\'s online co-op would make a great launch stream.',
     games: [],
     rows: [
       ['Mistfall Hunter', 421, 290075, 3556],
@@ -207,28 +207,28 @@ var FANS = [
 var CREATORS = [
   {
     country: 'uk', name: 'RageGamingVideos', initials: 'RG', avatar: AV.rage, meta: 'United Kingdom / 1.43M subscribers',
-    hook: 'One of YouTube\'s go-to channels for RPG guides. He posted 90 videos in the last 30 days.',
+    hook: 'One of YouTube\'s go-to channels for RPG guides. He posted 89 videos in the last 30 days.',
     idea: 'A full guide playlist, from the beta to the endgame build.',
-    stats: [['105K', 'Avg views'], ['90', 'Videos, 30 days'], ['1.43M', 'Subscribers']],
-    total: ['105K', 'Per long-form video'],
+    stats: [['124K', 'Avg views'], ['89', 'Videos, 30 days'], ['1.43M', 'Subscribers']],
+    total: ['124K', 'Per long-form video'],
     kit: 'https://july.bio/ragegamingvideos',
     channels: [['YouTube', 'https://www.youtube.com/@RageGamingVideos']]
   },
   {
     country: 'uk', name: 'Captain Eggcellent', initials: 'CE', avatar: AV.cap, meta: 'United Kingdom / 1.6M followers',
-    hook: 'The Easter egg guy. His shorts average 573K views across four platforms, and some go past 1M.',
+    hook: 'The Easter egg guy. His shorts average 703K views across four platforms, and some go past 1M.',
     idea: 'Hidden details and lore in the Calixis Sector, after launch.',
-    stats: [['74K', 'YT Shorts'], ['142K', 'TikTok'], ['223K', 'Instagram'], ['134K', 'Facebook']],
-    total: ['573K', 'Per short, all platforms'],
+    stats: [['70K', 'YT Shorts'], ['191K', 'TikTok'], ['255K', 'Instagram'], ['187K', 'Facebook']],
+    total: ['703K', 'Per short, all platforms'],
     kit: 'https://july.bio/CaptainEggcellent',
     channels: [['YouTube', 'https://www.youtube.com/@captaineggcellentbutshorter'], ['TikTok', 'https://www.tiktok.com/@captaineggcellent'], ['Instagram', 'https://www.instagram.com/captaineggcellent/'], ['Facebook', 'https://www.facebook.com/captaineggcellent']]
   },
   {
     country: 'ca', name: 'Retro For The First Time', initials: 'RF', avatar: AV.retro, meta: 'Canada / 244K followers',
-    hook: 'Gaming news every day, always on camera. 52 Shorts in the last 30 days.',
+    hook: 'Gaming news every day, always on camera. 48 Shorts in the last 30 days.',
     idea: 'Beta, pre-order and launch news as soon as it drops.',
-    stats: [['39K', 'YT Shorts'], ['18K', 'TikTok'], ['8K', 'Instagram'], ['5K', 'Facebook']],
-    total: ['70K', 'Per short, all platforms'],
+    stats: [['41K', 'YT Shorts'], ['26K', 'TikTok'], ['9K', 'Instagram'], ['6K', 'Facebook']],
+    total: ['81K', 'Per short, all platforms'],
     kit: 'https://july.bio/rftft',
     channels: [['YouTube', 'https://www.youtube.com/@RetroForTheFirstTime'], ['TikTok', 'https://www.tiktok.com/@retroforthefirsttime'], ['Instagram', 'https://www.instagram.com/retroftft'], ['Facebook', 'https://www.facebook.com/profile.php?id=61577469602007']]
   },
@@ -236,8 +236,8 @@ var CREATORS = [
     country: 'us', name: 'Cloudual', initials: 'CL', avatar: AV.cloud, meta: 'United States / 110K followers',
     hook: 'On camera in every video, covering co-op and RPG news for a very engaged audience. His reels go up to 17M views.',
     idea: 'Two acolytes, one investigation. Dark Heresy in online co-op.',
-    stats: [['11K', 'YT Shorts'], ['4K', 'TikTok'], ['32K', 'Instagram'], ['13K', 'Facebook']],
-    total: ['59K', 'Per short, all platforms'],
+    stats: [['11K', 'YT Shorts'], ['4K', 'TikTok'], ['34K', 'Instagram'], ['16K', 'Facebook']],
+    total: ['65K', 'Per short, all platforms'],
     kit: 'https://july.bio/cloudual',
     channels: [['YouTube', 'https://www.youtube.com/@Cloudual'], ['TikTok', 'https://www.tiktok.com/@cloudual'], ['Instagram', 'https://www.instagram.com/cloudual'], ['Facebook', 'https://www.facebook.com/profile.php?id=61585994548093']]
   },
@@ -245,8 +245,8 @@ var CREATORS = [
     country: 'us', name: 'Gem Gaming Network', initials: 'GG', avatar: AV.gem, meta: 'United States / 137K followers',
     hook: 'New games every day for a young adult audience, on four platforms.',
     idea: '"Play as an Inquisitor who decides who is a heretic", in Gem\'s quick-hook format.',
-    stats: [['8K', 'YT Shorts'], ['7K', 'TikTok'], ['14K', 'Instagram'], ['6K', 'Facebook']],
-    total: ['35K', 'Per short, all platforms'],
+    stats: [['8K', 'YT Shorts'], ['8K', 'TikTok'], ['37K', 'Instagram'], ['7K', 'Facebook']],
+    total: ['61K', 'Per short, all platforms'],
     kit: 'https://july.bio/gemgamingnetwork',
     channels: [['YouTube', 'https://www.youtube.com/@gemgamingnetwork'], ['TikTok', 'https://www.tiktok.com/@gemgamingnetwork'], ['Instagram', 'https://www.instagram.com/gemgamingnetwork'], ['Facebook', 'https://www.facebook.com/profile.php?id=61587281364461']]
   },
@@ -254,8 +254,8 @@ var CREATORS = [
     country: 'au', name: 'Games Explorer', initials: 'GE', avatar: AV.exp, meta: 'Australia / 194K followers',
     hook: 'Shorts that help players find their next game. Perfect for the weeks before launch.',
     idea: '"Baldur\'s Gate 3 fans, this is your next RPG": hype that turns into wishlists.',
-    stats: [['14K', 'YT Shorts'], ['20K', 'TikTok'], ['21K', 'Instagram'], ['4K', 'Facebook']],
-    total: ['59K', 'Per short, all platforms'],
+    stats: [['18K', 'YT Shorts'], ['37K', 'TikTok'], ['25K', 'Instagram'], ['5K', 'Facebook']],
+    total: ['85K', 'Per short, all platforms'],
     kit: 'https://july.bio/gamesexplorer',
     channels: [['YouTube', 'https://www.youtube.com/@explorerdotgames'], ['TikTok', 'https://www.tiktok.com/@explorerdotgames'], ['Instagram', 'https://www.instagram.com/explorer.games'], ['Facebook', 'https://www.facebook.com/profile.php?id=100089561127301']]
   },
@@ -263,17 +263,17 @@ var CREATORS = [
     country: 'us', name: 'David Jaffe', initials: 'DJ', avatar: AV.jaffe, meta: 'San Diego, California / 66K followers',
     hook: 'He created God of War and co-created Twisted Metal, so when he covers a game, people notice. His audience is older, hardcore and actually listens.',
     idea: 'A designer\'s take on Owlcat\'s investigation system, live, with a VOD after.',
-    stats: [['5K', 'YouTube'], ['2K', 'Instagram'], ['200', 'TikTok']],
-    total: ['7.5K', 'Per video, all platforms'],
+    stats: [['2.8K', 'YouTube'], ['1.5K', 'Instagram'], ['300', 'TikTok']],
+    total: ['4.6K', 'Per video, all platforms'],
     kit: 'https://july.bio/davidjaffe',
     channels: [['YouTube', 'https://www.youtube.com/@DavidJaffeGames'], ['Twitch', 'https://www.twitch.tv/jaffegamesontwitch'], ['TikTok', 'https://www.tiktok.com/@gabbinandgames'], ['Instagram', 'https://www.instagram.com/davidscottjaffe/']]
   },
   {
     country: 'se', name: 'Ettnix', initials: 'ET', avatar: AV.ett, meta: 'Sweden / 168K followers',
-    hook: 'FPS and RPG streamer, live for almost 14 years. His average viewers are up 50% in the last 30 days, and he\'s done 1,430 hours of RPG streams in the past year.',
+    hook: 'FPS and RPG streamer, live for almost 14 years. His average viewers are up 78% in the last 30 days, and he\'s done 1,430 hours of RPG streams in the past year.',
     idea: 'A launch day stream in online co-op for his RPG viewers.',
-    stats: [['153K', 'Twitch followers'], ['63K', 'Hours watched, 30 days'], ['1,350', 'Peak viewers, 30 days']],
-    total: ['241', 'Average viewers, 30 days'],
+    stats: [['153K', 'Twitch followers'], ['73K', 'Hours watched, 30 days'], ['1,350', 'Peak viewers, 30 days']],
+    total: ['256', 'Average viewers, 30 days'],
     kit: 'https://july.bio/ettnix',
     channels: [['Twitch', 'https://www.twitch.tv/ettnix'], ['YouTube', 'https://www.youtube.com/@Ettnix'], ['Instagram', 'https://www.instagram.com/ettnix']]
   }
@@ -282,23 +282,23 @@ var CREATORS = [
 // Example budget, organic posts only. Option A: guide series part 1 (episodes 1 to 4). Option B: the full series (episodes 1 to 8).
 // The launch round and streams are the same in both. Views from the plain 30-day averages above.
 var BUDGET = [
-  { tag: 'Option A', who: 'RageGamingVideos', what: 'Guide series part 1: 4 dedicated YouTube videos (episodes 1 to 4), from before launch to launch week. USD 6,000 per video instead of 7,000, you save USD 4,000.', price: 24000, was: 28000, off: '14% off', views: '~420,000' },
-  { tag: 'Option B', who: 'RageGamingVideos', what: 'The full guide series: 8 dedicated YouTube videos (episodes 1 to 8), from before launch to week four. USD 5,625 per video instead of 7,000, you save USD 11,000.', price: 45000, was: 56000, off: '20% off', views: '~841,000' },
-  { who: 'Captain Eggcellent', what: 'Short on YouTube, TikTok, Instagram and Facebook: hidden details and lore, launch week', price: 6500, views: '~573,000' },
-  { who: 'Cloudual', what: 'Short on YouTube, TikTok, Instagram and Facebook: online co-op on launch day', price: 1800, views: '~59,000' },
-  { who: 'Retro For The First Time', what: 'Short on YouTube, TikTok, Instagram and Facebook: launch news', price: 2000, views: '~70,000' },
-  { who: 'Games Explorer', what: 'Short on YouTube, TikTok, Instagram and Facebook: "your next RPG" recommendation', price: 1800, views: '~59,000' },
-  { who: 'Gem Gaming Network', what: 'Short on YouTube, TikTok, Instagram and Facebook: launch day first look', price: 1500, views: '~35,000' },
-  { who: 'David Jaffe', what: '1 hour live stream + VOD on launch day: a game designer\'s take', price: 2500, views: '~7,500' },
-  { who: 'Ettnix', what: '4 hour launch stream on Twitch, USD 300 per hour', price: 1200, views: '~241 avg viewers' },
-  { total: true, who: 'Total', what: 'Option A / Option B', price: '41,300 / 62,300', views: '~1.22M / ~1.64M' }
+  { tag: 'Option A', who: 'RageGamingVideos', what: 'Guide series part 1: 4 dedicated YouTube videos (episodes 1 to 4), from before launch to launch week. USD 6,000 per video instead of 7,000, you save USD 4,000.', price: 24000, was: 28000, off: '14% off', views: '~495,000' },
+  { tag: 'Option B', who: 'RageGamingVideos', what: 'The full guide series: 8 dedicated YouTube videos (episodes 1 to 8), from before launch to week four. USD 5,625 per video instead of 7,000, you save USD 11,000.', price: 45000, was: 56000, off: '20% off', views: '~990,000' },
+  { who: 'Captain Eggcellent', what: 'Short on YouTube, TikTok, Instagram and Facebook: hidden details and lore, launch week', price: 6500, views: '~703,000' },
+  { who: 'Cloudual', what: 'Short on YouTube, TikTok, Instagram and Facebook: online co-op on launch day', price: 1800, views: '~65,000' },
+  { who: 'Retro For The First Time', what: 'Short on YouTube, TikTok, Instagram and Facebook: launch news', price: 2000, views: '~81,000' },
+  { who: 'Games Explorer', what: 'Short on YouTube, TikTok, Instagram and Facebook: "your next RPG" recommendation', price: 1800, views: '~85,000' },
+  { who: 'Gem Gaming Network', what: 'Short on YouTube, TikTok, Instagram and Facebook: launch day first look', price: 1500, views: '~61,000' },
+  { who: 'David Jaffe', what: '1 hour live stream + VOD on launch day: a game designer\'s take', price: 2500, views: '~4,600' },
+  { who: 'Ettnix', what: '4 hour launch stream on Twitch, USD 300 per hour', price: 1200, views: '~256 avg viewers' },
+  { total: true, who: 'Total', what: 'Option A / Option B', price: '41,300 / 62,300', views: '~1.49M / ~1.99M' }
 ];
 
 var METHOD = [
   'RPG and Warhammer history: we went through every video on each creator\'s YouTube channel on November 27, 2026. A video counts if its title names a Warhammer game or an RPG (Baldur\'s Gate 3, Diablo, Path of Exile, Elden Ring, Divinity, The Elder Scrolls, Gothic, Expedition 33 and more) or uses the word RPG. We left out videos that only mention a game in their tags, and a few title matches that weren\'t really about RPGs.',
   'Views on the example videos are YouTube views from November 27, 2026, unless marked "All 4 platforms". For those, we added up the same short\'s views on YouTube, TikTok, Instagram and Facebook on November 29, 2026. Most of our short-form creators post every short on all four, so the YouTube-only numbers undersell them.',
-  'Ettnix\'s Twitch numbers come from SullyGnome, pulled November 27, 2026. Followers, viewers and hours watched cover the last 30 days. RPG streams cover the last 365 days and include RPGs, action RPGs and MMORPGs.',
-  'Averages are plain average views per video over the last 30 days, pulled November 27, 2026. Every video counts, and we don\'t drop the best or worst ones. "All platforms" means we added each platform\'s average together, for one short posted everywhere.',
+  'Ettnix\'s Twitch numbers come from SullyGnome. Followers, viewers and hours watched cover the last 30 days, pulled December 3, 2026. RPG streams cover the last 365 days, pulled November 27, 2026, and include RPGs, action RPGs and MMORPGs.',
+  'Averages are plain average views per video over the last 30 days, pulled December 3, 2026. Every video counts, and we don\'t drop the best or worst ones. "All platforms" means we added each platform\'s average together, for one short posted everywhere.',
   'Followers are the total across YouTube, TikTok, Instagram, Facebook and Twitch, pulled November 27, 2026.',
-  'Estimated views are estimates, not promises, and any single video can land above or below. Rage\'s Baldur\'s Gate 3 guides averaged 159K views each, so his current 105K average is a fair starting point.'
+  'Estimated views are estimates, not promises, and any single video can land above or below. Rage\'s Baldur\'s Gate 3 guides averaged 159K views each, so his current 124K average is a fair starting point.'
 ];
