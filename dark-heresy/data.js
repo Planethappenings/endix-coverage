@@ -288,10 +288,10 @@ var BUDGET = [
   { who: 'Cloudual', what: 'Short on YouTube, TikTok, Instagram and Facebook: online co-op on launch day', price: 1800, views: '~65,000' },
   { who: 'Retro For The First Time', what: 'Short on YouTube, TikTok, Instagram and Facebook: launch news', price: 2000, views: '~81,000' },
   { who: 'Games Explorer', what: 'Short on YouTube, TikTok, Instagram and Facebook: "your next RPG" recommendation', price: 1800, views: '~85,000' },
-  { who: 'Gem Gaming Network', what: 'Short on YouTube, TikTok, Instagram and Facebook: launch day first look', price: 1500, views: '~61,000' },
+  { who: 'Gem Gaming Network', what: 'Short on YouTube, TikTok, Instagram and Facebook: launch day first look', price: 1800, views: '~61,000' },
   { who: 'David Jaffe', what: '1 hour live stream + VOD on launch day: a game designer\'s take', price: 2500, views: '~4,600' },
   { who: 'Ettnix', what: '4 hour launch stream on Twitch, USD 300 per hour', price: 1200, views: '~256 avg viewers' },
-  { total: true, who: 'Total', what: 'Option A / Option B', price: '41,300 / 62,300', views: '~1.49M / ~1.99M' }
+  { total: true, who: 'Total', what: 'Option A / Option B', price: '41,600 / 62,600', views: '~1.49M / ~1.99M' }
 ];
 
 var METHOD = [
