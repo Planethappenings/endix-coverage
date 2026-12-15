@@ -250,8 +250,19 @@ for r in table('Press_Feed'):
 
 # ---------------------------------------------------------------- manual links: IGN trailer pages, Facebook, other
 facebook = []
+OTHER_SOCIAL = ('bilibili', 'douyin', 'rednote', 'heybox')
+other_social = []
 for r in table('Links_Manual'):
     url = (r.get('URL') or '').strip(); plat = (r.get('Platform') or '').lower()
+    if plat in OTHER_SOCIAL and url.startswith('http') and (r.get('Edition (optional)') or ''):
+        # e.g. Bilibili (China). Note format: "title | likes 961 | favorites 137 | posted 2026-11-07"
+        note = r.get('Note') or ''
+        grab = lambda k: num((re.search(k + r'\s+([\d,]+)', note, re.I) or [0, 0])[1])
+        m = re.search(r'20\d\d-\d\d-\d\d', note)
+        other_social.append({'edition': r['Edition (optional)'], 'platform': plat, 'creator': r.get('Creator', ''), 'url': url,
+                             'title': note.split(' | ')[0] if ' | ' in note else '', 'date': m.group(0) if m else '',
+                             'views': num(r.get('Views (only for Facebook/other)')), 'likes': grab('likes'), 'favorites': grab('favorites')})
+        continue
     if plat not in ('other', 'facebook') or not url.startswith('http'): continue
     ed = r.get('Edition (optional)') or ''
     if not ed: continue
@@ -467,6 +478,7 @@ for e in editions:
         'youtube': sorted(yt, key=lambda v: -v['views']),
         'tiktok': sorted([v for v in tiktok if v['edition'] == e['slug']], key=lambda v: -v['views']),
         'facebook': [v for v in facebook if v['edition'] == e['slug']],
+        'other_social': [v for v in other_social if v['edition'] == e['slug']],
         'instagram': sorted([v for v in instagram if v['edition'] == e['slug']], key=lambda v: -v['views']),
         'x': x_stats(c['x_tab']) if c.get('x_tab') else None,
         'press': sorted([p for p in press.values() if p['edition'] == e['slug']], key=lambda p: p['date'], reverse=True),

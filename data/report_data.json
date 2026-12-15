@@ -4629,6 +4629,7 @@
     }
    ],
    "facebook": [],
+   "other_social": [],
    "instagram": [
     {
      "edition": "spring2026",
@@ -13365,6 +13366,19 @@
     }
    ],
    "facebook": [],
+   "other_social": [
+    {
+     "edition": "fall2026",
+     "platform": "bilibili",
+     "creator": "LightUpGames",
+     "url": "https://www.bilibili.com/video/BV1kW4n6hEss/",
+     "title": "在游戏里逛游戏展是什么体验？试玩 Demo、全球首发、和开发者面对面聊",
+     "date": "2026-11-07",
+     "views": 5195.0,
+     "likes": 961.0,
+     "favorites": 137.0
+    }
+   ],
    "instagram": [
     {
      "edition": "fall2026",
@@ -15254,6 +15268,20 @@
      "source": "google-news-DE",
      "language": "English",
      "uvm": 121918.0
+    },
+    {
+     "edition": "fall2026",
+     "date": "2026-11-07",
+     "outlet": "17173",
+     "domain": "news.17173.com",
+     "headline": "完全免费的数字游戏博览会 ENDIX 现已开幕，带来超过 50 款游戏、全球首发、独家预告等精彩内容",
+     "url": "https://news.17173.com/content/11072026/030748389.shtml",
+     "country": "China",
+     "kind": "article",
+     "uvm": 0,
+     "x_views": 0,
+     "source": "manual",
+     "language": "Chinese"
     },
     {
      "edition": "fall2026",
@@ -17199,20 +17227,6 @@
      "x_views": 0,
      "source": "google-news-US",
      "language": "English",
-     "uvm": 0
-    },
-    {
-     "edition": "fall2026",
-     "date": "2026-11-06",
-     "outlet": "news.17173.com",
-     "domain": "news.17173.com",
-     "headline": "完全免费的数字游戏博览会 ENDIX 现已开幕，带来超过 50 款游戏、全球首发、独家预告等精彩内容。",
-     "url": "https://news.17173.com/content/11072026/030748389.shtml",
-     "country": "China",
-     "kind": "article",
-     "x_views": 0,
-     "source": "bing-zh-TW",
-     "language": "Chinese",
      "uvm": 0
     },
     {
