@@ -1,0 +1,46 @@
+{
+ "yt-04am": [
+  "site 200 https://www.youtube.com/channel/UCSGGjRqTLBoAH2DyxfSLCmQ",
+  "inline0.svg",
+  "inline1.svg",
+  "icon-shortcuticon7003.ico: https://www.youtube.com/s/desktop/70df5e9a/img/favicon.ico",
+  "icon-iconb9b4.png: https://www.youtube.com/s/desktop/70df5e9a/img/favicon_32x32.png",
+  "icon-icon1688.png: https://www.youtube.com/s/desktop/70df5e9a/img/favicon_48x48.png",
+  "icon-icon3a0e.png: https://www.youtube.com/s/desktop/70df5e9a/img/favicon_96x96.png",
+  "icon-iconed75.png: https://www.youtube.com/s/desktop/70df5e9a/img/favicon_144x144.png",
+  "og.jpg: https://yt3.googleusercontent.com/5eHkPd7_VzE0zacuBxMlYAdoLn_aK3Uk6u2A9LskHzu5WUYW-bJl5uZgZTJO37IRJLAaOPc2=s900-c-k-c0x00ffffff-no-rj"
+ ],
+ "yt-randy": [
+  "site 200 https://www.youtube.com/channel/UC1BEWsyH1DwDA_8rNiCY3ug",
+  "inline0.svg",
+  "inline1.svg",
+  "icon-shortcuticon7003.ico: https://www.youtube.com/s/desktop/70df5e9a/img/favicon.ico",
+  "icon-iconb9b4.png: https://www.youtube.com/s/desktop/70df5e9a/img/favicon_32x32.png",
+  "icon-icon1688.png: https://www.youtube.com/s/desktop/70df5e9a/img/favicon_48x48.png",
+  "icon-icon3a0e.png: https://www.youtube.com/s/desktop/70df5e9a/img/favicon_96x96.png",
+  "icon-iconed75.png: https://www.youtube.com/s/desktop/70df5e9a/img/favicon_144x144.png",
+  "og.jpg: https://yt3.googleusercontent.com/HCn3qb3swQoX5FzHcVdCPQ7QIjlEriq-rlcvJJrjGADLHC3hidGxfAsetHno8DaFDKL74fL0LA=s900-c-k-c0x00ffffff-no-rj"
+ ],
+ "bump2": [
+  "site 200 https://www.bump.fr/en",
+  "inline0.svg",
+  "img0.png: https://www.bump.fr/_next/image?url=%2Fstatic%2Fimages%2Fexpertise%2Fgentlemates-logo.png&w=750&q=75",
+  "img1.png: https://www.bump.fr/_next/image?url=%2Fstatic%2Fimages%2Fexpertise%2Fgentlemates-logo.png&w=750&q=75",
+  "icon-shortcuticon35a6.ico: https://www.bump.fr/favicon.ico",
+  "icon-icon87de.png: https://www.bump.fr/static/favicons/icon-192.png",
+  "icon-appletouchiconf17c.png: https://www.bump.fr/static/favicons/apple-touch-icon.png",
+  "icon-iconcd05.png: https://www.bump.fr/static/favicons/icon-512.png",
+  "icon-icon87de.png: https://www.bump.fr/static/favicons/icon-192.png",
+  "icon-icon00e4.svg: https://www.bump.fr/static/favicons/icon.svg",
+  "og.jpg: https://www.bump.fr/static/images/social.jpg"
+ ],
+ "file:summary-2026/raw/logos/amg/inline.webp": [
+  "inline: error ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://amg.gg/images/ui/AMG-Inline-Logo-Dark-BG-1.webp"
+ ],
+ "file:summary-2026/raw/logos/amg/mark.svg": [
+  "mark: error ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://amg.gg/images/ui/logomark-white.svg"
+ ],
+ "file:summary-2026/raw/logos/loaded/logo.svg": [
+  "logo.svg: https://www.loaded.gg/wp-content/themes/loaded/images/logo.svg"
+ ]
+}
