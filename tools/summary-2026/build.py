@@ -50,7 +50,7 @@ def clipcard(t,c,hidden=False):
             f'<video muted loop playsinline preload="none" data-src="video/top/{c}.mp4" poster="img/top/{c}.jpg" aria-label="{esc(t["creator"])} on {esc(t["game"])}"></video>'
             f'<span class="clip-info"><span class="clip-views">{fmt(t["views"])}</span><span class="clip-who"><img src="img/avatars/{t["cr"]}.jpg" alt="" width="24" height="24">{esc(t["creator"])}</span><span class="clip-game">{esc(t["game"])}</span></span></a>')
 CLIPS=''.join(clipcard(t,c) for t,c in picks)+''.join(clipcard(t,c,True) for t,c in picks)
-TEAM=''.join(f'<article class="member rv"><div class="member-pic"><img src="img/team/{m["id"]}.jpg" alt="{esc(m["name"])}" width="600" height="600" loading="lazy"></div><h3>{esc(m["name"])}</h3><p class="member-meta">{esc(m["meta"])}</p><p class="member-reach">{m["reach"].split(" ")[0]}<span>{m["reach"].split(" ",1)[1]}</span></p><p class="member-where">{esc(m["where"])}</p><a class="btn magnetic" href="{esc(m["kit"])}" target="_blank" rel="noopener"><span>Media kit</span></a></article>' for m in D['team'])
+TEAM=''.join(f'<article class="member rv"><div class="member-pic"><img src="img/team/{m["id"]}.jpg" alt="{esc(m["name"])}" width="600" height="600" loading="lazy"></div><h3>{esc(m["name"])}</h3><p class="member-reach">{m["reach"].split(" ")[0]}<span>{m["reach"].split(" ",1)[1]}</span></p><p class="member-meta">{esc(m["meta"])}</p><p class="member-where">{esc(m["where"])}</p><a class="btn magnetic" href="{esc(m["kit"])}" target="_blank" rel="noopener"><span>Media kit</span></a></article>' for m in D['team'])
 print('clips',[c for t,c in picks])
 vm=S['views']/1e6
 out=open(T+'template.html').read()
