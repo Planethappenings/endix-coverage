@@ -165,6 +165,8 @@ section{padding-top:var(--gap)}
 .method p{max-width:70ch}
 .bigname{font-size:clamp(96px,20.5vw,400px);font-weight:800;letter-spacing:-.055em;line-height:.8;white-space:nowrap;padding-left:calc(var(--m) - .04em);transform:translateY(22%);margin-top:12px}
 
+.end{height:var(--gap)}
+
 /* back to top */
 .totop{position:fixed;right:var(--m);bottom:28px;z-index:40;width:54px;height:54px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease),background-color .2s}
 .totop.show{opacity:1;transform:none;pointer-events:auto}
@@ -248,7 +250,7 @@ section{padding-top:var(--gap)}
     <li class="opt"><a href="#studios">Studios</a></li>
     <li class="opt"><a href="#platforms">Platforms</a></li>
     <li class="opt"><a href="#most-watched">Most watched</a></li>
-    <li><a href="#team">Team</a></li>
+    <li><a href="#team">Talents</a></li>
     <li><a class="btn magnetic" href="%%CONTACT%%"><span>Work with us</span></a></li>
   </ul></nav>
   <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
@@ -286,7 +288,6 @@ section{padding-top:var(--gap)}
 <section class="wrap" id="studios" aria-labelledby="h-studios">
   <div class="head">
     <h2 id="h-studios" class="rv">%%NSTUD%% studios and publishers</h2>
-    <p class="lead rv">The teams behind the games. Seven of them booked our creators directly.</p>
   </div>
   <div class="wall studios-wall spot">%%STUDIOS%%</div>
 </section>
@@ -320,28 +321,14 @@ section{padding-top:var(--gap)}
 
 <section class="wrap" id="team" aria-labelledby="h-team">
   <div class="head">
-    <h2 id="h-team" class="rv">Meet the team</h2>
+    <h2 id="h-team" class="rv">Meet the Talents</h2>
     <p class="lead rv">The creators behind this year's numbers. Open a media kit for audience, reach and formats.</p>
   </div>
   <div class="team spot-cards">%%TEAM%%</div>
 </section>
 </main>
+<div class="end" aria-hidden="true"></div>
 
-<footer class="close" aria-labelledby="h-close">
-  <div class="wrap grid">
-    <div style="grid-column:1/9">
-      <h2 id="h-close" class="rv">Let's plan 2027</h2>
-      <a class="btn magnetic rv" href="%%CONTACT%%"><span>Get in touch</span></a>
-    </div>
-    <ul class="close-links rv">
-      <li><a href="https://hellonord.se">hellonord.se</a></li>
-      <li><a href="#team">Meet the team</a></li>
-      <li><a href="#top">Back to the top</a></li>
-    </ul>
-  </div>
-  <div class="method"><p>Views counted on December 16, 2026 on %%NPOSTS%% sponsored posts with public links. Livestreams and campaigns without a published link are not included. The video shows clips from official game trailers and our creators' sponsored posts.</p><p>Box art via IGDB. Box art, trailers and logos belong to their owners.</p></div>
-  <p class="bigname" aria-hidden="true">Hello Nord</p>
-</footer>
 <button class="totop magnetic" id="totop" aria-label="Back to the top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
 <script src="js/lenis.min.js" defer></script>
@@ -390,7 +377,7 @@ window.addEventListener('DOMContentLoaded', function(){
   function closeMenu(){ menu.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); }
   mb.addEventListener('click', function(){
     if (!menu.children.length) {
-      [['#games','Games'],['#studios','Studios'],['#agencies','Agencies'],['#platforms','Platforms'],['#most-watched','Most watched'],['#team','Team'],[menu.dataset.contact,'Work with us']].forEach(function(l){
+      [['#games','Games'],['#studios','Studios'],['#agencies','Agencies'],['#platforms','Platforms'],['#most-watched','Most watched'],['#team','Talents'],[menu.dataset.contact,'Work with us']].forEach(function(l){
         var li = document.createElement('li'), a = document.createElement('a'); a.href = l[0]; a.textContent = l[1];
         a.addEventListener('click', function(e){ if (goTo(l[0])) { e.preventDefault(); closeMenu(); } }); li.appendChild(a); menu.appendChild(li); });
     }
