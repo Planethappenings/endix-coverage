@@ -1,0 +1,95 @@
+{
+ "seconds": 75,
+ "steam": [
+  {
+   "id": "007",
+   "q": "007 First Light",
+   "pick": "trailer"
+  },
+  {
+   "id": "bf6",
+   "q": "Battlefield 6",
+   "pick": "trailer"
+  },
+  {
+   "id": "crimson",
+   "q": "Crimson Desert",
+   "pick": "trailer"
+  },
+  {
+   "id": "dune",
+   "q": "Dune: Awakening",
+   "pick": "trailer"
+  },
+  {
+   "id": "gothic",
+   "q": "Gothic 1 Remake",
+   "pick": "trailer"
+  },
+  {
+   "id": "tq2",
+   "q": "Titan Quest II",
+   "pick": "trailer"
+  },
+  {
+   "id": "reanimal",
+   "q": "REANIMAL",
+   "pick": "trailer"
+  },
+  {
+   "id": "wwm",
+   "q": "Where Winds Meet",
+   "pick": "trailer"
+  },
+  {
+   "id": "tombraider",
+   "q": "Tomb Raider: Legacy of Atlantis",
+   "pick": "trailer"
+  },
+  {
+   "id": "hol2",
+   "q": "High on Life 2",
+   "pick": "trailer"
+  },
+  {
+   "id": "stalker",
+   "q": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+   "pick": "trailer"
+  },
+  {
+   "id": "enshrouded",
+   "q": "Enshrouded",
+   "pick": "trailer"
+  },
+  {
+   "id": "arkheron",
+   "q": "Arkheron",
+   "pick": "trailer"
+  },
+  {
+   "id": "samurai",
+   "q": "Expeditions: Samurai",
+   "pick": "trailer"
+  },
+  {
+   "id": "tides",
+   "q": "Tides of Tomorrow",
+   "pick": "trailer"
+  },
+  {
+   "id": "roguetrader",
+   "q": "Warhammer 40,000: Rogue Trader",
+   "pick": "trailer"
+  },
+  {
+   "id": "dyinglight",
+   "q": "Dying Light: The Beast",
+   "pick": "trailer"
+  },
+  {
+   "id": "ffxiv",
+   "q": "FINAL FANTASY XIV Online",
+   "pick": "trailer"
+  }
+ ]
+}

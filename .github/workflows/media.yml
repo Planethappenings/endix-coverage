@@ -1,0 +1,26 @@
+name: Fetch media
+# Downloads game trailers from Steam and other video files listed in a spec, trims and re-encodes them,
+# and pushes them to the raw-media branch (never to main, so the site does not grow).
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "Spec file in tools/assets/"
+        default: "media.json"
+permissions:
+  contents: write
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - run: pip install requests >/dev/null
+      - run: python3 tools/assets/media.py "tools/assets/${{ inputs.spec }}" /tmp/media
+      - run: |
+          cp tools/assets/media.py /tmp/media.py
+          git config user.name "asset-bot"; git config user.email "asset-bot@users.noreply.github.com"
+          git fetch origin raw-media && git checkout raw-media || git checkout --orphan raw-media
+          git rm -rq --cached . 2>/dev/null || true
+          mkdir -p media && cp -r /tmp/media/* media/
+          git add media && git commit -qm "media: ${{ inputs.spec }}" && git push -q origin raw-media
