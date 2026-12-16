@@ -1,0 +1,22 @@
+{
+ "out": "summary-2026/raw",
+ "logos": [
+  {
+   "id": "yt-04am",
+   "site": "https://www.youtube.com/channel/UCSGGjRqTLBoAH2DyxfSLCmQ"
+  },
+  {
+   "id": "yt-randy",
+   "site": "https://www.youtube.com/channel/UC1BEWsyH1DwDA_8rNiCY3ug"
+  },
+  {
+   "id": "bump2",
+   "site": "https://www.bump.fr/"
+  }
+ ],
+ "files": {
+  "summary-2026/raw/logos/amg/inline.webp": "https://amg.gg/images/ui/AMG-Inline-Logo-Dark-BG-1.webp",
+  "summary-2026/raw/logos/amg/mark.svg": "https://amg.gg/images/ui/logomark-white.svg",
+  "summary-2026/raw/logos/loaded/logo.svg": "https://www.loaded.gg/wp-content/themes/loaded/images/logo.svg"
+ }
+}
