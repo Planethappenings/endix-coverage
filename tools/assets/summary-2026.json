@@ -1,0 +1,498 @@
+{
+ "out": "summary-2026/raw",
+ "logos": [
+  {
+   "id": "505-games",
+   "wiki": "505_Games",
+   "site": "https://505games.com"
+  },
+  {
+   "id": "aesir",
+   "site": "https://aesir-interactive.com"
+  },
+  {
+   "id": "amazon-games",
+   "wiki": "Amazon_Games",
+   "site": "https://www.amazongames.com"
+  },
+  {
+   "id": "aniplex",
+   "wiki": "Aniplex",
+   "site": "https://www.aniplex.co.jp/eng/"
+  },
+  {
+   "id": "bonfire",
+   "wiki": "Bonfire_Studios",
+   "site": "https://www.bonfirestudios.com"
+  },
+  {
+   "id": "daybreak",
+   "wiki": "Daybreak_Game_Company",
+   "site": "https://www.daybreakgames.com"
+  },
+  {
+   "id": "dlala",
+   "wiki": "Dlala_Studios",
+   "site": "https://www.dlalastudios.com"
+  },
+  {
+   "id": "ea",
+   "wiki": "Electronic_Arts",
+   "site": "https://www.ea.com"
+  },
+  {
+   "id": "epic",
+   "wiki": "Epic_Games",
+   "site": "https://www.epicgames.com/site/en-US/home"
+  },
+  {
+   "id": "funcom",
+   "wiki": "Funcom",
+   "site": "https://www.funcom.com"
+  },
+  {
+   "id": "gsc",
+   "wiki": "GSC_Game_World",
+   "site": "https://www.gsc-game.com"
+  },
+  {
+   "id": "ioi",
+   "wiki": "IO_Interactive",
+   "site": "https://ioi.dk"
+  },
+  {
+   "id": "kakao",
+   "wiki": "Kakao_Games",
+   "site": "https://www.kakaogames.com"
+  },
+  {
+   "id": "keen",
+   "wiki": "Keen_Games",
+   "site": "https://www.keengames.com"
+  },
+  {
+   "id": "kwalee",
+   "wiki": "Kwalee",
+   "site": "https://www.kwalee.com"
+  },
+  {
+   "id": "level-infinite",
+   "wiki": "Level_Infinite",
+   "site": "https://www.levelinfinite.com"
+  },
+  {
+   "id": "netease",
+   "wiki": "NetEase_Games",
+   "site": "https://www.neteasegames.com"
+  },
+  {
+   "id": "next-genium",
+   "site": "https://next-genium.com"
+  },
+  {
+   "id": "north-beach",
+   "site": "https://www.northbeachgames.com"
+  },
+  {
+   "id": "owlcat",
+   "wiki": "Owlcat_Games",
+   "site": "https://owlcatgames.com"
+  },
+  {
+   "id": "pearl-abyss",
+   "wiki": "Pearl_Abyss",
+   "site": "https://www.pearlabyss.com"
+  },
+  {
+   "id": "resolution",
+   "wiki": "Resolution_Games",
+   "site": "https://www.resolutiongames.com"
+  },
+  {
+   "id": "royalcrow",
+   "site": "https://www.wastethefallen.com"
+  },
+  {
+   "id": "sega",
+   "wiki": "Sega",
+   "site": "https://www.sega.com"
+  },
+  {
+   "id": "santa-barbara",
+   "site": "https://sb.games"
+  },
+  {
+   "id": "skystone",
+   "site": "https://skystone.games"
+  },
+  {
+   "id": "squanch",
+   "wiki": "Squanch_Games",
+   "site": "https://www.squanchgames.com"
+  },
+  {
+   "id": "square-enix",
+   "wiki": "Square_Enix",
+   "site": "https://www.square-enix-games.com"
+  },
+  {
+   "id": "thq",
+   "wiki": "THQ_Nordic",
+   "site": "https://www.thqnordic.com"
+  },
+  {
+   "id": "techland",
+   "wiki": "Techland",
+   "site": "https://techland.net"
+  },
+  {
+   "id": "thera",
+   "site": "https://worldofseabattle.com"
+  },
+  {
+   "id": "ubisoft",
+   "wiki": "Ubisoft",
+   "site": "https://www.ubisoft.com"
+  },
+  {
+   "id": "vertigo",
+   "wiki": "Vertigo_Games",
+   "site": "https://www.vertigo-games.com"
+  },
+  {
+   "id": "jmg",
+   "site": "https://joined.media"
+  },
+  {
+   "id": "player4",
+   "site": "https://player4.gg"
+  },
+  {
+   "id": "wehype",
+   "site": "https://wehype.com"
+  },
+  {
+   "id": "lurkit",
+   "site": "https://lurkit.com"
+  },
+  {
+   "id": "loaded",
+   "site": "https://loaded.gg"
+  },
+  {
+   "id": "gamesight",
+   "site": "https://gamesight.io"
+  },
+  {
+   "id": "bump",
+   "site": "https://bump.fr"
+  },
+  {
+   "id": "black-soup",
+   "site": "https://blacksoup.gg"
+  },
+  {
+   "id": "postmodern",
+   "site": "https://postmodernagency.com"
+  },
+  {
+   "id": "cross-realm",
+   "site": "https://crossrealm.com"
+  },
+  {
+   "id": "fourth-floor",
+   "site": "https://fourthfloorcreative.co"
+  },
+  {
+   "id": "gameinfluencer",
+   "site": "https://gameinfluencer.com"
+  },
+  {
+   "id": "mi-five",
+   "site": "https://mi5communications.com"
+  },
+  {
+   "id": "the-path",
+   "site": "https://thepath.agency"
+  },
+  {
+   "id": "1minus1",
+   "site": "https://1minus1.com"
+  },
+  {
+   "id": "amg",
+   "site": "https://amg.gg"
+  }
+ ],
+ "covers": [
+  {
+   "id": "fortnite",
+   "slugs": [
+    "fortnite"
+   ]
+  },
+  {
+   "id": "odin",
+   "slugs": [
+    "odin-valhalla-rising"
+   ]
+  },
+  {
+   "id": "titan-quest-2",
+   "slugs": [
+    "titan-quest-ii"
+   ]
+  },
+  {
+   "id": "world-of-sea-battle",
+   "slugs": [
+    "world-of-sea-battle"
+   ]
+  },
+  {
+   "id": "reanimal",
+   "slugs": [
+    "reanimal"
+   ]
+  },
+  {
+   "id": "everwind",
+   "slugs": [
+    "everwind"
+   ]
+  },
+  {
+   "id": "dying-light-the-beast",
+   "slugs": [
+    "dying-light-the-beast"
+   ]
+  },
+  {
+   "id": "tides-of-tomorrow",
+   "slugs": [
+    "tides-of-tomorrow"
+   ]
+  },
+  {
+   "id": "gothic-remake",
+   "slugs": [
+    "gothic-1-remake",
+    "gothic-remake",
+    "gothic-1-remake--1"
+   ]
+  },
+  {
+   "id": "luna-abyss",
+   "slugs": [
+    "luna-abyss"
+   ]
+  },
+  {
+   "id": "fatekeeper",
+   "slugs": [
+    "fatekeeper"
+   ]
+  },
+  {
+   "id": "arizona-sunshine",
+   "slugs": [
+    "arizona-sunshine-remake",
+    "arizona-sunshine",
+    "arizona-sunshine-2"
+   ]
+  },
+  {
+   "id": "high-on-life-2",
+   "slugs": [
+    "high-on-life-2"
+   ]
+  },
+  {
+   "id": "007-first-light",
+   "slugs": [
+    "007-first-light"
+   ]
+  },
+  {
+   "id": "everrail",
+   "slugs": [
+    "everrail"
+   ]
+  },
+  {
+   "id": "expeditions-samurai",
+   "slugs": [
+    "expeditions-samurai",
+    "expedition-samurai"
+   ]
+  },
+  {
+   "id": "waste-the-fallen",
+   "slugs": [
+    "waste-the-fallen"
+   ]
+  },
+  {
+   "id": "battlefield-6",
+   "slugs": [
+    "battlefield-6"
+   ]
+  },
+  {
+   "id": "aliens-fireteam-elite-2",
+   "slugs": [
+    "aliens-fireteam-elite-2"
+   ]
+  },
+  {
+   "id": "stalker-2",
+   "slugs": [
+    "s-t-a-l-k-e-r-2-heart-of-chornobyl-cost-of-hope",
+    "stalker-2-heart-of-chornobyl-cost-of-hope",
+    "s-t-a-l-k-e-r-2-cost-of-hope",
+    "s-t-a-l-k-e-r-2-heart-of-chornobyl"
+   ]
+  },
+  {
+   "id": "crazy-taxi",
+   "slugs": [
+    "crazy-taxi-world-tour",
+    "crazy-taxi--1",
+    "crazy-taxi-2026"
+   ]
+  },
+  {
+   "id": "murals",
+   "slugs": [
+    "murals"
+   ]
+  },
+  {
+   "id": "ffxiv",
+   "slugs": [
+    "final-fantasy-xiv-online",
+    "final-fantasy-xiv-a-realm-reborn"
+   ]
+  },
+  {
+   "id": "voidwood",
+   "slugs": [
+    "voidwood"
+   ]
+  },
+  {
+   "id": "slashzero",
+   "slugs": [
+    "slashzero",
+    "slash-zero"
+   ]
+  },
+  {
+   "id": "stranded-deep-2",
+   "slugs": [
+    "stranded-deep-2"
+   ]
+  },
+  {
+   "id": "the-guild-europa-1410",
+   "slugs": [
+    "the-guild-europa-1410"
+   ]
+  },
+  {
+   "id": "dune-awakening",
+   "slugs": [
+    "dune-awakening"
+   ]
+  },
+  {
+   "id": "nivalis",
+   "slugs": [
+    "nivalis"
+   ]
+  },
+  {
+   "id": "way-of-the-hunter-2",
+   "slugs": [
+    "way-of-the-hunter-2"
+   ]
+  },
+  {
+   "id": "enshrouded",
+   "slugs": [
+    "enshrouded"
+   ]
+  },
+  {
+   "id": "grimkeep",
+   "slugs": [
+    "grimkeep"
+   ]
+  },
+  {
+   "id": "crimson-desert",
+   "slugs": [
+    "crimson-desert"
+   ]
+  },
+  {
+   "id": "where-winds-meet",
+   "slugs": [
+    "where-winds-meet"
+   ]
+  },
+  {
+   "id": "godreaper",
+   "slugs": [
+    "godreaper"
+   ]
+  },
+  {
+   "id": "arkheron",
+   "slugs": [
+    "arkheron"
+   ]
+  },
+  {
+   "id": "blind-descent",
+   "slugs": [
+    "blind-descent"
+   ]
+  },
+  {
+   "id": "rayman-legends-retold",
+   "slugs": [
+    "rayman-legends-retold"
+   ]
+  },
+  {
+   "id": "fate-extra-record",
+   "slugs": [
+    "fate-slash-extra-record",
+    "fate-extra-record"
+   ]
+  },
+  {
+   "id": "rogue-trader",
+   "slugs": [
+    "warhammer-40000-rogue-trader"
+   ]
+  },
+  {
+   "id": "tomb-raider-loa",
+   "slugs": [
+    "tomb-raider-legacy-of-atlantis"
+   ]
+  }
+ ],
+ "files": {
+  "summary-2026/img/avatars/rage.jpg": "https://yt3.googleusercontent.com/3TlufKydntExNT_c7TULN3BosQs2ClqYTDrLSl_xCF-jhriazbq8XzD9C377agd_PLSjqHdp=s240-c-k-c0x00ffffff-no-rj",
+  "summary-2026/img/avatars/captain.jpg": "https://yt3.googleusercontent.com/ytc/AIdro_lF06n7yXV4O7GDR0xRe2En7-n6X2Mio6ymHT1o8vVdZ-g=s240-c-k-c0x00ffffff-no-rj",
+  "summary-2026/img/avatars/retro.jpg": "https://yt3.ggpht.com/90Sj2UwaIwuNJ79aKOt7JkGMTRKgGinA1NcstCU3GwPCwuPeqSArw2B6z1E754Sy2q6GP2ib=s240-c-k-c0x00ffffff-no-rj",
+  "summary-2026/img/avatars/cloudual.jpg": "https://yt3.ggpht.com/FuMmLDSa4Ooa9DtVScFPp1pK4P18kjR9nY5vQ38CBvCoC8st0HLJucAlXH909jUucjvOngVhyyo=s240-c-k-c0x00ffffff-no-rj",
+  "summary-2026/img/avatars/gem.jpg": "https://yt3.ggpht.com/t0wekIlzDy2LWG2LLtDUiDa84Te7KyLygjmtO3aXytR23UKD-ofXwtHdxm1wj-pZknyj7mtzyw=s240-c-k-c0x00ffffff-no-rj",
+  "summary-2026/img/avatars/explorer.jpg": "https://yt3.ggpht.com/uSjYOAMNcoJrQOJEJFXLOupitglGU_cBSaDFn96MCjMksM0c2hoAdptilUrpZ9uTdglRcKGi=s240-c-k-c0x00ffffff-no-rj",
+  "summary-2026/img/avatars/jaffe.jpg": "https://yt3.googleusercontent.com/FpEKToeTl-YhbfTMINqhrOb1mJv9CFSX2-FMxEpj5jfYmImNbsPBgO4Fv_j-Iw-6hKhVXUN35A=s240-c-k-c0x00ffffff-no-rj",
+  "summary-2026/img/avatars/ettnix.jpg": "https://yt3.googleusercontent.com/ytc/AIdro_lsk32vQTIqc3TBV2QLv4zsAeZBhXAzrbxM_UOCLMGScFI=s240-c-k-c0x00ffffff-no-rj"
+ }
+}

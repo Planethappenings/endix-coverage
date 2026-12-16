@@ -1,0 +1,22 @@
+name: Fetch assets
+# Downloads logos, box arts and other images listed in a spec file into the repo, then commits them.
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "Spec file in tools/assets/"
+        default: "summary-2026.json"
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install beautifulsoup4 requests >/dev/null
+      - run: python3 tools/assets/fetch.py "tools/assets/${{ inputs.spec }}"
+      - run: |
+          git config user.name "asset-bot"; git config user.email "asset-bot@users.noreply.github.com"
+          git add -A summary-2026 tools/assets
+          git commit -m "Fetch assets: ${{ inputs.spec }}" || echo "nothing new"
+          git pull --rebase && git push
