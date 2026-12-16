@@ -23,6 +23,10 @@ for i,g in enumerate(games): rows[i%3].append(g)
 durs=['74s','92s','66s']
 def boxes(lst,hidden=False):
     return ''.join(f'<div class="box"{" aria-hidden=\"true\"" if hidden else ""}><img src="img/covers/{g["c"]}.jpg" alt="{"" if hidden else esc(g["t"])}" width="300" height="400" loading="lazy"></div>' for g in lst)
+trows=[[],[],[],[],[]]
+for i,g in enumerate(games[::-1]): trows[i%5].append(g)
+tdurs=['90s','70s','110s','80s','100s']
+TALKROWS=''.join(f'<div class="talk-row" style="--dur:{tdurs[k]}">'+''.join(f'<img src="img/covers/{g["c"]}.jpg" alt="" width="300" height="400" loading="lazy">' for g in r+r)+'</div>' for k,r in enumerate(trows))
 ROWS=''.join(f'<div class="row" style="--dur:{durs[k]}">{boxes(r)}{boxes(r,True)}</div>' for k,r in enumerate(rows))
 STUD=''.join(f'<div class="cell">{logo(s["id"],s["name"],50)}</div>' for s in sorted(D['studios'],key=lambda s:s['name'].lower()))
 AG=''.join(f'<div class="cell">{logo(p["id"],p["name"],60)}</div>' for p in D['partners'])
@@ -54,7 +58,7 @@ TEAM=''.join(f'<article class="member rv"><div class="member-pic"><img src="img/
 print('clips',[c for t,c in picks])
 vm=S['views']/1e6
 out=open(T+'template.html').read()
-for k,v in {'%%ROWS%%':ROWS,'%%STUDIOS%%':STUD,'%%AGENCIES%%':AG,'%%BARS%%':bars,'%%SHARE%%':str(share),'%%CLIPS%%':CLIPS,'%%TEAM%%':TEAM,
+for k,v in {'%%ROWS%%':ROWS,'%%STUDIOS%%':STUD,'%%AGENCIES%%':AG,'%%BARS%%':bars,'%%SHARE%%':str(share),'%%CLIPS%%':CLIPS,'%%TALKROWS%%':TALKROWS,'%%TEAM%%':TEAM,
  '%%CONTACT%%':CONTACT,'%%NCAMP%%':str(S['campaigns']),'%%NGAMES%%':str(S['games']),'%%VIEWS%%':f"{vm:.1f}",'%%NPOSTS%%':str(S['posts']),'%%NPART%%':str(S['partners']),'%%NSTUD%%':str(S['studios'])}.items():
     out=out.replace(k,v)
 assert '%%' not in out, out[out.index('%%')-40:out.index('%%')+40]

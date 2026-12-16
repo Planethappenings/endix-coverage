@@ -165,7 +165,25 @@ section{padding-top:var(--gap)}
 .method p{max-width:70ch}
 .bigname{font-size:clamp(96px,20.5vw,400px);font-weight:800;letter-spacing:-.055em;line-height:.8;white-space:nowrap;padding-left:calc(var(--m) - .04em);transform:translateY(22%);margin-top:12px}
 
-.end{height:var(--gap)}
+/* closing: let's talk, over a tilted wall of this year's box art */
+.talk{position:relative;min-height:100svh;margin-top:var(--gap);padding:0;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#05080f;isolation:isolate}
+.talk-wall{position:absolute;left:50%;top:50%;width:170vw;display:flex;flex-direction:column;gap:22px;transform:translate(-50%,-50%) perspective(1400px) rotateX(22deg) rotateZ(-9deg);z-index:-2}
+.talk-row{display:flex;gap:22px;width:max-content;animation:slide var(--dur,80s) linear infinite}
+.talk-row img{width:clamp(110px,10vw,170px);aspect-ratio:3/4;object-fit:cover;border-radius:12px;flex:none}
+.talk-scrim{position:absolute;inset:0;z-index:-1;background:radial-gradient(circle clamp(260px,30vw,460px) at var(--mx,80%) var(--my,26%),rgba(5,8,15,.34),rgba(5,8,15,.88) 70%,rgba(5,8,15,.94))}
+@media (hover:none){.talk-scrim{background:rgba(5,8,15,.82)}}
+.talk-in{position:relative;text-align:center;padding:0 var(--m)}
+.talk h2{font-size:clamp(64px,11vw,190px);letter-spacing:-.05em;line-height:.9;text-shadow:0 2px 40px rgba(5,8,15,.6)}
+.talk h2 span{display:inline-block}
+.anim .talk h2 span{transform:translateY(60%) rotate(4deg);opacity:0;transition:transform 1s var(--ease),opacity 1s var(--ease);transition-delay:var(--d,0ms)}
+.anim .talk.in h2 span{transform:none;opacity:1}
+.talk-sub{font-size:var(--t-lead);color:#c9d2e3;margin-top:28px}
+.talk-act{display:flex;align-items:center;justify-content:center;gap:26px;margin-top:40px;flex-wrap:wrap}
+.talk .btn{min-height:62px;padding:0 36px;font-size:18px}
+.talk-foot{position:absolute;left:var(--m);right:var(--m);bottom:24px;display:flex;justify-content:flex-start;gap:24px;align-items:center;font-size:var(--t-small);color:var(--soft)}
+.talk-foot img{height:15px;width:auto}
+.talk-foot a{text-decoration:none;transition:color .18s}
+.talk-foot a:hover{color:var(--ink)}
 
 /* back to top */
 .totop{position:fixed;right:var(--m);bottom:28px;z-index:40;width:54px;height:54px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease),background-color .2s}
@@ -187,7 +205,7 @@ section{padding-top:var(--gap)}
 .anim .hero h1 span{display:inline-block;transform:translateY(40%);opacity:0;animation:rise .9s var(--ease) forwards;animation-delay:var(--d,0ms)}
 @keyframes rise{to{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){
-  .row,.clips-row{animation:none}
+  .row,.clips-row,.talk-row{animation:none}
   .rows,.clips{overflow-x:auto}
   .btn,.btn span,.box img,.cell img{transition:none}
 }
@@ -238,6 +256,10 @@ section{padding-top:var(--gap)}
   .method{flex-direction:column}
   .bigname{font-size:19.5vw}
   .totop{bottom:20px;width:48px;height:48px}
+  .talk-wall{width:260vw;gap:12px}
+  .talk-row{gap:12px}
+  .talk h2{font-size:17vw}
+  .talk-foot{bottom:18px}
 }
 </style>
 </head>
@@ -325,8 +347,17 @@ section{padding-top:var(--gap)}
   </div>
   <div class="team spot-cards">%%TEAM%%</div>
 </section>
+<section class="talk" id="talk" aria-labelledby="h-talk">
+  <div class="talk-wall" aria-hidden="true">%%TALKROWS%%</div>
+  <div class="talk-scrim"></div>
+  <div class="talk-in">
+    <h2 id="h-talk"><span>Let's</span> <span style="--d:90ms">talk</span> <span style="--d:180ms">2027</span></h2>
+    <p class="talk-sub">Your next launch, in front of our creators' audiences.</p>
+    <div class="talk-act"><a class="btn magnetic" href="%%CONTACT%%"><span>Get in touch</span></a><a class="link" href="#team">See the talents</a></div>
+  </div>
+  <div class="talk-foot"><img src="img/hn-wordmark.png" alt="Hello Nord" width="757" height="96"><a href="https://hellonord.se">hellonord.se</a></div>
+</section>
 </main>
-<div class="end" aria-hidden="true"></div>
 
 <button class="totop magnetic" id="totop" aria-label="Back to the top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
@@ -376,7 +407,7 @@ window.addEventListener('DOMContentLoaded', function(){
   function closeMenu(){ menu.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); }
   mb.addEventListener('click', function(){
     if (!menu.children.length) {
-      [['#games','Games'],['#studios','Studios'],['#agencies','Agencies'],['#platforms','Platforms'],['#most-watched','Most watched'],['#team','Talents'],[menu.dataset.contact,'Work with us']].forEach(function(l){
+      [['#games','Games'],['#studios','Studios'],['#agencies','Agencies'],['#platforms','Platforms'],['#most-watched','Most watched'],['#team','Talents'],['#talk',"Let's talk"],[menu.dataset.contact,'Work with us']].forEach(function(l){
         var li = document.createElement('li'), a = document.createElement('a'); a.href = l[0]; a.textContent = l[1];
         a.addEventListener('click', function(e){ if (goTo(l[0])) { e.preventDefault(); closeMenu(); } }); li.appendChild(a); menu.appendChild(li); });
     }
@@ -386,6 +417,9 @@ window.addEventListener('DOMContentLoaded', function(){
   // scroll reveal, played once
   var els = document.querySelectorAll('.rv');
   document.querySelectorAll('section, footer').forEach(function(s){ s.querySelectorAll('.rv').forEach(function(e,i){ e.style.setProperty('--d', Math.min(i,4)*70 + 'ms'); }); });
+  var talk = document.getElementById('talk');
+  if (anim) { var to = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { talk.classList.add('in'); to.disconnect(); } }); }, { threshold: .35 }); to.observe(talk); }
+  else talk.classList.add('in');
   if (anim) { var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px 12% 0px' }); els.forEach(function(e){ io.observe(e); }); }
   else els.forEach(function(e){ e.classList.add('in'); });
 
@@ -422,6 +456,8 @@ window.addEventListener('DOMContentLoaded', function(){
   });
 
   // spotlight on the logo walls: lights the borders and logos near the cursor
+  talk.addEventListener('mousemove', function(e){ var r = talk.getBoundingClientRect(); talk.style.setProperty('--mx', (e.clientX - r.left) + 'px'); talk.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
+  talk.addEventListener('mouseleave', function(){ talk.style.removeProperty('--mx'); talk.style.removeProperty('--my'); });
   document.querySelectorAll('.member').forEach(function(c){
     c.addEventListener('mousemove', function(e){ var r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
     c.addEventListener('mouseleave', function(){ c.style.removeProperty('--mx'); c.style.removeProperty('--my'); });
