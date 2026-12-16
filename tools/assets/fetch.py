@@ -86,6 +86,14 @@ for path, url in spec.get("files", {}).items():
     rep = report.setdefault("file:" + path, [])
     d, f = os.path.split(path); name = os.path.splitext(f)[0]
     save(d, name, url, rep)
+for u in spec.get("resolve", []):
+    rep = report.setdefault("resolve:" + u, [])
+    try:
+        r = get(u)
+        ids = sorted(set(re.findall(r"(?:/reel/|/videos/|video_id\W{1,3}|v=)(\d{9,20})", r.url + " " + r.text[:400000])))[:6]
+        og = BeautifulSoup(r.text, "html.parser").find("meta", property="og:url")
+        rep.append({"final": r.url, "status": r.status_code, "og": og.get("content") if og else None, "ids": ids, "hist": [h.headers.get("location") for h in r.history][:4]})
+    except Exception as ex: rep.append(f"error {ex}")
 os.makedirs(OUT, exist_ok=True)
 json.dump(report, open(f"{OUT}/report-{os.path.basename(sys.argv[1])}", "w"), indent=1)
 print(json.dumps(report, indent=1)[:3000])
