@@ -695,9 +695,7 @@ var D = {
    "game": "007 First Light",
    "cover": "007-first-light",
    "views": 7511705,
-   "date": "2026-07-02",
    "url": "https://www.tiktok.com/@captaineggcellent/video/7658034283332029718",
-   "posts": 8,
    "plat": [
     [
      "TikTok",
@@ -723,9 +721,7 @@ var D = {
    "game": "S.T.A.L.K.E.R. 2: Cost of Hope",
    "cover": "stalker-2-coh",
    "views": 6913343,
-   "date": "2026-08-28",
    "url": "https://www.tiktok.com/@explorerdotgames/video/7678716021464632596",
-   "posts": 3,
    "plat": [
     [
      "TikTok",
@@ -747,9 +743,7 @@ var D = {
    "game": "High on Life 2",
    "cover": "high-on-life-2",
    "views": 2276764,
-   "date": "2026-07-01",
    "url": "https://www.facebook.com/share/r/1DdW1HYaKV/",
-   "posts": 4,
    "plat": [
     [
      "Facebook",
@@ -775,9 +769,7 @@ var D = {
    "game": "GrimKeep",
    "cover": "grimkeep",
    "views": 2209408,
-   "date": "2026-10-19",
    "url": "https://www.tiktok.com/t/ZPLAdq92p/",
-   "posts": 4,
    "plat": [
     [
      "TikTok",
@@ -803,9 +795,7 @@ var D = {
    "game": "GrimKeep",
    "cover": "grimkeep",
    "views": 1350808,
-   "date": "2026-11-30",
    "url": "https://www.tiktok.com/@retroforthefirsttime/video/7714067272180059399",
-   "posts": 3,
    "plat": [
     [
      "TikTok",
@@ -827,9 +817,7 @@ var D = {
    "game": "EverRail",
    "cover": "everrail",
    "views": 1286364,
-   "date": "2026-07-21",
    "url": "https://www.facebook.com/reel/1696098294937165",
-   "posts": 4,
    "plat": [
     [
      "Facebook",
@@ -855,9 +843,7 @@ var D = {
    "game": "Way of the Hunter 2",
    "cover": "way-of-the-hunter-2",
    "views": 1096097,
-   "date": "2026-10-01",
    "url": "https://www.tiktok.com/@gemgamingnetwork/video/7691775342339443999",
-   "posts": 4,
    "plat": [
     [
      "TikTok",
@@ -883,9 +869,7 @@ var D = {
    "game": "Arizona Sunshine",
    "cover": "arizona-sunshine",
    "views": 781351,
-   "date": "2026-06-08",
    "url": "https://www.tiktok.com/@randysulei/video/7649121656815766805",
-   "posts": 3,
    "plat": [
     [
      "TikTok",
@@ -898,6 +882,102 @@ var D = {
     [
      "Instagram",
      18080
+    ]
+   ]
+  },
+  {
+   "cr": "explorer",
+   "creator": "Games Explorer",
+   "game": "Tides of Tomorrow",
+   "cover": "tides-of-tomorrow",
+   "views": 780829,
+   "url": "https://vt.tiktok.com/ZSx8as9Jv/",
+   "plat": [
+    [
+     "TikTok",
+     690000
+    ],
+    [
+     "Instagram",
+     65481
+    ],
+    [
+     "YouTube",
+     25348
+    ]
+   ]
+  },
+  {
+   "cr": "captain",
+   "creator": "Captain Eggcellent",
+   "game": "REANIMAL",
+   "cover": "reanimal",
+   "views": 772543,
+   "url": "https://www.tiktok.com/@captaineggcellent/video/7671792023564815638",
+   "plat": [
+    [
+     "TikTok",
+     721500
+    ],
+    [
+     "YouTube",
+     23801
+    ],
+    [
+     "Instagram",
+     20163
+    ],
+    [
+     "Facebook",
+     7079
+    ]
+   ]
+  },
+  {
+   "cr": "cloudual",
+   "creator": "Cloudual",
+   "game": "GrimKeep",
+   "cover": "grimkeep",
+   "views": 674268,
+   "url": "https://www.instagram.com/reel/DgfTgUKBaX2/",
+   "plat": [
+    [
+     "Instagram",
+     444650
+    ],
+    [
+     "TikTok",
+     222600
+    ],
+    [
+     "Facebook",
+     5544
+    ],
+    [
+     "YouTube",
+     1474
+    ]
+   ]
+  },
+  {
+   "cr": "explorer",
+   "creator": "Games Explorer",
+   "game": "Arkheron",
+   "cover": "arkheron",
+   "views": 556004,
+   "url": "https://www.tiktok.com/@explorerdotgames/video/7712452891675528469",
+   "plat": [
+    [
+     "TikTok",
+     385400
+    ],
+    [
+     "Instagram",
+     97230
+    ],
+    [
+     "YouTube",
+     73374
     ]
    ]
   }
@@ -1174,5 +1254,71 @@ var D = {
    72,
    80
   ]
- }
+ },
+ "team": [
+  {
+   "id": "captain",
+   "name": "Captain Eggcellent",
+   "meta": "United Kingdom",
+   "reach": "1.6M followers",
+   "where": "YouTube, TikTok, Instagram, Facebook",
+   "kit": "https://july.bio/CaptainEggcellent"
+  },
+  {
+   "id": "rage",
+   "name": "RageGamingVideos",
+   "meta": "United Kingdom",
+   "reach": "1.43M subscribers",
+   "where": "YouTube",
+   "kit": "https://july.bio/ragegamingvideos"
+  },
+  {
+   "id": "retro",
+   "name": "Retro For The First Time",
+   "meta": "Canada",
+   "reach": "244K followers",
+   "where": "TikTok, Instagram, YouTube, Facebook",
+   "kit": "https://july.bio/rftft"
+  },
+  {
+   "id": "explorer",
+   "name": "Games Explorer",
+   "meta": "Australia",
+   "reach": "194K followers",
+   "where": "TikTok, Instagram, YouTube, Facebook",
+   "kit": "https://july.bio/gamesexplorer"
+  },
+  {
+   "id": "ettnix",
+   "name": "Ettnix",
+   "meta": "Sweden",
+   "reach": "168K followers",
+   "where": "Twitch, YouTube",
+   "kit": "https://july.bio/ettnix"
+  },
+  {
+   "id": "gem",
+   "name": "Gem Gaming Network",
+   "meta": "United States",
+   "reach": "137K followers",
+   "where": "TikTok, Instagram, YouTube, Facebook",
+   "kit": "https://july.bio/gemgamingnetwork"
+  },
+  {
+   "id": "cloudual",
+   "name": "Cloudual",
+   "meta": "United States",
+   "reach": "110K followers",
+   "where": "Instagram, TikTok, Facebook, YouTube",
+   "kit": "https://july.bio/cloudual"
+  },
+  {
+   "id": "jaffe",
+   "name": "David Jaffe",
+   "meta": "Creator of God of War",
+   "reach": "66K followers",
+   "where": "YouTube, TikTok, Instagram, X",
+   "kit": "https://july.bio/davidjaffe"
+  }
+ ]
 };

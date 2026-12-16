@@ -121,46 +121,35 @@ section{padding-top:var(--gap)}
 .anim .bar:not(.in) .bar-fill{transform:scaleX(0)}
 .bar-note{color:var(--soft);margin-top:10px}
 
-/* most watched */
-.top h2{max-width:14ch;margin-bottom:64px}
-.top .grid{align-items:start}
-.feat{grid-column:1/6}
-.feat-img{width:100%;max-width:380px;aspect-ratio:3/4;perspective:900px}
-.feat-img img{width:100%;height:100%;object-fit:cover;border-radius:14px;transform:rotateX(var(--rx,0)) rotateY(var(--ry,0));transition:transform .5s var(--ease)}
-.feat-img.tilting img{transition:transform .08s linear}
-.feat-views{font-size:var(--t-h2);font-weight:800;letter-spacing:-.035em;line-height:1;margin-top:28px}
-.feat-title{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:var(--t-lead);font-weight:700;letter-spacing:-.01em;margin-top:14px}
-.feat-plat{color:var(--soft);margin-top:8px}
-.feat .watch{margin-top:18px;display:inline-block}
+/* most watched: the posts themselves, rolling right to left */
+.top .head{margin-bottom:48px}
+.clips{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%);padding:10px 0}
+.clips-row{display:flex;gap:20px;width:max-content;animation:slide 64s linear infinite}
+.clips-row:hover{animation-play-state:paused}
+.clip{position:relative;display:block;width:clamp(200px,18vw,276px);aspect-ratio:9/16;flex:none;border-radius:20px;overflow:hidden;background:var(--field);text-decoration:none;transform:translateY(0);transition:transform .4s var(--ease)}
+.clip:hover{transform:translateY(-8px)}
+.clip video,.clip > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.clip::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,15,0) 50%,rgba(5,8,15,.9) 100%);pointer-events:none}
+.clip-info{position:absolute;left:16px;right:16px;bottom:16px;z-index:1}
+.clip-views{display:block;font-size:clamp(30px,2.6vw,42px);font-weight:800;letter-spacing:-.035em;line-height:1}
+.clip-who{display:flex;align-items:center;gap:8px;font-weight:700;margin-top:10px;font-size:var(--t-small)}
+.clip-who img{width:24px;height:24px;border-radius:50%}
+.clip-game{display:block;font-size:var(--t-small);color:#c9d2e3;margin-top:4px}
 .av{border-radius:50%;flex:none}
-.toplist{grid-column:7/13;list-style:none;display:flex;flex-direction:column;gap:12px}
-.toprow{display:grid;grid-template-columns:72px 1fr auto;gap:20px;align-items:center;padding:12px;margin:0 -12px;border-radius:16px;transition:background-color .2s}
-.toprow:hover{background:var(--field)}
-.toprow-cover{width:72px;height:96px;object-fit:cover;border-radius:8px}
-.toprow-title{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:var(--t-body)}
-.toprow-plat{color:var(--soft);margin-top:6px}
-.toprow-end{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
-.toprow-views{font-size:var(--t-lead);font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-.watch{font-size:var(--t-small);font-weight:700;color:var(--accent);text-decoration:underline;text-underline-offset:4px;transition:color .18s}
-.watch:hover{color:var(--ink)}
 
-/* creators */
-.cr h2{padding-left:3vw;max-width:14ch;margin-bottom:80px}
-.cr .grid{align-items:start}
-.cr .lead{grid-column:1/5}
-.crtable{grid-column:6/13;border-collapse:collapse;width:100%}
-.crtable th{font-size:var(--t-small);font-weight:500;color:var(--soft);text-align:left;padding:0 0 14px}
-.crtable td{padding:12px 0;vertical-align:middle}
-.crtable tbody tr{transition:background-color .2s}
-.crtable tbody tr:hover{background:var(--field)}
-.crtable .num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;padding-right:clamp(12px,2vw,36px);width:1%}
-.crtable th.num{padding-right:clamp(12px,2vw,36px)}
-.cr-who{display:flex;align-items:center;gap:14px;font-weight:700}
-.cr-who img{border-radius:50%;transition:transform .3s var(--ease)}
-.crtable tbody tr:hover .cr-who img{transform:scale(1.12)}
-.cr-who a{text-decoration:none;transition:color .18s}
-.cr-who a:hover{color:var(--accent)}
-.cr-where{color:var(--soft)}
+/* meet the team */
+.team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.member{position:relative;background:var(--field);border-radius:24px;padding:14px 14px 22px;display:flex;flex-direction:column;perspective:900px;overflow:hidden;isolation:isolate}
+.member::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:radial-gradient(300px circle at var(--mx,-999px) var(--my,-999px),rgba(140,195,255,.75),transparent 60%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;z-index:2;pointer-events:none}
+.member-pic{aspect-ratio:1;border-radius:16px;overflow:hidden}
+.member-pic img{width:100%;height:100%;object-fit:cover;transform:rotateX(var(--rx,0)) rotateY(var(--ry,0)) scale(1.02);transition:transform .5s var(--ease)}
+.member.tilting .member-pic img{transition:transform .08s linear}
+.member h3{font-size:var(--t-lead);font-weight:800;letter-spacing:-.02em;line-height:1.15;margin:20px 6px 0}
+.member-meta{margin:6px 6px 0;color:var(--soft)}
+.member-reach{margin:18px 6px 0;font-size:clamp(28px,2.4vw,38px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.member-reach span{display:block;font-size:var(--t-small);font-weight:500;letter-spacing:0;color:var(--soft);margin-top:6px}
+.member-where{margin:14px 6px 0;font-size:var(--t-small);color:var(--soft)}
+.member .btn{margin:22px 6px 0;align-self:flex-start;min-height:46px;font-size:var(--t-small);padding:0 20px}
 
 /* close */
 .close{background:var(--inv);color:var(--inv-ink);margin-top:var(--gap);padding:clamp(80px,12vh,140px) 0 0;position:relative;overflow:hidden;display:flex;flex-direction:column}
@@ -196,8 +185,8 @@ section{padding-top:var(--gap)}
 .anim .hero h1 span{display:inline-block;transform:translateY(40%);opacity:0;animation:rise .9s var(--ease) forwards;animation-delay:var(--d,0ms)}
 @keyframes rise{to{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){
-  .row{animation:none}
-  .rows{overflow-x:auto}
+  .row,.clips-row{animation:none}
+  .rows,.clips{overflow-x:auto}
   .btn,.btn span,.box img,.cell img{transition:none}
 }
 
@@ -214,10 +203,7 @@ section{padding-top:var(--gap)}
   .agency-wall{--cols:3}
   .plat .lead,.plat .small,.bars{grid-column:1/13;grid-row:auto}
   .bars{margin-top:48px}
-  .feat,.toplist{grid-column:1/13}
-  .toplist{margin-top:56px}
-  .cr .lead,.crtable{grid-column:1/13}
-  .crtable{margin-top:48px}
+  .team{grid-template-columns:repeat(2,minmax(0,1fr))}
   .close-links{grid-column:1/13;margin-top:40px;flex-direction:row;flex-wrap:wrap;gap:20px}
 }
 /* phone */
@@ -240,11 +226,11 @@ section{padding-top:var(--gap)}
   .wall > .cell{width:calc((100% - (var(--cols) - 1) * 8px) / var(--cols))}
   .box{width:112px}
   .rows,.row{gap:12px}
-  .toprow{grid-template-columns:56px 1fr;row-gap:10px}
-  .toprow-cover{width:56px;height:75px}
-  .toprow-end{grid-column:2;flex-direction:row;align-items:baseline;gap:14px}
-  .cr h2{padding-left:0}
-  .crtable th:nth-child(4),.crtable td:nth-child(4){display:none}
+  .clip{width:200px}
+  .team{gap:12px}
+  .member{padding:10px 10px 18px;border-radius:18px}
+  .member h3{font-size:18px;margin-top:14px}
+  .member .btn{min-height:44px;padding:0 16px}
   .method{flex-direction:column}
   .bigname{font-size:19.5vw}
   .totop{bottom:20px;width:48px;height:48px}
@@ -260,7 +246,7 @@ section{padding-top:var(--gap)}
     <li class="opt"><a href="#studios">Studios</a></li>
     <li class="opt"><a href="#platforms">Platforms</a></li>
     <li class="opt"><a href="#most-watched">Most watched</a></li>
-    <li><a href="#creators">Creators</a></li>
+    <li><a href="#team">Team</a></li>
     <li><a class="btn magnetic" href="%%CONTACT%%"><span>Work with us</span></a></li>
   </ul></nav>
   <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
@@ -322,23 +308,20 @@ section{padding-top:var(--gap)}
   </div>
 </section>
 
-<section class="top wrap" id="most-watched" aria-labelledby="h-top">
-  <h2 id="h-top" class="rv">Most watched campaigns</h2>
-  <div class="grid">
-    %%TOPFEAT%%
-    <ol class="toplist">%%TOPREST%%</ol>
+<section class="top" id="most-watched" aria-labelledby="h-top">
+  <div class="wrap head">
+    <h2 id="h-top" class="rv">Most watched campaigns</h2>
+    <p class="lead rv">The sponsored posts that travelled furthest, with views added up across every platform they ran on.</p>
   </div>
+  <div class="clips"><div class="clips-row">%%CLIPS%%</div></div>
 </section>
 
-<section class="cr wrap" id="creators" aria-labelledby="h-cr">
-  <h2 id="h-cr" class="rv">Ten creators, one roster</h2>
-  <div class="grid">
-    <p class="lead rv">From launch Shorts to two hour streams and dedicated YouTube videos. Each creator only takes the games that fit their audience.</p>
-    <table class="crtable">
-      <thead><tr><th scope="col">Creator</th><th scope="col" class="num">Campaigns</th><th scope="col" class="num">Games</th><th scope="col">Where they post</th></tr></thead>
-      <tbody>%%CRROWS%%</tbody>
-    </table>
+<section class="wrap" id="team" aria-labelledby="h-team">
+  <div class="head">
+    <h2 id="h-team" class="rv">Meet the team</h2>
+    <p class="lead rv">The creators behind this year's numbers. Open a media kit for audience, reach and formats.</p>
   </div>
+  <div class="team spot-cards">%%TEAM%%</div>
 </section>
 </main>
 
@@ -350,7 +333,7 @@ section{padding-top:var(--gap)}
     </div>
     <ul class="close-links rv">
       <li><a href="https://hellonord.se">hellonord.se</a></li>
-      <li><a href="#creators">Our creators</a></li>
+      <li><a href="#team">Meet the team</a></li>
       <li><a href="#top">Back to the top</a></li>
     </ul>
   </div>
@@ -405,7 +388,7 @@ window.addEventListener('DOMContentLoaded', function(){
   function closeMenu(){ menu.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); }
   mb.addEventListener('click', function(){
     if (!menu.children.length) {
-      [['#games','Games'],['#studios','Studios'],['#agencies','Agencies'],['#platforms','Platforms'],['#most-watched','Most watched'],['#creators','Creators'],[menu.dataset.contact,'Work with us']].forEach(function(l){
+      [['#games','Games'],['#studios','Studios'],['#agencies','Agencies'],['#platforms','Platforms'],['#most-watched','Most watched'],['#team','Team'],[menu.dataset.contact,'Work with us']].forEach(function(l){
         var li = document.createElement('li'), a = document.createElement('a'); a.href = l[0]; a.textContent = l[1];
         a.addEventListener('click', function(e){ if (goTo(l[0])) { e.preventDefault(); closeMenu(); } }); li.appendChild(a); menu.appendChild(li); });
     }
@@ -418,6 +401,14 @@ window.addEventListener('DOMContentLoaded', function(){
   if (anim) { var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px 12% 0px' }); els.forEach(function(e){ io.observe(e); }); }
   else els.forEach(function(e){ e.classList.add('in'); });
 
+  // most watched: each post plays muted while it is on screen
+  var clips = document.querySelectorAll('.clip video');
+  if (!reduce && 'IntersectionObserver' in window) {
+    var vo = new IntersectionObserver(function(es){ es.forEach(function(e){ var v = e.target;
+      if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(function(){}); } else v.pause(); }); }, { rootMargin: '0px 200px' });
+    clips.forEach(function(v){ vo.observe(v); });
+  }
+
   if (!fine || reduce) return;
 
   // custom cursor
@@ -425,7 +416,7 @@ window.addEventListener('DOMContentLoaded', function(){
   var dot = document.querySelector('.cur'), ring = document.querySelector('.cur-ring'), mx = innerWidth/2, my = innerHeight/2, rx = mx, ry = my;
   addEventListener('mousemove', function(e){ mx = e.clientX; my = e.clientY; dot.style.transform = 'translate(' + mx + 'px,' + my + 'px)'; }, { passive: true });
   (function loop(){ rx += (mx - rx) * 0.18; ry += (my - ry) * 0.18; ring.style.transform = 'translate(' + rx + 'px,' + ry + 'px)'; requestAnimationFrame(loop); })();
-  document.querySelectorAll('a, button, .box').forEach(function(el){ el.addEventListener('mouseenter', function(){ ring.classList.add('big'); }); el.addEventListener('mouseleave', function(){ ring.classList.remove('big'); }); });
+  document.querySelectorAll('a, button, .box, .clip').forEach(function(el){ el.addEventListener('mouseenter', function(){ ring.classList.add('big'); }); el.addEventListener('mouseleave', function(){ ring.classList.remove('big'); }); });
 
   // magnetic buttons
   document.querySelectorAll('.magnetic').forEach(function(b){
@@ -436,13 +427,17 @@ window.addEventListener('DOMContentLoaded', function(){
   });
 
   // tilt on box art and the feature cover
-  document.querySelectorAll('.box, .feat-img').forEach(function(c){
+  document.querySelectorAll('.box, .member').forEach(function(c){
     c.addEventListener('mousemove', function(e){ var r = c.getBoundingClientRect(), px = (e.clientX - r.left)/r.width - .5, py = (e.clientY - r.top)/r.height - .5;
       c.classList.add('tilting'); c.style.setProperty('--ry', (px*16).toFixed(2) + 'deg'); c.style.setProperty('--rx', (-py*14).toFixed(2) + 'deg'); });
     c.addEventListener('mouseleave', function(){ c.classList.remove('tilting'); c.style.setProperty('--ry', '0deg'); c.style.setProperty('--rx', '0deg'); });
   });
 
   // spotlight on the logo walls: lights the borders and logos near the cursor
+  document.querySelectorAll('.member').forEach(function(c){
+    c.addEventListener('mousemove', function(e){ var r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
+    c.addEventListener('mouseleave', function(){ c.style.removeProperty('--mx'); c.style.removeProperty('--my'); });
+  });
   document.querySelectorAll('.spot').forEach(function(w){
     var cells = w.querySelectorAll('.cell');
     w.addEventListener('mousemove', function(e){ cells.forEach(function(c){ var r = c.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;

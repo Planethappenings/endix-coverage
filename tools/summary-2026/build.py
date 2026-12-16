@@ -35,9 +35,26 @@ toprest=''.join(f'<li class="toprow rv"><img class="toprow-cover" src="img/cover
 topfeature=f'''<figure class="feat rv"><div class="feat-img"><img src="img/covers/{t0["cover"]}.jpg" alt="{esc(t0["game"])} box art" width="300" height="400"></div>
 <figcaption><p class="feat-views">{fmt(t0["views"])}</p><p class="feat-title"><img class="av" src="img/avatars/{t0["cr"]}.jpg" alt="" width="36" height="36">{esc(t0["creator"])}<span class="soft"> on </span>{esc(t0["game"])}</p><p class="feat-plat">{platline(t0["plat"])}</p><a class="watch" href="{esc(t0["url"])}" target="_blank" rel="noopener">Watch the post</a></figcaption></figure>'''
 crrows=''.join(f'<tr class="rv"><td class="cr-who"><img src="img/avatars/{c["id"]}.jpg" alt="" width="44" height="44" loading="lazy"><a href="{esc(c["url"])}" target="_blank" rel="noopener">{esc(c["name"])}</a></td><td class="num">{c["campaigns"]}</td><td class="num">{c["games"]}</td><td class="cr-where">{esc(c["where"])}</td></tr>' for c in D['creators'])
+
+CLIP={('captain','007 First Light'):'captain-007',('explorer','S.T.A.L.K.E.R. 2: Cost of Hope'):'explorer-stalker',('captain','High on Life 2'):'captain-hol2',
+ ('cloudual','GrimKeep'):'cloudual-grimkeep',('retro','GrimKeep'):'retro-grimkeep',('cloudual','EverRail'):'cloudual-everrail',('gem','Way of the Hunter 2'):'gem-wothunter2',('explorer','Tides of Tomorrow'):'explorer-tides'}
+import os
+seen=set(); picks=[]
+for t in D['top']:
+    k=(t['cr'],t['game'])
+    if t['cr'] in ('randy','04am') or k in seen or k not in CLIP or not os.path.exists(E+f'video/top/{CLIP[k]}.mp4'): continue
+    seen.add(k); picks.append((t,CLIP[k]))
+def clipcard(t,c,hidden=False):
+    ah=' aria-hidden="true" tabindex="-1"' if hidden else ''
+    return (f'<a class="clip" href="{esc(t["url"])}" target="_blank" rel="noopener"{ah}><img src="img/top/{c}.jpg" alt="" width="480" height="854" loading="lazy">'
+            f'<video muted loop playsinline preload="none" data-src="video/top/{c}.mp4" poster="img/top/{c}.jpg" aria-label="{esc(t["creator"])} on {esc(t["game"])}"></video>'
+            f'<span class="clip-info"><span class="clip-views">{fmt(t["views"])}</span><span class="clip-who"><img src="img/avatars/{t["cr"]}.jpg" alt="" width="24" height="24">{esc(t["creator"])}</span><span class="clip-game">{esc(t["game"])}</span></span></a>')
+CLIPS=''.join(clipcard(t,c) for t,c in picks)+''.join(clipcard(t,c,True) for t,c in picks)
+TEAM=''.join(f'<article class="member rv"><div class="member-pic"><img src="img/team/{m["id"]}.jpg" alt="{esc(m["name"])}" width="600" height="600" loading="lazy"></div><h3>{esc(m["name"])}</h3><p class="member-meta">{esc(m["meta"])}</p><p class="member-reach">{m["reach"].split(" ")[0]}<span>{m["reach"].split(" ",1)[1]}</span></p><p class="member-where">{esc(m["where"])}</p><a class="btn magnetic" href="{esc(m["kit"])}" target="_blank" rel="noopener"><span>Media kit</span></a></article>' for m in D['team'])
+print('clips',[c for t,c in picks])
 vm=S['views']/1e6
 out=open(T+'template.html').read()
-for k,v in {'%%ROWS%%':ROWS,'%%STUDIOS%%':STUD,'%%AGENCIES%%':AG,'%%BARS%%':bars,'%%SHARE%%':str(share),'%%TOPFEAT%%':topfeature,'%%TOPREST%%':toprest,'%%CRROWS%%':crrows,
+for k,v in {'%%ROWS%%':ROWS,'%%STUDIOS%%':STUD,'%%AGENCIES%%':AG,'%%BARS%%':bars,'%%SHARE%%':str(share),'%%CLIPS%%':CLIPS,'%%TEAM%%':TEAM,
  '%%CONTACT%%':CONTACT,'%%NCAMP%%':str(S['campaigns']),'%%NGAMES%%':str(S['games']),'%%VIEWS%%':f"{vm:.1f}",'%%NPOSTS%%':str(S['posts']),'%%NPART%%':str(S['partners']),'%%NSTUD%%':str(S['studios'])}.items():
     out=out.replace(k,v)
 assert '%%' not in out, out[out.index('%%')-40:out.index('%%')+40]
