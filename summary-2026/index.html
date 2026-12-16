@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Summary 2026 | Hello Nord</title>
+<meta name="description" content="Hello Nord's 2026 in review: 89 sponsored creator campaigns for 41 games, 33 studios and 16 agency partners, and 31.5M views on the sponsored posts.">
+<meta property="og:title" content="Summary 2026 | Hello Nord">
+<meta property="og:description" content="89 creator campaigns, 41 games, 31.5M views.">
+<link rel="icon" href="img/hn-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0f1c; --field:#111a2e; --field2:#16213a; --ink:#f2f5fb; --soft:#9eabc4; --dim:#56627c;
+  --accent:#49a3f5; --on-accent:#06101f; --inv:#eef2f9; --inv-ink:#0a0f1c;
+  --m:clamp(20px,3.2vw,48px); --gap:clamp(104px,14vw,224px);
+  --t-hero:clamp(64px,10.4vw,172px); --t-h2:clamp(40px,5.2vw,84px); --t-lead:clamp(20px,1.7vw,25px); --t-body:17px; --t-small:15px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:var(--t-body);line-height:1.5;-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+body{overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+::selection{background:var(--accent);color:var(--on-accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{padding-left:var(--m);padding-right:var(--m);max-width:1680px;margin-left:auto;margin-right:auto}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2vw,32px)}
+h2{font-size:var(--t-h2);font-weight:800;letter-spacing:-.035em;line-height:1;text-wrap:balance}
+.soft{color:var(--soft)}
+.lead{font-size:var(--t-lead);line-height:1.35;letter-spacing:-.01em;max-width:34ch}
+.small{font-size:var(--t-small);color:var(--soft)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+section{padding-top:var(--gap)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--accent);color:var(--on-accent);font-weight:700;font-size:var(--t-body);text-decoration:none;border-radius:999px;transition:transform .18s var(--ease),background-color .18s}
+.btn:hover{background:#6cb6f8;transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.link{font-weight:500;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px;transition:color .18s}
+.link:hover{color:var(--accent)}
+
+/* nav */
+.nav{position:absolute;inset:0 0 auto 0;display:flex;align-items:center;justify-content:space-between;padding:22px var(--m);z-index:5}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:18px;width:auto}
+.nav ul{display:flex;gap:clamp(16px,2.4vw,40px);list-style:none;align-items:center}
+.nav ul a{font-size:var(--t-small);font-weight:500;text-decoration:none;color:var(--soft);transition:color .18s}
+.nav ul a:hover{color:var(--ink)}
+.nav .btn{min-height:44px;font-size:var(--t-small);padding:0 18px;color:var(--on-accent)}
+.nav .btn:hover{color:var(--on-accent)}
+
+/* hero */
+.hero{min-height:100svh;padding:0;display:flex;flex-direction:column;justify-content:center;position:relative}
+.hero h1{font-size:var(--t-hero);font-weight:800;letter-spacing:-.045em;line-height:1;display:flex;align-items:flex-end;justify-content:center;gap:.16em;white-space:nowrap;padding:0 var(--m)}
+.frame{position:relative;width:.78em;height:1.04em;overflow:hidden;flex:none;margin-bottom:.02em;background:var(--field)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s var(--ease),transform 1.6s var(--ease)}
+.frame img.out{opacity:0;transform:scale(1.06)}
+.hero-foot{position:absolute;left:0;right:0;bottom:0;padding:0 var(--m) clamp(24px,4vh,44px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2vw,32px);align-items:end}
+.hero-cap{grid-column:1/5;font-size:var(--t-small);color:var(--soft)}
+.hero-cap b{color:var(--ink);font-weight:500}
+.hero-sub{grid-column:4/10;font-size:var(--t-lead);line-height:1.35;max-width:40ch}
+.hero-act{grid-column:10/13;display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+
+/* stats ledger */
+.stats .grid{align-items:center}
+.stats h2{grid-column:1/6}
+.stats h2 span{display:block}
+.ledger{grid-column:6/13;display:flex;flex-direction:column;gap:26px}
+.led{display:grid;grid-template-columns:2.15ch 1.9ch 1fr;align-items:baseline;font-size:var(--t-h2);font-weight:800;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums lining-nums}
+.led-w{text-align:right}
+.led-c{font-size:var(--t-body);font-weight:500;letter-spacing:0;line-height:1.35;color:var(--soft);padding-left:1.2rem;max-width:32ch}
+
+/* games by studio */
+.games-head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2vw,32px);align-items:end;margin-bottom:48px}
+.games-head h2{grid-column:1/8}
+.games-head .lead{grid-column:8/13}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 8px;border:0;border-radius:999px;background:var(--field);color:var(--ink);font:500 16px/1 Inter,system-ui,sans-serif;cursor:pointer;transition:background-color .18s,transform .18s var(--ease)}
+.chip[data-cr="all"]{padding-left:16px}
+.chip img{width:28px;height:28px;border-radius:50%}
+.chip:hover{background:var(--field2);transform:translateY(-2px)}
+.chip.is-on{background:var(--ink);color:var(--bg)}
+.filter-note{min-height:1.6em;font-size:var(--t-lead);font-weight:700;letter-spacing:-.01em;margin-bottom:40px}
+.studios{display:flex;flex-wrap:wrap;gap:56px 40px;align-items:flex-start}
+.studio{display:flex;flex-direction:column;gap:20px;max-width:100%}
+.studio-id{height:64px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:8px;transition:opacity .3s}
+.studio-name{font-size:var(--t-small);color:var(--soft)}
+.logo{width:auto;max-width:min(220px,100%)}
+.wordlogo{font-size:var(--t-lead);font-weight:800;letter-spacing:-.02em;line-height:1;white-space:nowrap}
+.studio-games{display:flex;flex-wrap:wrap;gap:24px 16px}
+.game{width:clamp(104px,9.2vw,136px);transition:opacity .35s var(--ease),filter .35s}
+.game img,.nocover{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:var(--field);transition:transform .25s var(--ease)}
+.game:hover img{transform:translateY(-4px)}
+.nocover{display:flex;align-items:flex-end;padding:12px;background:var(--field2)}
+.nocover span{font-weight:800;font-size:var(--t-body);line-height:1.1;letter-spacing:-.02em}
+.game figcaption{font-size:var(--t-body);line-height:1.25;margin-top:10px;color:var(--ink)}
+.filtering .game:not(.hit){opacity:.14;filter:grayscale(1)}
+.filtering .studio.miss .studio-id{opacity:.25}
+
+/* platforms */
+.plat{background:var(--field);margin-top:calc(var(--gap)*.6);padding:var(--gap) 0 calc(var(--gap)*.55)}
+.plat + .top{padding-top:calc(var(--gap)*.6)}
+.plat h2{max-width:16ch;margin-bottom:64px}
+.plat .grid{align-items:start}
+.plat .lead{grid-column:1/6}
+.plat .small{grid-column:1/6;margin-top:24px;max-width:46ch}
+.bars{grid-column:7/13;grid-row:1/3;display:flex;flex-direction:column;gap:34px}
+.bar-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.bar-name{font-size:var(--t-lead);font-weight:700;letter-spacing:-.01em}
+.bar-val{font-size:var(--t-lead);font-weight:800;font-variant-numeric:tabular-nums}
+.bar-track{height:20px;background:var(--field2)}
+.bar-fill{height:100%;width:var(--w);background:var(--soft);transform-origin:left;transition:transform 1.1s var(--ease)}
+.bar.lead .bar-fill{background:var(--ink)}
+.anim .bar:not(.in) .bar-fill{transform:scaleX(0)}
+.bar-note{color:var(--soft);margin-top:10px}
+
+/* most watched */
+.top h2{max-width:14ch;margin-bottom:64px}
+.top .grid{align-items:start}
+.feat{grid-column:1/6}
+.feat-img{width:100%;max-width:380px;aspect-ratio:3/4;overflow:hidden;background:var(--field)}
+.feat-img img{width:100%;height:100%;object-fit:cover}
+.feat-views{font-size:var(--t-h2);font-weight:800;letter-spacing:-.035em;line-height:1;margin-top:28px}
+.feat-title{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:var(--t-lead);font-weight:700;letter-spacing:-.01em;margin-top:14px}
+.feat-plat{color:var(--soft);margin-top:8px}
+.feat .watch{margin-top:18px;display:inline-block}
+.av{border-radius:50%;flex:none}
+.toplist{grid-column:7/13;list-style:none;display:flex;flex-direction:column;gap:28px}
+.toprow{display:grid;grid-template-columns:72px 1fr auto;gap:20px;align-items:center}
+.toprow-cover{width:72px;height:96px;object-fit:cover}
+.toprow-title{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:var(--t-body)}
+.toprow-plat{color:var(--soft);margin-top:6px}
+.toprow-end{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.toprow-views{font-size:var(--t-lead);font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.watch{font-size:var(--t-small);font-weight:700;color:var(--accent);text-decoration:underline;text-underline-offset:4px;transition:color .18s}
+.watch:hover{color:var(--ink)}
+
+/* creators */
+.cr h2{padding-left:3vw;max-width:14ch;margin-bottom:80px}
+.cr .grid{align-items:start}
+.cr .lead{grid-column:1/5}
+.crtable{grid-column:6/13;border-collapse:collapse;width:100%}
+.crtable th{font-size:var(--t-small);font-weight:500;color:var(--soft);text-align:left;padding:0 0 14px}
+.crtable td{padding:12px 0;vertical-align:middle}
+.crtable .num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;padding-right:clamp(12px,2vw,36px);width:1%}
+.crtable th.num{padding-right:clamp(12px,2vw,36px)}
+.cr-who{display:flex;align-items:center;gap:14px;font-weight:700}
+.cr-who img{border-radius:50%}
+.cr-who a{text-decoration:none;transition:color .18s}
+.cr-who a:hover{color:var(--accent)}
+.cr-where{color:var(--soft)}
+
+/* partners */
+.pt h2{margin-bottom:56px}
+.plist{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:44px 60px}
+.pl{opacity:.42;transition:opacity .4s var(--ease),transform .4s var(--ease)}
+.pl.lit,.pl:hover{opacity:1}
+.plogo{width:auto}
+.pt .lead{margin-top:72px;max-width:48ch}
+
+/* close */
+.close{background:var(--inv);color:var(--inv-ink);margin-top:var(--gap);padding:clamp(80px,12vh,140px) 0 0;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.close > .wrap{width:100%}
+.close .grid{align-items:start}
+.close h2{grid-column:1/8;max-width:13ch}
+.close .btn{margin-top:36px;background:var(--inv-ink);color:var(--inv)}
+.close .btn:hover{background:#1f2b47}
+.close-links{grid-column:10/13;list-style:none;display:flex;flex-direction:column;gap:12px}
+.close-links a{text-decoration:none;font-weight:500;transition:opacity .18s}
+.close-links a:hover{opacity:.6}
+.method{margin-top:clamp(120px,16vh,200px);padding:0 var(--m) 18px;display:flex;justify-content:space-between;gap:24px;font-size:var(--t-small);color:#4b5874;position:relative;z-index:1}
+.method p{max-width:70ch}
+.bigname{font-size:clamp(96px,20.5vw,400px);font-weight:800;letter-spacing:-.055em;line-height:.8;white-space:nowrap;padding-left:calc(var(--m) - .04em);transform:translateY(22%);margin-top:12px}
+
+/* motion */
+.anim .rv{opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease);transition-delay:var(--d,0ms)}
+.anim .rv.in{opacity:1;transform:none}
+.anim .shutter{clip-path:inset(100% 0 0 0);transition:clip-path .9s cubic-bezier(.7,0,.2,1)}
+.anim .shutter img{transform:scale(1.12);transition:transform 1.2s var(--ease)}
+.anim .shutter.in{clip-path:inset(0 0 0 0)}
+.anim .shutter.in img{transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .frame img{transition:none!important}
+}
+
+/* tablet */
+@media (max-width:1080px){
+  .nav ul li.opt{display:none}
+  .hero-cap{display:none}
+  .hero-sub{grid-column:1/8}
+  .hero-act{grid-column:8/13}
+  .stats h2{grid-column:1/13;margin-bottom:48px}
+  .ledger{grid-column:1/13}
+  .games-head h2,.games-head .lead{grid-column:1/13}
+  .games-head .lead{margin-top:20px}
+  .plat .lead,.plat .small,.bars{grid-column:1/13;grid-row:auto}
+  .bars{margin-top:48px}
+  .feat,.toplist{grid-column:1/13}
+  .toplist{margin-top:56px}
+  .cr .lead,.crtable{grid-column:1/13}
+  .crtable{margin-top:48px}
+  .close h2,.close-links{grid-column:1/13}
+  .close-links{margin-top:40px;flex-direction:row;flex-wrap:wrap;gap:20px}
+}
+/* phone */
+@media (max-width:700px){
+  :root{--t-body:16px}
+  .nav ul li:not(.keep){display:none}
+  .nav .btn{padding:0 14px}
+  .hero{justify-content:flex-start;padding-top:96px}
+  .hero h1{flex-direction:column;align-items:center;font-size:19vw;line-height:.92;gap:14px}
+  .frame{width:46vw;height:auto;aspect-ratio:3/4;margin:0}
+  .hero-foot{position:static;display:flex;flex-direction:column;align-items:stretch;gap:20px;padding-top:28px}
+  .hero-act{align-items:flex-start}
+  .led{grid-template-columns:2.15ch 1.3ch;font-size:15vw;row-gap:6px}
+  .led-c{grid-column:1/3;padding-left:0;font-size:15px}
+  .ledger{gap:28px}
+  .studios{gap:40px 24px}
+  .game{width:104px}
+  .game figcaption{font-size:15px}
+  .toprow{grid-template-columns:56px 1fr;row-gap:10px}
+  .toprow-cover{width:56px;height:75px}
+  .toprow-end{grid-column:2;flex-direction:row;align-items:baseline;gap:14px}
+  .cr h2{padding-left:0}
+  .crtable th:nth-child(4),.crtable td:nth-child(4){display:none}
+  .plogo{transform:scale(.82);transform-origin:left center}
+  .method{flex-direction:column}
+  .bigname{font-size:19.5vw}
+  .plist{gap:28px 32px}
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="https://hellonord.se"><img src="img/hn-wordmark.png" alt="Hello Nord" width="757" height="96"></a>
+  <nav aria-label="Sections"><ul>
+    <li><a href="#games">Games</a></li>
+    <li class="opt"><a href="#platforms">Platforms</a></li>
+    <li class="opt"><a href="#most-watched">Most watched</a></li>
+    <li><a href="#creators">Creators</a></li>
+    <li class="opt"><a href="#partners">Partners</a></li>
+    <li class="keep"><a class="btn" href="https://hellonord.se">Work with us</a></li>
+  </ul></nav>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="title">
+  <h1 id="title"><span>Summary</span><span class="frame" aria-hidden="true"><img id="c1" src="img/covers/titan-quest-2.jpg" alt="" width="300" height="400"><img id="c2" class="out" src="img/covers/titan-quest-2.jpg" alt="" width="300" height="400"></span><span>2026</span></h1>
+  <div class="hero-foot">
+    <p class="hero-cap" aria-live="off">In the frame: <b id="cap">Titan Quest II</b></p>
+    <p class="hero-sub">In 2026 Hello Nord's creators ran 89 sponsored campaigns for 41 games. The sponsored posts we can link to have been watched 31.5 million times on TikTok, Instagram, Facebook and YouTube.</p>
+    <div class="hero-act"><a class="btn" href="https://hellonord.se">Book our creators for 2027</a><a class="link" href="#games">See every game</a></div>
+  </div>
+</section>
+
+<section class="stats wrap" aria-labelledby="h-stats">
+  <div class="grid">
+    <h2 id="h-stats" class="rv"><span class="soft">Our year,</span><span>in numbers</span></h2>
+    <div class="ledger"><div class="led rv"><span class="led-w">31</span><span class="led-d">.5</span><span class="led-c">million views on 229 sponsored posts</span></div><div class="led rv"><span class="led-w">89</span><span class="led-d"></span><span class="led-c">sponsored creator campaigns</span></div><div class="led rv"><span class="led-w">41</span><span class="led-d"></span><span class="led-c">games, from early demos to launch day</span></div><div class="led rv"><span class="led-w">33</span><span class="led-d"></span><span class="led-c">studios and publishers</span></div><div class="led rv"><span class="led-w">16</span><span class="led-d"></span><span class="led-c">agency partners who brought us in</span></div><div class="led rv"><span class="led-w">10</span><span class="led-d"></span><span class="led-c">creators on the roster</span></div></div>
+  </div>
+</section>
+
+<section class="games wrap" id="games" aria-labelledby="h-games">
+  <div class="games-head">
+    <h2 id="h-games" class="rv">Every game we worked on</h2>
+    <p class="lead rv">Grouped by the studio or publisher behind it. Pick a creator to see the games they covered.</p>
+  </div>
+  <div class="chips rv" role="group" aria-label="Filter games by creator"><button class="chip is-on" data-cr="all" aria-pressed="true">All creators</button><button class="chip" data-cr="explorer" aria-pressed="false"><img src="img/avatars/explorer.jpg" alt="" width="28" height="28">Games Explorer</button><button class="chip" data-cr="gem" aria-pressed="false"><img src="img/avatars/gem.jpg" alt="" width="28" height="28">Gem Gaming Network</button><button class="chip" data-cr="captain" aria-pressed="false"><img src="img/avatars/captain.jpg" alt="" width="28" height="28">Captain Eggcellent</button><button class="chip" data-cr="retro" aria-pressed="false"><img src="img/avatars/retro.jpg" alt="" width="28" height="28">Retro For The First Time</button><button class="chip" data-cr="cloudual" aria-pressed="false"><img src="img/avatars/cloudual.jpg" alt="" width="28" height="28">Cloudual</button><button class="chip" data-cr="ettnix" aria-pressed="false"><img src="img/avatars/ettnix.jpg" alt="" width="28" height="28">Ettnix</button><button class="chip" data-cr="jaffe" aria-pressed="false"><img src="img/avatars/jaffe.jpg" alt="" width="28" height="28">David Jaffe</button><button class="chip" data-cr="randy" aria-pressed="false"><img src="img/avatars/randy.jpg" alt="" width="28" height="28">Randy Sulei</button><button class="chip" data-cr="rage" aria-pressed="false"><img src="img/avatars/rage.jpg" alt="" width="28" height="28">RageGamingVideos</button><button class="chip" data-cr="04am" aria-pressed="false"><img src="img/avatars/04am.jpg" alt="" width="28" height="28">04AM</button></div>
+  <p class="filter-note" id="note" aria-live="polite">41 games from 33 studios and publishers.</p>
+  <div class="studios" id="studios"><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/thq.png" alt="THQ Nordic" width="116" height="19" style="height:19px" loading="lazy"><span class="vh">THQ Nordic</span></div><div class="studio-games"><figure class="game" data-cr="captain cloudual ettnix explorer gem jaffe randy retro"><img src="img/covers/titan-quest-2.jpg" alt="Titan Quest II box art" width="300" height="400" loading="lazy"><figcaption>Titan Quest II</figcaption></figure><figure class="game" data-cr="captain cloudual explorer gem retro"><img src="img/covers/reanimal.jpg" alt="REANIMAL box art" width="300" height="400" loading="lazy"><figcaption>REANIMAL</figcaption></figure><figure class="game" data-cr="captain explorer gem randy"><img src="img/covers/tides-of-tomorrow.jpg" alt="Tides of Tomorrow box art" width="300" height="400" loading="lazy"><figcaption>Tides of Tomorrow</figcaption></figure><figure class="game" data-cr="04am captain explorer gem randy retro"><img src="img/covers/gothic-remake.jpg" alt="Gothic 1 Remake box art" width="300" height="400" loading="lazy"><figcaption>Gothic 1 Remake</figcaption></figure><figure class="game" data-cr="04am gem retro"><img src="img/covers/fatekeeper.jpg" alt="Fatekeeper box art" width="300" height="400" loading="lazy"><figcaption>Fatekeeper</figcaption></figure><figure class="game" data-cr="captain cloudual explorer gem jaffe retro"><img src="img/covers/expeditions-samurai.jpg" alt="Expeditions: Samurai box art" width="300" height="400" loading="lazy"><figcaption>Expeditions: Samurai</figcaption></figure><figure class="game" data-cr="cloudual explorer gem jaffe retro"><div class="nocover"><span>THQ Nordic Showcase</span></div><figcaption>THQ Nordic Showcase</figcaption></figure><figure class="game" data-cr="explorer retro"><img src="img/covers/the-guild.jpg" alt="The Guild: Europa 1410 box art" width="300" height="400" loading="lazy"><figcaption>The Guild: Europa 1410</figcaption></figure><figure class="game" data-cr="gem"><img src="img/covers/way-of-the-hunter-2.jpg" alt="Way of the Hunter 2 box art" width="300" height="400" loading="lazy"><figcaption>Way of the Hunter 2</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/owlcat.png" alt="Owlcat Games" width="46" height="50" style="height:50px" loading="lazy"><p class="studio-name">Owlcat Games</p></div><div class="studio-games"><figure class="game" data-cr="explorer"><img src="img/covers/blind-descent.jpg" alt="Blind Descent box art" width="300" height="400" loading="lazy"><figcaption>Blind Descent</figcaption></figure><figure class="game" data-cr="cloudual explorer"><img src="img/covers/rogue-trader.jpg" alt="Warhammer 40,000: Rogue Trader box art" width="300" height="400" loading="lazy"><figcaption>Warhammer 40,000: Rogue Trader</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/505-games.png" alt="505 Games" width="78" height="25" style="height:25px" loading="lazy"><span class="vh">505 Games</span></div><div class="studio-games"><figure class="game" data-cr="gem"><img src="img/covers/nivalis.jpg" alt="Nivalis box art" width="300" height="400" loading="lazy"><figcaption>Nivalis</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/aesir.png" alt="Aesir Interactive" width="42" height="38" style="height:38px" loading="lazy"><span class="vh">Aesir Interactive</span></div><div class="studio-games"><figure class="game" data-cr="cloudual"><img src="img/covers/everrail.jpg" alt="EverRail box art" width="300" height="400" loading="lazy"><figcaption>EverRail</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/amazon-games.png" alt="Amazon Games" width="121" height="18" style="height:18px" loading="lazy"><span class="vh">Amazon Games</span></div><div class="studio-games"><figure class="game" data-cr="explorer"><img src="img/covers/tomb-raider-loa.jpg" alt="Tomb Raider: Legacy of Atlantis box art" width="300" height="400" loading="lazy"><figcaption>Tomb Raider: Legacy of Atlantis</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/aniplex.png" alt="Aniplex" width="83" height="24" style="height:24px" loading="lazy"><span class="vh">Aniplex</span></div><div class="studio-games"><figure class="game" data-cr="gem"><img src="img/covers/fate-extra-record.jpg" alt="Fate/Extra Record box art" width="300" height="400" loading="lazy"><figcaption>Fate/Extra Record</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/bohemia.png" alt="Bohemia Interactive" width="70" height="27" style="height:27px" loading="lazy"><span class="vh">Bohemia Interactive</span></div><div class="studio-games"><figure class="game" data-cr="captain"><img src="img/covers/everwind.jpg" alt="Everwind box art" width="300" height="400" loading="lazy"><figcaption>Everwind</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/bonfire.png" alt="Bonfire Studios" width="101" height="20" style="height:20px" loading="lazy"><p class="studio-name">Bonfire Studios</p></div><div class="studio-games"><figure class="game" data-cr="explorer"><img src="img/covers/arkheron.jpg" alt="Arkheron box art" width="300" height="400" loading="lazy"><figcaption>Arkheron</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/daybreak.png" alt="Daybreak Games" width="108" height="19" style="height:19px" loading="lazy"><span class="vh">Daybreak Games</span></div><div class="studio-games"><figure class="game" data-cr="explorer"><img src="img/covers/aliens-fireteam-elite-2.jpg" alt="Aliens: Fireteam Elite 2 box art" width="300" height="400" loading="lazy"><figcaption>Aliens: Fireteam Elite 2</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/dlala.png" alt="Dlala Studios" width="46" height="50" style="height:50px" loading="lazy"><span class="vh">Dlala Studios</span></div><div class="studio-games"><figure class="game" data-cr="explorer"><img src="img/covers/murals.jpg" alt="Murals box art" width="300" height="400" loading="lazy"><figcaption>Murals</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/ea.png" alt="Electronic Arts" width="109" height="19" style="height:19px" loading="lazy"><span class="vh">Electronic Arts</span></div><div class="studio-games"><figure class="game" data-cr="captain"><img src="img/covers/battlefield-6.jpg" alt="Battlefield 6 box art" width="300" height="400" loading="lazy"><figcaption>Battlefield 6</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/epic.png" alt="Epic Games" width="43" height="50" style="height:50px" loading="lazy"><span class="vh">Epic Games</span></div><div class="studio-games"><figure class="game" data-cr="ettnix"><img src="img/covers/fortnite.jpg" alt="Fortnite box art" width="300" height="400" loading="lazy"><figcaption>Fortnite</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/funcom.png" alt="Funcom" width="32" height="50" style="height:50px" loading="lazy"><span class="vh">Funcom</span></div><div class="studio-games"><figure class="game" data-cr="captain gem jaffe"><img src="img/covers/dune-awakening.jpg" alt="Dune: Awakening box art" width="300" height="400" loading="lazy"><figcaption>Dune: Awakening</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/gsc.png" alt="GSC Game World" width="54" height="32" style="height:32px" loading="lazy"><span class="vh">GSC Game World</span></div><div class="studio-games"><figure class="game" data-cr="explorer"><img src="img/covers/stalker-2-coh.jpg" alt="S.T.A.L.K.E.R. 2: Cost of Hope box art" width="300" height="400" loading="lazy"><figcaption>S.T.A.L.K.E.R. 2: Cost of Hope</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/ioi.png" alt="IO Interactive" width="117" height="18" style="height:18px" loading="lazy"><span class="vh">IO Interactive</span></div><div class="studio-games"><figure class="game" data-cr="captain"><img src="img/covers/007-first-light.jpg" alt="007 First Light box art" width="300" height="400" loading="lazy"><figcaption>007 First Light</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/kakao.png" alt="Kakao Games" width="109" height="19" style="height:19px" loading="lazy"><span class="vh">Kakao Games</span></div><div class="studio-games"><figure class="game" data-cr="ettnix"><img src="img/covers/odin.jpg" alt="ODIN: Valhalla Rising box art" width="300" height="400" loading="lazy"><figcaption>ODIN: Valhalla Rising</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/keen.png" alt="Keen Games" width="42" height="38" style="height:38px" loading="lazy"><span class="vh">Keen Games</span></div><div class="studio-games"><figure class="game" data-cr="rage"><img src="img/covers/enshrouded.jpg" alt="Enshrouded box art" width="300" height="400" loading="lazy"><figcaption>Enshrouded</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/kwalee.png" alt="Kwalee" width="74" height="26" style="height:26px" loading="lazy"><span class="vh">Kwalee</span></div><div class="studio-games"><figure class="game" data-cr="ettnix"><img src="img/covers/luna-abyss.jpg" alt="Luna Abyss box art" width="300" height="400" loading="lazy"><figcaption>Luna Abyss</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/netease.png" alt="NetEase Games" width="73" height="26" style="height:26px" loading="lazy"><span class="vh">NetEase Games</span></div><div class="studio-games"><figure class="game" data-cr="captain"><img src="img/covers/where-winds-meet.jpg" alt="Where Winds Meet box art" width="300" height="400" loading="lazy"><figcaption>Where Winds Meet</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/next-genium.png" alt="Next Genium" width="194" height="17" style="height:17px" loading="lazy"><span class="vh">Next Genium</span></div><div class="studio-games"><figure class="game" data-cr="jaffe"><img src="img/covers/godreaper.jpg" alt="Godreaper box art" width="300" height="400" loading="lazy"><figcaption>Godreaper</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/north-beach.png" alt="North Beach Games" width="74" height="26" style="height:26px" loading="lazy"><span class="vh">North Beach Games</span></div><div class="studio-games"><figure class="game" data-cr="explorer gem"><img src="img/covers/stranded-deep-2.jpg" alt="Stranded Deep 2 box art" width="300" height="400" loading="lazy"><figcaption>Stranded Deep 2</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/pearl-abyss.png" alt="Pearl Abyss" width="145" height="17" style="height:17px" loading="lazy"><span class="vh">Pearl Abyss</span></div><div class="studio-games"><figure class="game" data-cr="captain"><img src="img/covers/crimson-desert-b.jpg" alt="Crimson Desert box art" width="300" height="400" loading="lazy"><figcaption>Crimson Desert</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/resolution.png" alt="Resolution Games" width="103" height="20" style="height:20px" loading="lazy"><span class="vh">Resolution Games</span></div><div class="studio-games"><figure class="game" data-cr="cloudual retro"><img src="img/covers/grimkeep.jpg" alt="GrimKeep box art" width="300" height="400" loading="lazy"><figcaption>GrimKeep</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><span class="logo wordlogo" style="--h:25px">RoyalCrow</span><span class="vh">RoyalCrow</span></div><div class="studio-games"><figure class="game" data-cr="gem"><img src="img/covers/waste-the-fallen.jpg" alt="Waste The Fallen box art" width="300" height="400" loading="lazy"><figcaption>Waste The Fallen</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/santa-barbara.png" alt="Santa Barbara Games" width="58" height="31" style="height:31px" loading="lazy"><p class="studio-name">Santa Barbara Games</p></div><div class="studio-games"><figure class="game" data-cr="cloudual explorer gem"><img src="img/covers/voidwood.jpg" alt="Voidwood box art" width="300" height="400" loading="lazy"><figcaption>Voidwood</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/sega.png" alt="SEGA" width="77" height="25" style="height:25px" loading="lazy"><span class="vh">SEGA</span></div><div class="studio-games"><figure class="game" data-cr="retro"><img src="img/covers/crazy-taxi.jpg" alt="Crazy Taxi: World Tour box art" width="300" height="400" loading="lazy"><figcaption>Crazy Taxi: World Tour</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/skystone.png" alt="Skystone Games" width="76" height="25" style="height:25px" loading="lazy"><span class="vh">Skystone Games</span></div><div class="studio-games"><figure class="game" data-cr="ettnix rage"><img src="img/covers/slashzero.jpg" alt="SlashZero box art" width="300" height="400" loading="lazy"><figcaption>SlashZero</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/squanch.png" alt="Squanch Games" width="54" height="32" style="height:32px" loading="lazy"><span class="vh">Squanch Games</span></div><div class="studio-games"><figure class="game" data-cr="captain"><img src="img/covers/high-on-life-2.jpg" alt="High on Life 2 box art" width="300" height="400" loading="lazy"><figcaption>High on Life 2</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/square-enix.png" alt="Square Enix" width="163" height="17" style="height:17px" loading="lazy"><span class="vh">Square Enix</span></div><div class="studio-games"><figure class="game" data-cr="captain"><img src="img/covers/ffxiv.jpg" alt="Final Fantasy XIV Online box art" width="300" height="400" loading="lazy"><figcaption>Final Fantasy XIV Online</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/techland.png" alt="Techland" width="74" height="26" style="height:26px" loading="lazy"><span class="vh">Techland</span></div><div class="studio-games"><figure class="game" data-cr="captain"><img src="img/covers/dying-light-the-beast.jpg" alt="Dying Light: The Beast box art" width="300" height="400" loading="lazy"><figcaption>Dying Light: The Beast</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><span class="logo wordlogo" style="--h:25px">Thera Interactive</span><span class="vh">Thera Interactive</span></div><div class="studio-games"><figure class="game" data-cr="ettnix"><img src="img/covers/world-of-sea-battle.jpg" alt="World of Sea Battle box art" width="300" height="400" loading="lazy"><figcaption>World of Sea Battle</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/ubisoft.png" alt="Ubisoft" width="42" height="39" style="height:39px" loading="lazy"><span class="vh">Ubisoft</span></div><div class="studio-games"><figure class="game" data-cr="retro"><img src="img/covers/rayman-legends-retold.jpg" alt="Rayman Legends Retold box art" width="300" height="400" loading="lazy"><figcaption>Rayman Legends Retold</figcaption></figure></div></div><div class="studio rv"><div class="studio-id"><img class="logo" src="img/logos/vertigo.png" alt="Vertigo Games" width="102" height="20" style="height:20px" loading="lazy"><span class="vh">Vertigo Games</span></div><div class="studio-games"><figure class="game" data-cr="gem randy"><img src="img/covers/arizona-sunshine.jpg" alt="Arizona Sunshine box art" width="300" height="400" loading="lazy"><figcaption>Arizona Sunshine</figcaption></figure></div></div></div>
+</section>
+
+<section class="plat" id="platforms" aria-labelledby="h-plat">
+  <div class="wrap">
+    <h2 id="h-plat" class="rv">TikTok drove 70% of the views</h2>
+    <div class="grid">
+      <p class="lead rv">Most campaigns went out as one short on several platforms at once. TikTok carried the year, Facebook averaged more views per post than Instagram, and YouTube adds dedicated videos and stream replays on top of the Shorts.</p>
+      <p class="small rv">Views on the 229 sponsored posts we have links for, counted on December 16, 2026.</p>
+      <div class="bars"><div class="bar rv lead"><div class="bar-top"><span class="bar-name">TikTok</span><span class="bar-val">22.2M</span></div><div class="bar-track"><div class="bar-fill" style="--w:100.0%"></div></div><p class="bar-note">60 posts, 370K views per post, 70% of all views</p></div><div class="bar rv"><div class="bar-top"><span class="bar-name">Instagram</span><span class="bar-val">3.5M</span></div><div class="bar-track"><div class="bar-fill" style="--w:15.7%"></div></div><p class="bar-note">59 posts, 59K views per post, 11% of all views</p></div><div class="bar rv"><div class="bar-top"><span class="bar-name">Facebook</span><span class="bar-val">3.2M</span></div><div class="bar-track"><div class="bar-fill" style="--w:14.4%"></div></div><p class="bar-note">36 posts, 89K views per post, 10% of all views</p></div><div class="bar rv"><div class="bar-top"><span class="bar-name">YouTube</span><span class="bar-val">2.6M</span></div><div class="bar-track"><div class="bar-fill" style="--w:11.8%"></div></div><p class="bar-note">74 posts, 35K views per post, 8% of all views</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="top wrap" id="most-watched" aria-labelledby="h-top">
+  <h2 id="h-top" class="rv">Most watched campaigns</h2>
+  <div class="grid">
+    <figure class="feat rv"><div class="feat-img shutter"><img src="img/covers/007-first-light.jpg" alt="007 First Light box art" width="300" height="400"></div>
+<figcaption><p class="feat-views">7.5M</p><p class="feat-title"><img class="av" src="img/avatars/captain.jpg" alt="" width="36" height="36">Captain Eggcellent<span class="soft"> on </span>007 First Light</p><p class="feat-plat">TikTok 5.8M, YouTube 1.4M, Facebook 178K, Instagram 148K</p><a class="watch" href="https://www.tiktok.com/@captaineggcellent/video/7658034283332029718" target="_blank" rel="noopener">Watch the post</a></figcaption></figure>
+    <ol class="toplist"><li class="toprow rv"><img class="toprow-cover" src="img/covers/stalker-2-coh.jpg" alt="S.T.A.L.K.E.R. 2: Cost of Hope box art" width="72" height="96" loading="lazy"><div class="toprow-main"><p class="toprow-title"><img class="av" src="img/avatars/explorer.jpg" alt="" width="28" height="28">Games Explorer<span class="soft"> on </span>S.T.A.L.K.E.R. 2: Cost of Hope</p><p class="toprow-plat">TikTok 6.9M, YouTube 8K, Instagram 5K</p></div><div class="toprow-end"><span class="toprow-views">6.9M</span><a class="watch" href="https://www.tiktok.com/@explorerdotgames/video/7678716021464632596" target="_blank" rel="noopener">Watch</a></div></li><li class="toprow rv"><img class="toprow-cover" src="img/covers/high-on-life-2.jpg" alt="High on Life 2 box art" width="72" height="96" loading="lazy"><div class="toprow-main"><p class="toprow-title"><img class="av" src="img/avatars/captain.jpg" alt="" width="28" height="28">Captain Eggcellent<span class="soft"> on </span>High on Life 2</p><p class="toprow-plat">Facebook 2.1M, Instagram 139K, TikTok 35K, YouTube 12K</p></div><div class="toprow-end"><span class="toprow-views">2.3M</span><a class="watch" href="https://www.facebook.com/share/r/1DdW1HYaKV/" target="_blank" rel="noopener">Watch</a></div></li><li class="toprow rv"><img class="toprow-cover" src="img/covers/grimkeep.jpg" alt="GrimKeep box art" width="72" height="96" loading="lazy"><div class="toprow-main"><p class="toprow-title"><img class="av" src="img/avatars/cloudual.jpg" alt="" width="28" height="28">Cloudual<span class="soft"> on </span>GrimKeep</p><p class="toprow-plat">TikTok 1.7M, Instagram 504K, Facebook 4K, YouTube 1K</p></div><div class="toprow-end"><span class="toprow-views">2.2M</span><a class="watch" href="https://www.tiktok.com/t/ZPLAdq92p/" target="_blank" rel="noopener">Watch</a></div></li><li class="toprow rv"><img class="toprow-cover" src="img/covers/grimkeep.jpg" alt="GrimKeep box art" width="72" height="96" loading="lazy"><div class="toprow-main"><p class="toprow-title"><img class="av" src="img/avatars/retro.jpg" alt="" width="28" height="28">Retro For The First Time<span class="soft"> on </span>GrimKeep</p><p class="toprow-plat">TikTok 1.1M, Instagram 247K, YouTube 3K</p></div><div class="toprow-end"><span class="toprow-views">1.4M</span><a class="watch" href="https://www.tiktok.com/@retroforthefirsttime/video/7714067272180059399" target="_blank" rel="noopener">Watch</a></div></li><li class="toprow rv"><img class="toprow-cover" src="img/covers/everrail.jpg" alt="EverRail box art" width="72" height="96" loading="lazy"><div class="toprow-main"><p class="toprow-title"><img class="av" src="img/avatars/cloudual.jpg" alt="" width="28" height="28">Cloudual<span class="soft"> on </span>EverRail</p><p class="toprow-plat">Facebook 601K, Instagram 509K, YouTube 139K, TikTok 38K</p></div><div class="toprow-end"><span class="toprow-views">1.3M</span><a class="watch" href="https://www.facebook.com/reel/1696098294937165" target="_blank" rel="noopener">Watch</a></div></li><li class="toprow rv"><img class="toprow-cover" src="img/covers/way-of-the-hunter-2.jpg" alt="Way of the Hunter 2 box art" width="72" height="96" loading="lazy"><div class="toprow-main"><p class="toprow-title"><img class="av" src="img/avatars/gem.jpg" alt="" width="28" height="28">Gem Gaming Network<span class="soft"> on </span>Way of the Hunter 2</p><p class="toprow-plat">TikTok 628K, Facebook 218K, Instagram 211K, YouTube 39K</p></div><div class="toprow-end"><span class="toprow-views">1.1M</span><a class="watch" href="https://www.tiktok.com/@gemgamingnetwork/video/7691775342339443999" target="_blank" rel="noopener">Watch</a></div></li><li class="toprow rv"><img class="toprow-cover" src="img/covers/arizona-sunshine.jpg" alt="Arizona Sunshine box art" width="72" height="96" loading="lazy"><div class="toprow-main"><p class="toprow-title"><img class="av" src="img/avatars/randy.jpg" alt="" width="28" height="28">Randy Sulei<span class="soft"> on </span>Arizona Sunshine</p><p class="toprow-plat">TikTok 741K, YouTube 22K, Instagram 18K</p></div><div class="toprow-end"><span class="toprow-views">781K</span><a class="watch" href="https://www.tiktok.com/@randysulei/video/7649121656815766805" target="_blank" rel="noopener">Watch</a></div></li></ol>
+  </div>
+</section>
+
+<section class="cr wrap" id="creators" aria-labelledby="h-cr">
+  <h2 id="h-cr" class="rv">Ten creators, one roster</h2>
+  <div class="grid">
+    <p class="lead rv">From launch Shorts to two hour streams and dedicated YouTube videos. Each creator only takes the games that fit their audience.</p>
+    <table class="crtable">
+      <thead><tr><th scope="col">Creator</th><th scope="col" class="num">Campaigns</th><th scope="col" class="num">Games</th><th scope="col">Where they post</th></tr></thead>
+      <tbody><tr class="rv"><td class="cr-who"><img src="img/avatars/explorer.jpg" alt="" width="44" height="44" loading="lazy"><a href="https://www.youtube.com/@explorerdotgames" target="_blank" rel="noopener">Games Explorer</a></td><td class="num">18</td><td class="num">16</td><td class="cr-where">TikTok, Instagram, YouTube, Facebook</td></tr><tr class="rv"><td class="cr-who"><img src="img/avatars/gem.jpg" alt="" width="44" height="44" loading="lazy"><a href="https://www.youtube.com/@gemgamingnetwork" target="_blank" rel="noopener">Gem Gaming Network</a></td><td class="num">16</td><td class="num">15</td><td class="cr-where">TikTok, Instagram, YouTube, Facebook</td></tr><tr class="rv"><td class="cr-who"><img src="img/avatars/captain.jpg" alt="" width="44" height="44" loading="lazy"><a href="https://www.youtube.com/@captaineggcellent" target="_blank" rel="noopener">Captain Eggcellent</a></td><td class="num">16</td><td class="num">14</td><td class="cr-where">YouTube, TikTok, Instagram, Facebook</td></tr><tr class="rv"><td class="cr-who"><img src="img/avatars/retro.jpg" alt="" width="44" height="44" loading="lazy"><a href="https://www.youtube.com/@RetroForTheFirstTime" target="_blank" rel="noopener">Retro For The First Time</a></td><td class="num">10</td><td class="num">10</td><td class="cr-where">TikTok, Instagram, YouTube, Facebook</td></tr><tr class="rv"><td class="cr-who"><img src="img/avatars/cloudual.jpg" alt="" width="44" height="44" loading="lazy"><a href="https://www.youtube.com/@Cloudual" target="_blank" rel="noopener">Cloudual</a></td><td class="num">9</td><td class="num">8</td><td class="cr-where">Instagram, TikTok, Facebook, YouTube</td></tr><tr class="rv"><td class="cr-who"><img src="img/avatars/ettnix.jpg" alt="" width="44" height="44" loading="lazy"><a href="https://www.youtube.com/@Ettnix" target="_blank" rel="noopener">Ettnix</a></td><td class="num">6</td><td class="num">6</td><td class="cr-where">Twitch, YouTube</td></tr><tr class="rv"><td class="cr-who"><img src="img/avatars/jaffe.jpg" alt="" width="44" height="44" loading="lazy"><a href="https://www.youtube.com/@DavidJaffeGames" target="_blank" rel="noopener">David Jaffe</a></td><td class="num">5</td><td class="num">5</td><td class="cr-where">YouTube, TikTok, Instagram, X</td></tr><tr class="rv"><td class="cr-who"><img src="img/avatars/randy.jpg" alt="" width="44" height="44" loading="lazy"><a href="https://www.youtube.com/channel/UC1BEWsyH1DwDA_8rNiCY3ug" target="_blank" rel="noopener">Randy Sulei</a></td><td class="num">5</td><td class="num">4</td><td class="cr-where">TikTok, Instagram, YouTube</td></tr><tr class="rv"><td class="cr-who"><img src="img/avatars/rage.jpg" alt="" width="44" height="44" loading="lazy"><a href="https://www.youtube.com/@RageGamingVideos" target="_blank" rel="noopener">RageGamingVideos</a></td><td class="num">2</td><td class="num">2</td><td class="cr-where">YouTube</td></tr><tr class="rv"><td class="cr-who"><img src="img/avatars/04am.jpg" alt="" width="44" height="44" loading="lazy"><a href="https://www.youtube.com/channel/UCSGGjRqTLBoAH2DyxfSLCmQ" target="_blank" rel="noopener">04AM</a></td><td class="num">2</td><td class="num">2</td><td class="cr-where">YouTube</td></tr></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="pt wrap" id="partners" aria-labelledby="h-pt">
+  <h2 id="h-pt" class="rv">Brought in by 16 agencies</h2>
+  <ul class="plist" id="plist"><li class="pl"><img class="plogo" src="img/logos/jmg.png" alt="JMG Brands &amp; Talents" width="127" height="27" style="height:27px" loading="lazy"><span class="vh">JMG Brands &amp; Talents</span></li><li class="pl"><img class="plogo" src="img/logos/player4.png" alt="Player-4" width="118" height="29" style="height:29px" loading="lazy"><span class="vh">Player-4</span></li><li class="pl"><img class="plogo" src="img/logos/lurkit.png" alt="Lurkit" width="138" height="26" style="height:26px" loading="lazy"><span class="vh">Lurkit</span></li><li class="pl"><img class="plogo" src="img/logos/wehype.png" alt="Wehype" width="66" height="44" style="height:44px" loading="lazy"><span class="vh">Wehype</span></li><li class="pl"><img class="plogo" src="img/logos/loaded.png" alt="Loaded" width="97" height="33" style="height:33px" loading="lazy"><span class="vh">Loaded</span></li><li class="pl"><img class="plogo" src="img/logos/mi-five.png" alt="Mi5 Communications" width="67" height="43" style="height:43px" loading="lazy"><span class="vh">Mi5 Communications</span></li><li class="pl"><img class="plogo" src="img/logos/gamesight.png" alt="Gamesight" width="63" height="45" style="height:45px" loading="lazy"><span class="vh">Gamesight</span></li><li class="pl"><img class="plogo" src="img/logos/the-path.png" alt="The Path" width="102" height="32" style="height:32px" loading="lazy"><span class="vh">The Path</span></li><li class="pl"><img class="plogo" src="img/logos/1minus1.png" alt="1minus1" width="58" height="65" style="height:65px" loading="lazy"><span class="vh">1minus1</span></li><li class="pl"><span class="plogo wordlogo" style="--h:32px">Aftershock Media Group</span><span class="vh">Aftershock Media Group</span></li><li class="pl"><img class="plogo" src="img/logos/black-soup.png" alt="Black Soup" width="92" height="34" style="height:34px" loading="lazy"><span class="vh">Black Soup</span></li><li class="pl"><img class="plogo" src="img/logos/bump.png" alt="BUMP" width="63" height="65" style="height:65px" loading="lazy"><span class="vh">BUMP</span></li><li class="pl"><img class="plogo" src="img/logos/cross-realm.png" alt="Cross Realm" width="151" height="24" style="height:24px" loading="lazy"><span class="vh">Cross Realm</span></li><li class="pl"><img class="plogo" src="img/logos/fourth-floor.png" alt="Fourth Floor Creative" width="58" height="65" style="height:65px" loading="lazy"><span class="vh">Fourth Floor Creative</span></li><li class="pl"><img class="plogo" src="img/logos/gameinfluencer.png" alt="GameInfluencer" width="89" height="35" style="height:35px" loading="lazy"><span class="vh">GameInfluencer</span></li><li class="pl"><span class="plogo wordlogo" style="--h:32px">Postmodern</span><span class="vh">Postmodern</span></li></ul>
+  <p class="lead rv">And booked directly by seven studios: 505 Games, Aesir Interactive, Kwalee, Next Genium, Owlcat Games, Santa Barbara Games and Skystone Games.</p>
+</section>
+</main>
+
+<footer class="close" aria-labelledby="h-close">
+  <div class="wrap grid">
+    <div style="grid-column:1/9">
+      <h2 id="h-close" class="rv">Let's plan 2027</h2>
+      <a class="btn rv" href="https://hellonord.se">Get in touch</a>
+    </div>
+    <ul class="close-links rv">
+      <li><a href="https://hellonord.se">hellonord.se</a></li>
+      <li><a href="#creators">Our creators</a></li>
+      <li><a href="#title">Back to the top</a></li>
+    </ul>
+  </div>
+  <div class="method"><p>Views counted on December 16, 2026 on 229 sponsored posts with public links. Livestreams and campaigns without a published link are not included.</p><p>Box art via IGDB. Box art and logos belong to their owners.</p></div>
+  <p class="bigname" aria-hidden="true">Hello Nord</p>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // entrances only on larger screens; phones get the content straight away
+  var anim = !reduce && window.matchMedia('(min-width: 701px)').matches && 'IntersectionObserver' in window;
+  if (anim) document.documentElement.classList.add('anim');
+  // entrances, staggered within each section
+  var els = document.querySelectorAll('.rv, .shutter');
+  document.querySelectorAll('section, footer').forEach(function(s){
+    s.querySelectorAll('.rv, .shutter').forEach(function(e,i){ e.style.setProperty('--d', Math.min(i,4)*60 + 'ms'); });
+  });
+  if (anim) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); }, {rootMargin:'0px 0px 12% 0px'});
+    els.forEach(function(e){ io.observe(e); });
+  } else { els.forEach(function(e){ e.classList.add('in'); }); }
+
+  // the frame in the title cycles through every game's box art
+  var covers = [["titan-quest-2", "Titan Quest II"], ["reanimal", "REANIMAL"], ["tides-of-tomorrow", "Tides of Tomorrow"], ["gothic-remake", "Gothic 1 Remake"], ["fatekeeper", "Fatekeeper"], ["expeditions-samurai", "Expeditions: Samurai"], ["the-guild", "The Guild: Europa 1410"], ["way-of-the-hunter-2", "Way of the Hunter 2"], ["blind-descent", "Blind Descent"], ["rogue-trader", "Warhammer 40,000: Rogue Trader"], ["nivalis", "Nivalis"], ["everrail", "EverRail"], ["tomb-raider-loa", "Tomb Raider: Legacy of Atlantis"], ["fate-extra-record", "Fate/Extra Record"], ["everwind", "Everwind"], ["arkheron", "Arkheron"], ["aliens-fireteam-elite-2", "Aliens: Fireteam Elite 2"], ["murals", "Murals"], ["battlefield-6", "Battlefield 6"], ["fortnite", "Fortnite"], ["dune-awakening", "Dune: Awakening"], ["stalker-2-coh", "S.T.A.L.K.E.R. 2: Cost of Hope"], ["007-first-light", "007 First Light"], ["odin", "ODIN: Valhalla Rising"], ["enshrouded", "Enshrouded"], ["luna-abyss", "Luna Abyss"], ["where-winds-meet", "Where Winds Meet"], ["godreaper", "Godreaper"], ["stranded-deep-2", "Stranded Deep 2"], ["crimson-desert-b", "Crimson Desert"], ["grimkeep", "GrimKeep"], ["waste-the-fallen", "Waste The Fallen"], ["voidwood", "Voidwood"], ["crazy-taxi", "Crazy Taxi: World Tour"], ["slashzero", "SlashZero"], ["high-on-life-2", "High on Life 2"], ["ffxiv", "Final Fantasy XIV Online"], ["dying-light-the-beast", "Dying Light: The Beast"], ["world-of-sea-battle", "World of Sea Battle"], ["rayman-legends-retold", "Rayman Legends Retold"], ["arizona-sunshine", "Arizona Sunshine"]], i = 0, a = document.getElementById('c1'), b = document.getElementById('c2'), cap = document.getElementById('cap');
+  covers.forEach(function(c){ var im = new Image(); im.src = 'img/covers/' + c[0] + '.jpg'; });
+  if (!reduce) setInterval(function(){
+    i = (i + 1) % covers.length;
+    b.src = 'img/covers/' + covers[i][0] + '.jpg';
+    b.classList.remove('out'); a.classList.add('out');
+    var t = a; a = b; b = t; cap.textContent = covers[i][1];
+  }, 1700);
+
+  // pick a creator, see their games
+  var CR = {"explorer": ["Games Explorer", 18, 16], "gem": ["Gem Gaming Network", 16, 15], "captain": ["Captain Eggcellent", 16, 14], "retro": ["Retro For The First Time", 10, 10], "cloudual": ["Cloudual", 9, 8], "ettnix": ["Ettnix", 6, 6], "jaffe": ["David Jaffe", 5, 5], "randy": ["Randy Sulei", 5, 4], "rage": ["RageGamingVideos", 2, 2], "04am": ["04AM", 2, 2]}, wrap = document.getElementById('studios'), note = document.getElementById('note'), first = note.textContent;
+  document.querySelectorAll('.chip').forEach(function(ch){
+    ch.addEventListener('click', function(){
+      var id = ch.dataset.cr;
+      document.querySelectorAll('.chip').forEach(function(x){ var on = x === ch; x.classList.toggle('is-on', on); x.setAttribute('aria-pressed', on); });
+      if (id === 'all') { wrap.classList.remove('filtering'); note.textContent = first; return; }
+      wrap.classList.add('filtering');
+      wrap.querySelectorAll('.studio').forEach(function(s){
+        var hit = 0;
+        s.querySelectorAll('.game').forEach(function(g){ var h = (' ' + g.dataset.cr + ' ').indexOf(' ' + id + ' ') > -1; g.classList.toggle('hit', h); hit += h; });
+        s.classList.toggle('miss', !hit);
+      });
+      var c = CR[id];
+      note.textContent = c[0] + ': ' + c[1] + (c[1] === 1 ? ' campaign' : ' campaigns') + ' across ' + c[2] + (c[2] === 1 ? ' game.' : ' games.');
+    });
+  });
+
+  // one partner lit at a time
+  var pl = document.querySelectorAll('#plist .pl'), k = 0;
+  if (reduce) pl.forEach(function(p){ p.classList.add('lit'); });
+  else { pl[0].classList.add('lit'); setInterval(function(){ pl[k].classList.remove('lit'); k = (k + 1) % pl.length; pl[k].classList.add('lit'); }, 1400); }
+})();
+</script>
+</body>
+</html>
