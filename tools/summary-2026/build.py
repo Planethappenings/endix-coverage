@@ -56,9 +56,11 @@ def clipcard(t,c,hidden=False):
 CLIPS=''.join(clipcard(t,c) for t,c in picks)+''.join(clipcard(t,c,True) for t,c in picks)
 TEAM=''.join(f'<article class="member rv"><div class="member-pic"><img src="img/team/{m["id"]}.jpg" alt="{esc(m["name"])}" width="600" height="600" loading="lazy"></div><h3>{esc(m["name"])}</h3><p class="member-reach">{m["reach"].split(" ")[0]}<span>{m["reach"].split(" ",1)[1]}</span></p><p class="member-meta">{esc(m["meta"])}</p><p class="member-where">{esc(m["where"])}</p><a class="btn magnetic" href="{esc(m["kit"])}" target="_blank" rel="noopener"><span>Media kit</span></a></article>' for m in D['team'])
 print('clips',[c for t,c in picks])
+HXLOGOS=''.join(f'<img src="img/logos/{x["id"]}.png" alt="">' for x in D['studios']+D['partners'] if x['id'] in L)
+print('hx logos',HXLOGOS.count('<img'))
 vm=S['views']/1e6
 out=open(T+'template.html').read()
-for k,v in {'%%ROWS%%':ROWS,'%%STUDIOS%%':STUD,'%%AGENCIES%%':AG,'%%BARS%%':bars,'%%SHARE%%':str(share),'%%CLIPS%%':CLIPS,'%%TALKROWS%%':TALKROWS,'%%TEAM%%':TEAM,
+for k,v in {'%%ROWS%%':ROWS,'%%STUDIOS%%':STUD,'%%AGENCIES%%':AG,'%%BARS%%':bars,'%%SHARE%%':str(share),'%%CLIPS%%':CLIPS,'%%HXLOGOS%%':HXLOGOS,'%%TEAM%%':TEAM,
  '%%CONTACT%%':CONTACT,'%%NCAMP%%':str(S['campaigns']),'%%NGAMES%%':str(S['games']),'%%VIEWS%%':f"{vm:.1f}",'%%NPOSTS%%':str(S['posts']),'%%NPART%%':str(S['partners']),'%%NSTUD%%':str(S['studios'])}.items():
     out=out.replace(k,v)
 assert '%%' not in out, out[out.index('%%')-40:out.index('%%')+40]

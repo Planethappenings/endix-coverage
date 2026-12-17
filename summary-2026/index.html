@@ -165,18 +165,36 @@ section{padding-top:var(--gap)}
 .method p{max-width:70ch}
 .bigname{font-size:clamp(96px,20.5vw,400px);font-weight:800;letter-spacing:-.055em;line-height:.8;white-space:nowrap;padding-left:calc(var(--m) - .04em);transform:translateY(22%);margin-top:12px}
 
-/* closing: let's talk, over a tilted wall of this year's box art */
+/* closing: studio logos race into the Hello Nord mark, explode, settle on "Let's talk 2027" (after joined.media) */
 .talk{position:relative;min-height:100svh;margin-top:var(--gap);padding:0;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#05080f;isolation:isolate}
-.talk-wall{position:absolute;left:50%;top:50%;width:170vw;display:flex;flex-direction:column;gap:22px;transform:translate(-50%,-50%) perspective(1400px) rotateX(22deg) rotateZ(-9deg);z-index:-2}
-.talk-row{display:flex;gap:22px;width:max-content;animation:slide var(--dur,80s) linear infinite}
-.talk-row img{width:clamp(110px,10vw,170px);aspect-ratio:3/4;object-fit:cover;border-radius:12px;flex:none}
-.talk-scrim{position:absolute;inset:0;z-index:-1;background:radial-gradient(circle clamp(260px,30vw,460px) at var(--mx,80%) var(--my,26%),rgba(5,8,15,.34),rgba(5,8,15,.88) 70%,rgba(5,8,15,.94))}
-@media (hover:none){.talk-scrim{background:rgba(5,8,15,.82)}}
+.hx{position:relative;height:190px;display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+.hx-stage{display:flex;align-items:center;gap:18px;will-change:transform}
+.hx-mark{display:inline-flex;flex:none;width:100px;height:84px}
+.hx-mark img{width:100%;height:100%;object-fit:contain}
+.hx-word img{display:block;height:58px;width:auto}
+.hx-run,.hx-slot{display:none}
+.hx-slot{width:240px;height:96px;align-items:center;justify-content:flex-end}
+.hx-slot img{width:100%;height:72px;object-fit:contain;object-position:right center}
+.hx.run .hx-final{display:none}
+.hx.run .hx-run{display:inline-flex}
+.hx.run .hx-slot{display:flex}
+.hx-flash{position:fixed;left:50%;top:50%;width:1000px;height:1000px;margin:-500px 0 0 -500px;z-index:50;border-radius:50%;background:radial-gradient(circle,#fff 0,rgba(185,220,252,.9) 18%,rgba(73,163,245,.55) 38%,rgba(73,163,245,0) 66%);opacity:0;transform:scale(.2);pointer-events:none}
+.hx.boom .hx-run{transition:transform .55s cubic-bezier(.5,0,.9,.4),filter .55s;transform:scale(7) rotate(90deg);filter:drop-shadow(0 0 30px #fff)}
+.hx.boom .hx-slot,.hx.boom .hx-word{transition:opacity .4s;opacity:0}
+.hx.flash .hx-flash{transition:opacity .25s ease-out,transform .5s ease-out;opacity:1;transform:scale(1.4)}
+.hx.settle .hx-flash{transition:opacity 1.4s ease-out,transform 1.4s ease-out;opacity:0;transform:scale(2)}
+.hx.settle .hx-final{animation:hxIn 1.1s cubic-bezier(.2,.7,.2,1) both}
+.hx.settle .hx-word{animation:hxFade .9s ease both}
+@keyframes hxIn{0%{opacity:0;transform:scale(2.4) rotate(-90deg)}100%{opacity:1;transform:none}}
+@keyframes hxFade{0%{opacity:0}100%{opacity:1}}
 .talk-in{position:relative;text-align:center;padding:0 var(--m)}
 .talk h2{font-size:clamp(64px,11vw,190px);letter-spacing:-.05em;line-height:.9;text-shadow:0 2px 40px rgba(5,8,15,.6)}
 .talk h2 span{display:inline-block}
-.anim .talk h2 span{transform:translateY(60%) rotate(4deg);opacity:0;transition:transform 1s var(--ease),opacity 1s var(--ease);transition-delay:var(--d,0ms)}
-.anim .talk.in h2 span{transform:none;opacity:1}
+.hx-on .talk h2 span{transform:translateY(60%) rotate(4deg);opacity:0;transition:transform 1s var(--ease),opacity 1s var(--ease);transition-delay:var(--d,0ms)}
+.hx-on .talk.done h2 span{transform:none;opacity:1}
+.hx-on .talk .talk-sub,.hx-on .talk .talk-act{opacity:0;transform:translateY(16px);transition:opacity .9s var(--ease) .4s,transform .9s var(--ease) .4s}
+.hx-on .talk .talk-act{transition-delay:.55s}
+.hx-on .talk.done .talk-sub,.hx-on .talk.done .talk-act{opacity:1;transform:none}
 .talk-sub{font-size:var(--t-lead);color:#c9d2e3;margin-top:28px}
 .talk-act{display:flex;align-items:center;justify-content:center;gap:26px;margin-top:40px;flex-wrap:wrap}
 .talk .btn{min-height:62px;padding:0 36px;font-size:18px}
@@ -205,7 +223,7 @@ section{padding-top:var(--gap)}
 .anim .hero h1 span{display:inline-block;transform:translateY(40%);opacity:0;animation:rise .9s var(--ease) forwards;animation-delay:var(--d,0ms)}
 @keyframes rise{to{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){
-  .row,.clips-row,.talk-row{animation:none}
+  .row,.clips-row{animation:none}
   .rows,.clips{overflow-x:auto}
   .btn,.btn span,.box img,.cell img{transition:none}
 }
@@ -256,8 +274,12 @@ section{padding-top:var(--gap)}
   .method{flex-direction:column}
   .bigname{font-size:19.5vw}
   .totop{bottom:20px;width:48px;height:48px}
-  .talk-wall{width:260vw;gap:12px}
-  .talk-row{gap:12px}
+  .hx{height:120px;margin-bottom:12px}
+  .hx-stage{gap:9px}
+  .hx-mark{width:44px;height:37px}
+  .hx-word img{height:24px}
+  .hx-slot{width:112px;height:56px}
+  .hx-slot img{height:40px}
   .talk h2{font-size:17vw}
   .talk-foot{bottom:18px}
 }
@@ -348,9 +370,17 @@ section{padding-top:var(--gap)}
   <div class="team spot-cards"><article class="member rv"><div class="member-pic"><img src="img/team/captain.jpg" alt="Captain Eggcellent" width="600" height="600" loading="lazy"></div><h3>Captain Eggcellent</h3><p class="member-reach">1.6M<span>followers</span></p><p class="member-meta">United Kingdom</p><p class="member-where">YouTube, TikTok, Instagram, Facebook</p><a class="btn magnetic" href="https://july.bio/CaptainEggcellent" target="_blank" rel="noopener"><span>Media kit</span></a></article><article class="member rv"><div class="member-pic"><img src="img/team/rage.jpg" alt="RageGamingVideos" width="600" height="600" loading="lazy"></div><h3>RageGamingVideos</h3><p class="member-reach">1.43M<span>subscribers</span></p><p class="member-meta">United Kingdom</p><p class="member-where">YouTube</p><a class="btn magnetic" href="https://july.bio/ragegamingvideos" target="_blank" rel="noopener"><span>Media kit</span></a></article><article class="member rv"><div class="member-pic"><img src="img/team/retro.jpg" alt="Retro For The First Time" width="600" height="600" loading="lazy"></div><h3>Retro For The First Time</h3><p class="member-reach">244K<span>followers</span></p><p class="member-meta">Canada</p><p class="member-where">TikTok, Instagram, YouTube, Facebook</p><a class="btn magnetic" href="https://july.bio/rftft" target="_blank" rel="noopener"><span>Media kit</span></a></article><article class="member rv"><div class="member-pic"><img src="img/team/explorer.jpg" alt="Games Explorer" width="600" height="600" loading="lazy"></div><h3>Games Explorer</h3><p class="member-reach">194K<span>followers</span></p><p class="member-meta">Australia</p><p class="member-where">TikTok, Instagram, YouTube, Facebook</p><a class="btn magnetic" href="https://july.bio/gamesexplorer" target="_blank" rel="noopener"><span>Media kit</span></a></article><article class="member rv"><div class="member-pic"><img src="img/team/ettnix.jpg" alt="Ettnix" width="600" height="600" loading="lazy"></div><h3>Ettnix</h3><p class="member-reach">168K<span>followers</span></p><p class="member-meta">Sweden</p><p class="member-where">Twitch, YouTube</p><a class="btn magnetic" href="https://july.bio/ettnix" target="_blank" rel="noopener"><span>Media kit</span></a></article><article class="member rv"><div class="member-pic"><img src="img/team/gem.jpg" alt="Gem Gaming Network" width="600" height="600" loading="lazy"></div><h3>Gem Gaming Network</h3><p class="member-reach">137K<span>followers</span></p><p class="member-meta">United States</p><p class="member-where">TikTok, Instagram, YouTube, Facebook</p><a class="btn magnetic" href="https://july.bio/gemgamingnetwork" target="_blank" rel="noopener"><span>Media kit</span></a></article><article class="member rv"><div class="member-pic"><img src="img/team/cloudual.jpg" alt="Cloudual" width="600" height="600" loading="lazy"></div><h3>Cloudual</h3><p class="member-reach">110K<span>followers</span></p><p class="member-meta">United States</p><p class="member-where">Instagram, TikTok, Facebook, YouTube</p><a class="btn magnetic" href="https://july.bio/cloudual" target="_blank" rel="noopener"><span>Media kit</span></a></article><article class="member rv"><div class="member-pic"><img src="img/team/jaffe.jpg" alt="David Jaffe" width="600" height="600" loading="lazy"></div><h3>David Jaffe</h3><p class="member-reach">66K<span>followers</span></p><p class="member-meta">Creator of God of War</p><p class="member-where">YouTube, TikTok, Instagram, X</p><a class="btn magnetic" href="https://july.bio/davidjaffe" target="_blank" rel="noopener"><span>Media kit</span></a></article></div>
 </section>
 <section class="talk" id="talk" aria-labelledby="h-talk">
-  <div class="talk-wall" aria-hidden="true"><div class="talk-row" style="--dur:90s"><img src="img/covers/arizona-sunshine.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/high-on-life-2.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/grimkeep.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/luna-abyss.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/dune-awakening.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/arkheron.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/nivalis.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/expeditions-samurai.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/titan-quest-2.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/arizona-sunshine.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/high-on-life-2.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/grimkeep.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/luna-abyss.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/dune-awakening.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/arkheron.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/nivalis.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/expeditions-samurai.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/titan-quest-2.jpg" alt="" width="300" height="400" loading="lazy"></div><div class="talk-row" style="--dur:70s"><img src="img/covers/rayman-legends-retold.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/slashzero.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/crimson-desert-b.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/enshrouded.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/fortnite.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/everwind.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/rogue-trader.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/fatekeeper.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/rayman-legends-retold.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/slashzero.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/crimson-desert-b.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/enshrouded.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/fortnite.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/everwind.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/rogue-trader.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/fatekeeper.jpg" alt="" width="300" height="400" loading="lazy"></div><div class="talk-row" style="--dur:110s"><img src="img/covers/world-of-sea-battle.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/crazy-taxi.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/stranded-deep-2.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/odin.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/battlefield-6.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/fate-extra-record.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/blind-descent.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/gothic-remake.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/world-of-sea-battle.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/crazy-taxi.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/stranded-deep-2.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/odin.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/battlefield-6.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/fate-extra-record.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/blind-descent.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/gothic-remake.jpg" alt="" width="300" height="400" loading="lazy"></div><div class="talk-row" style="--dur:80s"><img src="img/covers/dying-light-the-beast.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/voidwood.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/godreaper.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/007-first-light.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/murals.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/tomb-raider-loa.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/way-of-the-hunter-2.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/tides-of-tomorrow.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/dying-light-the-beast.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/voidwood.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/godreaper.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/007-first-light.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/murals.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/tomb-raider-loa.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/way-of-the-hunter-2.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/tides-of-tomorrow.jpg" alt="" width="300" height="400" loading="lazy"></div><div class="talk-row" style="--dur:100s"><img src="img/covers/ffxiv.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/waste-the-fallen.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/where-winds-meet.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/stalker-2-coh.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/aliens-fireteam-elite-2.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/everrail.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/the-guild.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/reanimal.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/ffxiv.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/waste-the-fallen.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/where-winds-meet.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/stalker-2-coh.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/aliens-fireteam-elite-2.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/everrail.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/the-guild.jpg" alt="" width="300" height="400" loading="lazy"><img src="img/covers/reanimal.jpg" alt="" width="300" height="400" loading="lazy"></div></div>
-  <div class="talk-scrim"></div>
   <div class="talk-in">
+    <div class="hx" aria-hidden="true">
+      <div class="hx-stage">
+        <span class="hx-slot"></span>
+        <span class="hx-mark hx-run"><img src="img/hn-icon.png" alt="" width="153" height="128"></span>
+        <span class="hx-mark hx-final"><img src="img/hn-icon.png" alt="" width="153" height="128"></span>
+        <span class="hx-word"><img src="img/hn-word.png" alt="" width="588" height="96"></span>
+      </div>
+      <div class="hx-flash"></div>
+      <template class="hx-logos"><img src="img/logos/thq.png" alt=""><img src="img/logos/owlcat.png" alt=""><img src="img/logos/505-games.png" alt=""><img src="img/logos/aesir.png" alt=""><img src="img/logos/amazon-games.png" alt=""><img src="img/logos/aniplex.png" alt=""><img src="img/logos/bohemia.png" alt=""><img src="img/logos/bonfire.png" alt=""><img src="img/logos/daybreak.png" alt=""><img src="img/logos/dlala.png" alt=""><img src="img/logos/ea.png" alt=""><img src="img/logos/epic.png" alt=""><img src="img/logos/funcom.png" alt=""><img src="img/logos/gsc.png" alt=""><img src="img/logos/ioi.png" alt=""><img src="img/logos/kakao.png" alt=""><img src="img/logos/keen.png" alt=""><img src="img/logos/kwalee.png" alt=""><img src="img/logos/netease.png" alt=""><img src="img/logos/next-genium.png" alt=""><img src="img/logos/north-beach.png" alt=""><img src="img/logos/pearl-abyss.png" alt=""><img src="img/logos/resolution.png" alt=""><img src="img/logos/santa-barbara.png" alt=""><img src="img/logos/sega.png" alt=""><img src="img/logos/skystone.png" alt=""><img src="img/logos/squanch.png" alt=""><img src="img/logos/square-enix.png" alt=""><img src="img/logos/techland.png" alt=""><img src="img/logos/ubisoft.png" alt=""><img src="img/logos/vertigo.png" alt=""><img src="img/logos/jmg.png" alt=""><img src="img/logos/player4.png" alt=""><img src="img/logos/lurkit.png" alt=""><img src="img/logos/wehype.png" alt=""><img src="img/logos/loaded.png" alt=""><img src="img/logos/mi-five.png" alt=""><img src="img/logos/gamesight.png" alt=""><img src="img/logos/the-path.png" alt=""><img src="img/logos/1minus1.png" alt=""><img src="img/logos/black-soup.png" alt=""><img src="img/logos/bump.png" alt=""><img src="img/logos/cross-realm.png" alt=""><img src="img/logos/fourth-floor.png" alt=""><img src="img/logos/gameinfluencer.png" alt=""></template>
+    </div>
     <h2 id="h-talk"><span>Let's</span> <span style="--d:90ms">talk</span> <span style="--d:180ms">2027</span></h2>
     <p class="talk-sub">Your next launch, in front of our creators' audiences.</p>
     <div class="talk-act"><a class="btn magnetic" href="https://hellonord.se"><span>Get in touch</span></a><a class="link" href="#team">See the talents</a></div>
@@ -418,8 +448,38 @@ window.addEventListener('DOMContentLoaded', function(){
   var els = document.querySelectorAll('.rv');
   document.querySelectorAll('section, footer').forEach(function(s){ s.querySelectorAll('.rv').forEach(function(e,i){ e.style.setProperty('--d', Math.min(i,4)*70 + 'ms'); }); });
   var talk = document.getElementById('talk');
-  if (anim) { var to = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { talk.classList.add('in'); to.disconnect(); } }); }, { threshold: .35 }); to.observe(talk); }
-  else talk.classList.add('in');
+  (function(){
+    var X = talk.querySelector('.hx');
+    if (reduce || !('IntersectionObserver' in window) || !X) { talk.classList.add('done'); return; }
+    document.documentElement.classList.add('hx-on');
+    var stage = X.querySelector('.hx-stage'), slot = X.querySelector('.hx-slot'), flash = X.querySelector('.hx-flash');
+    var pool = [].map.call(X.querySelector('.hx-logos').content.querySelectorAll('img'), function(t){ var im = new Image(); im.src = t.getAttribute('src'); im.alt = ''; im.decoding = 'sync'; im.style.display = 'none'; slot.appendChild(im); return im; });
+    var ready = Promise.all(pool.map(function(im){ return (im.decode ? im.decode() : Promise.resolve()).catch(function(){}); }));
+    var cur = null, running = false, amp = 0, raf = 0, timers = [];
+    function T(f, ms){ timers.push(setTimeout(f, ms)); }
+    function show(i){ if (cur) cur.style.display = 'none'; cur = pool[i]; cur.style.display = 'block'; }
+    function shake(){ var a = amp; stage.style.transform = a ? 'translate(' + ((Math.random()*2-1)*a) + 'px,' + ((Math.random()*2-1)*a) + 'px) rotate(' + ((Math.random()*2-1)*a*.25) + 'deg)' : ''; raf = requestAnimationFrame(shake); }
+    function reset(){ timers.forEach(clearTimeout); timers = []; cancelAnimationFrame(raf); amp = 0; stage.style.transform = ''; X.className = 'hx'; running = false; }
+    function play(){
+      if (running) return; running = true;
+      if (cur) { cur.style.display = 'none'; cur = null; }
+      X.className = 'hx run';
+      var N = pool.length, k = 0, d = 300;
+      raf = requestAnimationFrame(shake);
+      function step(){
+        if (k >= N) {
+          amp = 13; X.classList.add('boom');
+          T(function(){ var r = X.querySelector('.hx-run').getBoundingClientRect(); flash.style.left = (r.left + r.width/2) + 'px'; flash.style.top = (r.top + r.height/2) + 'px'; X.classList.add('flash'); }, 460);
+          T(function(){ cancelAnimationFrame(raf); amp = 0; stage.style.transform = ''; X.className = 'hx settle'; talk.classList.add('done'); }, 720);
+          T(function(){ running = false; }, 4200);
+          return;
+        }
+        show(k); var p = k / N; amp = p < .15 ? 0 : 1 + 11 * Math.pow(p, 2.2); k++; d = Math.max(80, d * .9); T(step, d);
+      }
+      ready.then(function(){ T(step, 400); });
+    }
+    new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting && e.intersectionRatio >= .6) play(); else if (!e.isIntersecting) reset(); }); }, { threshold: [0, .6] }).observe(X);
+  })();
   if (anim) { var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px 12% 0px' }); els.forEach(function(e){ io.observe(e); }); }
   else els.forEach(function(e){ e.classList.add('in'); });
 
@@ -456,8 +516,6 @@ window.addEventListener('DOMContentLoaded', function(){
   });
 
   // spotlight on the logo walls: lights the borders and logos near the cursor
-  talk.addEventListener('mousemove', function(e){ var r = talk.getBoundingClientRect(); talk.style.setProperty('--mx', (e.clientX - r.left) + 'px'); talk.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
-  talk.addEventListener('mouseleave', function(){ talk.style.removeProperty('--mx'); talk.style.removeProperty('--my'); });
   document.querySelectorAll('.member').forEach(function(c){
     c.addEventListener('mousemove', function(e){ var r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
     c.addEventListener('mouseleave', function(){ c.style.removeProperty('--mx'); c.style.removeProperty('--my'); });
