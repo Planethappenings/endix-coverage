@@ -1,13 +1,13 @@
-// Hello Nord, Summary 2026. Views counted December 16, 2026.
+// Hello Nord, Summary 2026. Views counted December 16, 2026 (Captain Eggcellent, Fate/Extra Record added December 21, 2026).
 var D = {
  "stats": {
-  "campaigns": 89,
+  "campaigns": 90,
   "games": 41,
   "studios": 33,
   "partners": 16,
   "creators": 10,
-  "views": 31465996,
-  "posts": 229
+  "views": 31822468,
+  "posts": 233
  },
  "studios": [
   {
@@ -184,6 +184,7 @@ var D = {
      "t": "Fate/Extra Record",
      "c": "fate-extra-record",
      "cr": [
+      "captain",
       "gem"
      ]
     }
@@ -662,30 +663,30 @@ var D = {
   {
    "id": "tiktok",
    "name": "TikTok",
-   "views": 22171904,
-   "posts": 60,
-   "avg": 369532
+   "views": 22440604,
+   "posts": 61,
+   "avg": 367879
   },
   {
    "id": "instagram",
    "name": "Instagram",
-   "views": 3491540,
-   "posts": 59,
-   "avg": 59179
+   "views": 3557240,
+   "posts": 60,
+   "avg": 59287
   },
   {
    "id": "facebook",
    "name": "Facebook",
-   "views": 3192879,
-   "posts": 36,
-   "avg": 88691
+   "views": 3205879,
+   "posts": 37,
+   "avg": 86645
   },
   {
    "id": "youtube",
    "name": "YouTube",
-   "views": 2609673,
-   "posts": 74,
-   "avg": 35266
+   "views": 2618745,
+   "posts": 75,
+   "avg": 34917
   }
  ],
  "top": [
