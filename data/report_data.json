@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "editions": [
   {
    "slug": "spring2026",
@@ -1045,8 +1045,8 @@
      "channel": "Captain Eggcellent",
      "url": "https://www.youtube.com/watch?v=GtrWdbFMWMA",
      "date": "2026-06-14",
-     "views": 116227.0,
-     "likes": 4473.0,
+     "views": 116674.0,
+     "likes": 4474.0,
      "type": "video",
      "category": "creator"
     },
@@ -1056,8 +1056,8 @@
      "channel": "Games Explorer",
      "url": "https://www.youtube.com/watch?v=tjFypSrsAZw",
      "date": "2026-05-12",
-     "views": 26580.0,
-     "likes": 1361.0,
+     "views": 26581.0,
+     "likes": 1362.0,
      "type": "short",
      "category": "creator"
     },
@@ -1067,7 +1067,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=FJKn4POvEbA",
      "date": "2026-05-22",
-     "views": 21305.0,
+     "views": 21313.0,
      "likes": 444.0,
      "type": "short",
      "category": "media"
@@ -1078,7 +1078,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=uPFbuojVCrQ",
      "date": "2026-05-23",
-     "views": 18138.0,
+     "views": 18140.0,
      "likes": 309.0,
      "type": "short",
      "category": "media"
@@ -1089,7 +1089,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=DYpdj0glhDc",
      "date": "2026-05-22",
-     "views": 11537.0,
+     "views": 11553.0,
      "likes": 236.0,
      "type": "short",
      "category": "media"
@@ -1112,7 +1112,7 @@
      "url": "https://www.youtube.com/watch?v=3qS7r-kzu6s",
      "date": "2026-05-14",
      "views": 10623.0,
-     "likes": 1398.0,
+     "likes": 1395.0,
      "type": "short",
      "category": "creator"
     },
@@ -1133,8 +1133,8 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=fYEUiGyCtD0",
      "date": "2026-05-22",
-     "views": 8193.0,
-     "likes": 351.0,
+     "views": 8196.0,
+     "likes": 350.0,
      "type": "short",
      "category": "media"
     },
@@ -1144,7 +1144,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=t1H8zKzHljA",
      "date": "2026-05-23",
-     "views": 7914.0,
+     "views": 7915.0,
      "likes": 241.0,
      "type": "short",
      "category": "media"
@@ -1155,10 +1155,21 @@
      "channel": "Rocky Tamil Gaming",
      "url": "https://www.youtube.com/watch?v=Bs7t-UZYaVA",
      "date": "2026-05-23",
-     "views": 7543.0,
-     "likes": 559.0,
+     "views": 7548.0,
+     "likes": 558.0,
      "type": "live",
      "category": "creator"
+    },
+    {
+     "edition": "spring2026",
+     "title": "Sea of Rifts - Official Demo Launch Trailer | Endix Showcase 2026",
+     "channel": "GameTrailers",
+     "url": "https://www.youtube.com/watch?v=zMBLqOW38aw",
+     "date": "2026-05-22",
+     "views": 6753.0,
+     "likes": 171.0,
+     "type": "short",
+     "category": "media"
     },
     {
      "edition": "spring2026",
@@ -1170,17 +1181,6 @@
      "likes": 603.0,
      "type": "short",
      "category": "creator"
-    },
-    {
-     "edition": "spring2026",
-     "title": "Sea of Rifts - Official Demo Launch Trailer | Endix Showcase 2026",
-     "channel": "GameTrailers",
-     "url": "https://www.youtube.com/watch?v=zMBLqOW38aw",
-     "date": "2026-05-22",
-     "views": 6720.0,
-     "likes": 171.0,
-     "type": "short",
-     "category": "media"
     },
     {
      "edition": "spring2026",
@@ -1199,7 +1199,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=fHpTd2pP-ko",
      "date": "2026-05-27",
-     "views": 6125.0,
+     "views": 6126.0,
      "likes": 259.0,
      "type": "short",
      "category": "media"
@@ -1210,7 +1210,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=ybI4roowaAk",
      "date": "2026-05-27",
-     "views": 6079.0,
+     "views": 6090.0,
      "likes": 165.0,
      "type": "short",
      "category": "media"
@@ -1221,7 +1221,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=kWFjoPT8Uis",
      "date": "2026-05-22",
-     "views": 5154.0,
+     "views": 5155.0,
      "likes": 139.0,
      "type": "short",
      "category": "media"
@@ -1232,7 +1232,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=VSFbyN_E_Sc",
      "date": "2026-05-27",
-     "views": 4820.0,
+     "views": 4838.0,
      "likes": 128.0,
      "type": "short",
      "category": "media"
@@ -1243,7 +1243,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=vbe9PvqO3PE",
      "date": "2026-05-22",
-     "views": 4602.0,
+     "views": 4606.0,
      "likes": 82.0,
      "type": "short",
      "category": "media"
@@ -1265,7 +1265,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=Yw5j_DabeXQ",
      "date": "2026-05-27",
-     "views": 4569.0,
+     "views": 4572.0,
      "likes": 83.0,
      "type": "short",
      "category": "media"
@@ -1298,8 +1298,8 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=NrQSbBRDhzo",
      "date": "2026-05-22",
-     "views": 4044.0,
-     "likes": 107.0,
+     "views": 4046.0,
+     "likes": 106.0,
      "type": "short",
      "category": "media"
     },
@@ -1320,7 +1320,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=FaZif5QcLno",
      "date": "2026-05-27",
-     "views": 3923.0,
+     "views": 3931.0,
      "likes": 97.0,
      "type": "short",
      "category": "media"
@@ -1342,7 +1342,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=YF15JgKeWIQ",
      "date": "2026-05-27",
-     "views": 3139.0,
+     "views": 3141.0,
      "likes": 57.0,
      "type": "short",
      "category": "media"
@@ -1375,7 +1375,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=8-DPNBiR2mw",
      "date": "2026-05-27",
-     "views": 2791.0,
+     "views": 2794.0,
      "likes": 71.0,
      "type": "short",
      "category": "media"
@@ -1386,7 +1386,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=XjkYKXSkkew",
      "date": "2026-05-27",
-     "views": 2770.0,
+     "views": 2773.0,
      "likes": 97.0,
      "type": "short",
      "category": "media"
@@ -1397,8 +1397,8 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=YjtQHEgTKeo",
      "date": "2026-05-27",
-     "views": 2619.0,
-     "likes": 56.0,
+     "views": 2628.0,
+     "likes": 57.0,
      "type": "short",
      "category": "media"
     },
@@ -1419,7 +1419,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=23QwH2L6rp4",
      "date": "2026-05-27",
-     "views": 2097.0,
+     "views": 2104.0,
      "likes": 54.0,
      "type": "short",
      "category": "media"
@@ -1474,7 +1474,7 @@
      "channel": "Nyanners VODs",
      "url": "https://www.youtube.com/watch?v=2iajma-9jYI",
      "date": "2026-05-26",
-     "views": 1685.0,
+     "views": 1690.0,
      "likes": 70.0,
      "type": "video",
      "category": "creator"
@@ -1540,7 +1540,7 @@
      "channel": "Virginia Leo",
      "url": "https://www.youtube.com/watch?v=nnY9ryH6l6I",
      "date": "2026-05-23",
-     "views": 1180.0,
+     "views": 1182.0,
      "likes": 9.0,
      "type": "short",
      "category": "creator"
@@ -1771,7 +1771,7 @@
      "channel": "VR 360°",
      "url": "https://www.youtube.com/watch?v=oqcSYofqTjo",
      "date": "2026-05-22",
-     "views": 464.0,
+     "views": 466.0,
      "likes": 5.0,
      "type": "video",
      "category": "creator"
@@ -1837,7 +1837,7 @@
      "channel": "Burst2Flame Games",
      "url": "https://www.youtube.com/watch?v=n9naCNKkypI",
      "date": "2026-05-23",
-     "views": 384.0,
+     "views": 386.0,
      "likes": 4.0,
      "type": "short",
      "category": "media"
@@ -1859,7 +1859,7 @@
      "channel": "Leo Games p/ CLTs [NÃO OFICIAL]",
      "url": "https://www.youtube.com/watch?v=TNzbsSZ99zM",
      "date": "2026-05-23",
-     "views": 304.0,
+     "views": 305.0,
      "likes": 32.0,
      "type": "video",
      "category": "creator"
@@ -1892,10 +1892,21 @@
      "channel": "Revista GRIND",
      "url": "https://www.youtube.com/watch?v=d_wwnFyW1CM",
      "date": "2026-05-10",
-     "views": 256.0,
+     "views": 258.0,
      "likes": 12.0,
      "type": "video",
      "category": "media"
+    },
+    {
+     "edition": "spring2026",
+     "title": "COOKY EXPLAINS ABOUT HAWAII'S VTUBER SCENE #VTuber #CookyUsagida #EndixExpo #Endix",
+     "channel": "Cooky Usagida Ch.【HI! VTuber Expo】CUZN",
+     "url": "https://www.youtube.com/watch?v=v_V84WaU5gU",
+     "date": "2026-05-25",
+     "views": 245.0,
+     "likes": 11.0,
+     "type": "short",
+     "category": "creator"
     },
     {
      "edition": "spring2026",
@@ -1906,17 +1917,6 @@
      "views": 242.0,
      "likes": 6.0,
      "type": "video",
-     "category": "creator"
-    },
-    {
-     "edition": "spring2026",
-     "title": "COOKY EXPLAINS ABOUT HAWAII'S VTUBER SCENE #VTuber #CookyUsagida #EndixExpo #Endix",
-     "channel": "Cooky Usagida Ch.【HI! VTuber Expo】CUZN",
-     "url": "https://www.youtube.com/watch?v=v_V84WaU5gU",
-     "date": "2026-05-25",
-     "views": 241.0,
-     "likes": 11.0,
-     "type": "short",
      "category": "creator"
     },
     {
@@ -1936,7 +1936,7 @@
      "channel": "Lucid Rain Studios",
      "url": "https://www.youtube.com/watch?v=BhJcrOpbhNw",
      "date": "2026-05-17",
-     "views": 228.0,
+     "views": 229.0,
      "likes": 9.0,
      "type": "short",
      "category": "media"
@@ -2251,22 +2251,22 @@
     },
     {
      "edition": "spring2026",
-     "title": "Never Be Alone - Trailer de anúncio da data de lançamento oficial Endix Showcase 2026",
-     "channel": "Soulslike",
-     "url": "https://www.youtube.com/watch?v=358kN174TJE",
+     "title": "Exploring ENDIX | Indie-cent Exposure checks out the digital gaming expo",
+     "channel": "Indie-cent Exposure",
+     "url": "https://www.youtube.com/watch?v=WaRv9JVv0SE",
      "date": "2026-05-22",
-     "views": 55.0,
+     "views": 56.0,
      "likes": 3.0,
      "type": "short",
      "category": "media"
     },
     {
      "edition": "spring2026",
-     "title": "Exploring ENDIX | Indie-cent Exposure checks out the digital gaming expo",
-     "channel": "Indie-cent Exposure",
-     "url": "https://www.youtube.com/watch?v=WaRv9JVv0SE",
+     "title": "Never Be Alone - Trailer de anúncio da data de lançamento oficial Endix Showcase 2026",
+     "channel": "Soulslike",
+     "url": "https://www.youtube.com/watch?v=358kN174TJE",
      "date": "2026-05-22",
-     "views": 54.0,
+     "views": 55.0,
      "likes": 3.0,
      "type": "short",
      "category": "media"
@@ -2834,6 +2834,17 @@
     },
     {
      "edition": "spring2026",
+     "title": "Forgery Craft - Trailer Oficial de Lançamento Endix Showcase 2026",
+     "channel": "Soulslike",
+     "url": "https://www.youtube.com/watch?v=1V6vxNPWskk",
+     "date": "2026-05-23",
+     "views": 13.0,
+     "likes": 0.0,
+     "type": "short",
+     "category": "media"
+    },
+    {
+     "edition": "spring2026",
      "title": "【ENDIX EXPO OFFICIAL CREATOR POV】PINK BUNNY MAGE IS YOUR TOUR GUIDE! (EARLY ACCESS) !endix",
      "channel": "Cooky Usagida Ch.【HI! VTuber Expo】CUZN",
      "url": "https://www.youtube.com/watch?v=vslDcVRvShQ",
@@ -2875,17 +2886,6 @@
      "likes": 3.0,
      "type": "live",
      "category": "creator"
-    },
-    {
-     "edition": "spring2026",
-     "title": "Forgery Craft - Trailer Oficial de Lançamento Endix Showcase 2026",
-     "channel": "Soulslike",
-     "url": "https://www.youtube.com/watch?v=1V6vxNPWskk",
-     "date": "2026-05-23",
-     "views": 12.0,
-     "likes": 0.0,
-     "type": "short",
-     "category": "media"
     },
     {
      "edition": "spring2026",
@@ -6758,6 +6758,20 @@
     },
     {
      "edition": "spring2026",
+     "date": "2026-05-22",
+     "outlet": "sohu.com",
+     "domain": "sohu.com",
+     "headline": "完全免费的数字游戏博览会 ENDIX 现已开幕，带来可玩 Demo、专题座谈会等丰富内容",
+     "url": "https://www.sohu.com/a/1026369728_122598898",
+     "country": "International",
+     "kind": "article",
+     "x_views": 0,
+     "source": "bing-fr-FR",
+     "language": "Chinese",
+     "uvm": 0
+    },
+    {
+     "edition": "spring2026",
      "date": "2026-05-21",
      "outlet": "Alienware Arena",
      "domain": "eu.alienwarearena.com",
@@ -9885,8 +9899,8 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=PvhY3m1CRFo",
      "date": "2026-11-07",
-     "views": 159397.0,
-     "likes": 1897.0,
+     "views": 159409.0,
+     "likes": 1898.0,
      "type": "short",
      "category": "media"
     },
@@ -9896,7 +9910,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=VnvmTjv9T8s",
      "date": "2026-11-05",
-     "views": 77186.0,
+     "views": 77189.0,
      "likes": 431.0,
      "type": "short",
      "category": "media"
@@ -9907,7 +9921,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=0atfhufyFsI",
      "date": "2026-11-10",
-     "views": 72036.0,
+     "views": 72037.0,
      "likes": 376.0,
      "type": "short",
      "category": "media"
@@ -9918,7 +9932,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=GsOpR0h0qUo",
      "date": "2026-11-07",
-     "views": 65282.0,
+     "views": 65331.0,
      "likes": 833.0,
      "type": "short",
      "category": "media"
@@ -9929,7 +9943,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=aCW-yiBAylE",
      "date": "2026-11-05",
-     "views": 55061.0,
+     "views": 55064.0,
      "likes": 193.0,
      "type": "short",
      "category": "media"
@@ -9940,8 +9954,8 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=BJHFFk9DFYc",
      "date": "2026-11-05",
-     "views": 50743.0,
-     "likes": 249.0,
+     "views": 50750.0,
+     "likes": 248.0,
      "type": "short",
      "category": "media"
     },
@@ -9951,7 +9965,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=c5GADDHEEro",
      "date": "2026-11-05",
-     "views": 46546.0,
+     "views": 46550.0,
      "likes": 262.0,
      "type": "short",
      "category": "media"
@@ -9962,7 +9976,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=joytmyqOXdQ",
      "date": "2026-11-05",
-     "views": 45033.0,
+     "views": 45036.0,
      "likes": 156.0,
      "type": "short",
      "category": "media"
@@ -9973,7 +9987,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=mnXKvoAqHco",
      "date": "2026-11-05",
-     "views": 40862.0,
+     "views": 40865.0,
      "likes": 148.0,
      "type": "short",
      "category": "media"
@@ -9984,7 +9998,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=ih3SotSus6I",
      "date": "2026-11-05",
-     "views": 38134.0,
+     "views": 38135.0,
      "likes": 159.0,
      "type": "short",
      "category": "media"
@@ -9995,7 +10009,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=ihqj5Yliyyg",
      "date": "2026-11-05",
-     "views": 36942.0,
+     "views": 36944.0,
      "likes": 123.0,
      "type": "short",
      "category": "media"
@@ -10006,7 +10020,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=oElX65KmbVo",
      "date": "2026-11-05",
-     "views": 34110.0,
+     "views": 34114.0,
      "likes": 121.0,
      "type": "short",
      "category": "media"
@@ -10017,7 +10031,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=xjKqVUshUaI",
      "date": "2026-11-05",
-     "views": 32535.0,
+     "views": 32536.0,
      "likes": 134.0,
      "type": "short",
      "category": "media"
@@ -10028,7 +10042,7 @@
      "channel": "CohhCarnage",
      "url": "https://www.youtube.com/watch?v=yCjDVjxOAnM",
      "date": "2026-11-07",
-     "views": 32517.0,
+     "views": 32520.0,
      "likes": 198.0,
      "type": "live",
      "category": "creator"
@@ -10039,7 +10053,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=QUOEmfZfPu8",
      "date": "2026-11-05",
-     "views": 31483.0,
+     "views": 31484.0,
      "likes": 91.0,
      "type": "short",
      "category": "media"
@@ -10050,7 +10064,7 @@
      "channel": "IGN",
      "url": "https://www.youtube.com/watch?v=JJLZLg_I08A",
      "date": "2026-11-05",
-     "views": 31035.0,
+     "views": 31037.0,
      "likes": 80.0,
      "type": "short",
      "category": "media"
@@ -10061,7 +10075,7 @@
      "channel": "CohhCarnage",
      "url": "https://www.youtube.com/watch?v=UG_m1ZLifGM",
      "date": "2026-11-07",
-     "views": 16504.0,
+     "views": 16505.0,
      "likes": 85.0,
      "type": "video",
      "category": "creator"
@@ -10072,7 +10086,7 @@
      "channel": "EL REA GAMING",
      "url": "https://www.youtube.com/watch?v=HjTMIqZKKyo",
      "date": "2026-11-01",
-     "views": 16095.0,
+     "views": 16096.0,
      "likes": 590.0,
      "type": "short",
      "category": "creator"
@@ -10083,7 +10097,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=k1L_iW0pusQ",
      "date": "2026-11-07",
-     "views": 14804.0,
+     "views": 14809.0,
      "likes": 192.0,
      "type": "short",
      "category": "media"
@@ -10094,7 +10108,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=N0ktLG98RI0",
      "date": "2026-11-05",
-     "views": 13777.0,
+     "views": 13779.0,
      "likes": 125.0,
      "type": "short",
      "category": "media"
@@ -10105,7 +10119,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=OpmGspIbZO0",
      "date": "2026-11-08",
-     "views": 13145.0,
+     "views": 13154.0,
      "likes": 113.0,
      "type": "short",
      "category": "media"
@@ -10116,7 +10130,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=reL84kUlvIo",
      "date": "2026-11-08",
-     "views": 11029.0,
+     "views": 11031.0,
      "likes": 95.0,
      "type": "short",
      "category": "media"
@@ -10127,7 +10141,7 @@
      "channel": "Rocky Tamil Gaming",
      "url": "https://www.youtube.com/watch?v=VI2ObrzmxjU",
      "date": "2026-11-08",
-     "views": 10961.0,
+     "views": 10963.0,
      "likes": 488.0,
      "type": "live",
      "category": "creator"
@@ -10149,7 +10163,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=tWXJF2LWlXo",
      "date": "2026-11-05",
-     "views": 10255.0,
+     "views": 10257.0,
      "likes": 75.0,
      "type": "short",
      "category": "media"
@@ -10160,8 +10174,8 @@
      "channel": "iTownGamePlay *Terror&Diversión*",
      "url": "https://www.youtube.com/watch?v=Lml7gpzThiQ",
      "date": "2026-11-06",
-     "views": 9633.0,
-     "likes": 286.0,
+     "views": 9689.0,
+     "likes": 285.0,
      "type": "live",
      "category": "creator"
     },
@@ -10171,7 +10185,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=o6K6BGavrFw",
      "date": "2026-11-05",
-     "views": 9437.0,
+     "views": 9438.0,
      "likes": 111.0,
      "type": "short",
      "category": "media"
@@ -10193,7 +10207,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=M_HEW8YUGPI",
      "date": "2026-11-05",
-     "views": 8024.0,
+     "views": 8025.0,
      "likes": 78.0,
      "type": "short",
      "category": "media"
@@ -10215,7 +10229,7 @@
      "channel": "Gamer Lisa",
      "url": "https://www.youtube.com/watch?v=_IJAmiF5n2Y",
      "date": "2026-10-26",
-     "views": 7848.0,
+     "views": 7852.0,
      "likes": 269.0,
      "type": "short",
      "category": "creator"
@@ -10226,8 +10240,8 @@
      "channel": "Captain Eggcellent But Shorter",
      "url": "https://www.youtube.com/watch?v=kIjxepEc638",
      "date": "2026-11-06",
-     "views": 7653.0,
-     "likes": 452.0,
+     "views": 7662.0,
+     "likes": 453.0,
      "type": "short",
      "category": "creator"
     },
@@ -10237,7 +10251,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=-nzigqTy3Ak",
      "date": "2026-11-05",
-     "views": 7523.0,
+     "views": 7525.0,
      "likes": 42.0,
      "type": "short",
      "category": "media"
@@ -10270,7 +10284,7 @@
      "channel": "GameTrailers",
      "url": "https://www.youtube.com/watch?v=dD-MUOMlI7A",
      "date": "2026-11-05",
-     "views": 6764.0,
+     "views": 6766.0,
      "likes": 49.0,
      "type": "short",
      "category": "media"
@@ -10336,7 +10350,7 @@
      "channel": "Dunkz",
      "url": "https://www.youtube.com/watch?v=NzcbcwtqRcQ",
      "date": "2026-10-23",
-     "views": 3670.0,
+     "views": 3671.0,
      "likes": 77.0,
      "type": "short",
      "category": "creator"
@@ -10369,7 +10383,7 @@
      "channel": "Nyanners VODs",
      "url": "https://www.youtube.com/watch?v=KD96CjQLfTM",
      "date": "2026-11-10",
-     "views": 2953.0,
+     "views": 2956.0,
      "likes": 45.0,
      "type": "video",
      "category": "creator"
@@ -10380,7 +10394,7 @@
      "channel": "TheDeepSift",
      "url": "https://www.youtube.com/watch?v=NiQ8WtueylQ",
      "date": "2026-11-02",
-     "views": 2627.0,
+     "views": 2628.0,
      "likes": 43.0,
      "type": "short",
      "category": "creator"
@@ -10743,7 +10757,7 @@
      "channel": "Mutch Games",
      "url": "https://www.youtube.com/watch?v=iZFrhH1W38M",
      "date": "2026-11-09",
-     "views": 755.0,
+     "views": 756.0,
      "likes": 17.0,
      "type": "video",
      "category": "creator"
@@ -11502,7 +11516,7 @@
      "channel": "SillySandyAJ",
      "url": "https://www.youtube.com/watch?v=BLgSiUybtdQ",
      "date": "2026-12-12",
-     "views": 38.0,
+     "views": 40.0,
      "likes": 1.0,
      "type": "short",
      "category": "creator"
@@ -11795,6 +11809,17 @@
     },
     {
      "edition": "fall2026",
+     "title": "THE BEST AND ONLY DIGITAL EXPO YOU WILL EVER NEED TO SEE!",
+     "channel": "ChillaFrost",
+     "url": "https://www.youtube.com/watch?v=-qwLsgbs-QI",
+     "date": "2026-11-07",
+     "views": 17.0,
+     "likes": 0.0,
+     "type": "video",
+     "category": "creator"
+    },
+    {
+     "edition": "fall2026",
      "title": "E3 But As A Video Game?? | Endix Expo November 6-8 2026",
      "channel": "HARDHEAD7WD",
      "url": "https://www.youtube.com/watch?v=8etCtuvPfLQ",
@@ -11836,17 +11861,6 @@
      "likes": 0.0,
      "type": "short",
      "category": "media"
-    },
-    {
-     "edition": "fall2026",
-     "title": "THE BEST AND ONLY DIGITAL EXPO YOU WILL EVER NEED TO SEE!",
-     "channel": "ChillaFrost",
-     "url": "https://www.youtube.com/watch?v=-qwLsgbs-QI",
-     "date": "2026-11-07",
-     "views": 16.0,
-     "likes": 0.0,
-     "type": "video",
-     "category": "creator"
     },
     {
      "edition": "fall2026",
@@ -11905,6 +11919,17 @@
     },
     {
      "edition": "fall2026",
+     "title": "Last Chance to Find Saraab at ENDIX! 👻 #Shorts",
+     "channel": "Rooted Elevation Games",
+     "url": "https://www.youtube.com/watch?v=lwb6ljZ22Zk",
+     "date": "2026-11-08",
+     "views": 11.0,
+     "likes": 0.0,
+     "type": "short",
+     "category": "media"
+    },
+    {
+     "edition": "fall2026",
      "title": "Chroma tower na Endix 2026! | #hubdojeffz em #Twitch",
      "channel": "Jeff | Hub do Jeffz",
      "url": "https://www.youtube.com/watch?v=skv7MAI3esQ",
@@ -11946,17 +11971,6 @@
      "likes": 0.0,
      "type": "live",
      "category": "creator"
-    },
-    {
-     "edition": "fall2026",
-     "title": "Last Chance to Find Saraab at ENDIX! 👻 #Shorts",
-     "channel": "Rooted Elevation Games",
-     "url": "https://www.youtube.com/watch?v=lwb6ljZ22Zk",
-     "date": "2026-11-08",
-     "views": 10.0,
-     "likes": 0.0,
-     "type": "short",
-     "category": "media"
     },
     {
      "edition": "fall2026",
@@ -12389,6 +12403,17 @@
     },
     {
      "edition": "fall2026",
+     "title": "Endix - Official Fall Update Trailer",
+     "channel": "GAME PLUS : Indie Game News",
+     "url": "https://www.youtube.com/watch?v=JUsKos9V1L8",
+     "date": "2026-12-21",
+     "views": 3.0,
+     "likes": 0.0,
+     "type": "short",
+     "category": "media"
+    },
+    {
+     "edition": "fall2026",
      "title": "Project ReMind | Official Demo Launch Trailer | Endix Expo Fall 2026 | 4K",
      "channel": "PLAYREGION",
      "url": "https://www.youtube.com/watch?v=1V-gfQIQHgY",
@@ -12503,17 +12528,6 @@
      "channel": "GamesParade",
      "url": "https://www.youtube.com/watch?v=yWMs1VOv5xc",
      "date": "2026-11-19",
-     "views": 2.0,
-     "likes": 0.0,
-     "type": "short",
-     "category": "media"
-    },
-    {
-     "edition": "fall2026",
-     "title": "Endix - Official Fall Update Trailer",
-     "channel": "GAME PLUS : Indie Game News",
-     "url": "https://www.youtube.com/watch?v=JUsKos9V1L8",
-     "date": "2026-12-21",
      "views": 2.0,
      "likes": 0.0,
      "type": "short",
