@@ -1,9 +1,9 @@
-// Hello Nord, Summary 2026. Views counted December 16, 2026 (Captain Eggcellent, Fate/Extra Record added December 21, 2026).
+// Hello Nord, Summary 2026. Views counted December 16, 2026 (Captain Eggcellent, Fate/Extra Record added December 21, 2026; Ettnix, Clash Royale added December 29, 2026).
 var D = {
  "stats": {
-  "campaigns": 90,
-  "games": 41,
-  "studios": 33,
+  "campaigns": 91,
+  "games": 42,
+  "studios": 34,
   "partners": 16,
   "creators": 10,
   "views": 31822468,
@@ -520,6 +520,20 @@ var D = {
    ]
   },
   {
+   "id": "supercell",
+   "name": "Supercell",
+   "logo": true,
+   "games": [
+    {
+     "t": "Clash Royale",
+     "c": "clash-royale",
+     "cr": [
+      "ettnix"
+     ]
+    }
+   ]
+  },
+  {
    "id": "techland",
    "name": "Techland",
    "logo": true,
@@ -623,8 +637,8 @@ var D = {
    "name": "Ettnix",
    "url": "https://www.youtube.com/@Ettnix",
    "where": "Twitch, YouTube",
-   "campaigns": 6,
-   "games": 6
+   "campaigns": 7,
+   "games": 7
   },
   {
    "id": "jaffe",
@@ -1183,6 +1197,10 @@ var D = {
    700,
    72
   ],
+  "supercell": [
+   270,
+   220
+  ],
   "techland": [
    639,
    220
@@ -1321,5 +1339,8 @@ var D = {
    "where": "YouTube, TikTok, Instagram, X",
    "kit": "https://july.bio/davidjaffe"
   }
- ]
+ ],
+ "coverurl": {
+  "clash-royale": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobb48.jpg"
+ }
 };

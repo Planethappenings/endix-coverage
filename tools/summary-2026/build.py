@@ -7,6 +7,9 @@ def fmt(n):
     if n>=1e6: return f"{n/1e6:.1f}M"
     if n>=1e3: return f"{round(n/1e3)}K"
     return str(n)
+import os
+CU=D.get('coverurl',{})
+def cov(c): return f'img/covers/{c}.jpg' if os.path.exists(E+f'img/covers/{c}.jpg') else CU[c]
 L=D['logos']
 def logo(id,name,base):
     if id not in L: return f'<span class="wordlogo">{esc(name)}</span>'
@@ -22,11 +25,11 @@ rows=[[],[],[]]
 for i,g in enumerate(games): rows[i%3].append(g)
 durs=['74s','92s','66s']
 def boxes(lst,hidden=False):
-    return ''.join(f'<div class="box"{" aria-hidden=\"true\"" if hidden else ""}><img src="img/covers/{g["c"]}.jpg" alt="{"" if hidden else esc(g["t"])}" width="300" height="400" loading="lazy"></div>' for g in lst)
+    return ''.join(f'<div class="box"{" aria-hidden=\"true\"" if hidden else ""}><img src="{cov(g["c"])}" alt="{"" if hidden else esc(g["t"])}" width="300" height="400" loading="lazy"></div>' for g in lst)
 trows=[[],[],[],[],[]]
 for i,g in enumerate(games[::-1]): trows[i%5].append(g)
 tdurs=['90s','70s','110s','80s','100s']
-TALKROWS=''.join(f'<div class="talk-row" style="--dur:{tdurs[k]}">'+''.join(f'<img src="img/covers/{g["c"]}.jpg" alt="" width="300" height="400" loading="lazy">' for g in r+r)+'</div>' for k,r in enumerate(trows))
+TALKROWS=''.join(f'<div class="talk-row" style="--dur:{tdurs[k]}">'+''.join(f'<img src="{cov(g["c"])}" alt="" width="300" height="400" loading="lazy">' for g in r+r)+'</div>' for k,r in enumerate(trows))
 ROWS=''.join(f'<div class="row" style="--dur:{durs[k]}">{boxes(r)}{boxes(r,True)}</div>' for k,r in enumerate(rows))
 STUD=''.join(f'<div class="cell">{logo(s["id"],s["name"],50)}</div>' for s in sorted(D['studios'],key=lambda s:s['name'].lower()))
 AG=''.join(f'<div class="cell">{logo(p["id"],p["name"],60)}</div>' for p in D['partners'])
@@ -35,8 +38,8 @@ bars=''.join(f'<div class="bar rv{" top1" if i==0 else ""}"><div class="bar-top"
 share=round(P[0]['views']/tot*100)
 Tp=D['top']; t0=Tp[0]
 def platline(pl): return ', '.join(f'{n} {fmt(v)}' for n,v in pl)
-toprest=''.join(f'<li class="toprow rv"><img class="toprow-cover" src="img/covers/{t["cover"]}.jpg" alt="{esc(t["game"])} box art" width="72" height="96" loading="lazy"><div class="toprow-main"><p class="toprow-title"><img class="av" src="img/avatars/{t["cr"]}.jpg" alt="" width="28" height="28">{esc(t["creator"])}<span class="soft"> on </span>{esc(t["game"])}</p><p class="toprow-plat">{platline(t["plat"])}</p></div><div class="toprow-end"><span class="toprow-views">{fmt(t["views"])}</span><a class="watch" href="{esc(t["url"])}" target="_blank" rel="noopener">Watch</a></div></li>' for t in Tp[1:])
-topfeature=f'''<figure class="feat rv"><div class="feat-img"><img src="img/covers/{t0["cover"]}.jpg" alt="{esc(t0["game"])} box art" width="300" height="400"></div>
+toprest=''.join(f'<li class="toprow rv"><img class="toprow-cover" src="{cov(t["cover"])}" alt="{esc(t["game"])} box art" width="72" height="96" loading="lazy"><div class="toprow-main"><p class="toprow-title"><img class="av" src="img/avatars/{t["cr"]}.jpg" alt="" width="28" height="28">{esc(t["creator"])}<span class="soft"> on </span>{esc(t["game"])}</p><p class="toprow-plat">{platline(t["plat"])}</p></div><div class="toprow-end"><span class="toprow-views">{fmt(t["views"])}</span><a class="watch" href="{esc(t["url"])}" target="_blank" rel="noopener">Watch</a></div></li>' for t in Tp[1:])
+topfeature=f'''<figure class="feat rv"><div class="feat-img"><img src="{cov(t0["cover"])}" alt="{esc(t0["game"])} box art" width="300" height="400"></div>
 <figcaption><p class="feat-views">{fmt(t0["views"])}</p><p class="feat-title"><img class="av" src="img/avatars/{t0["cr"]}.jpg" alt="" width="36" height="36">{esc(t0["creator"])}<span class="soft"> on </span>{esc(t0["game"])}</p><p class="feat-plat">{platline(t0["plat"])}</p><a class="watch" href="{esc(t0["url"])}" target="_blank" rel="noopener">Watch the post</a></figcaption></figure>'''
 crrows=''.join(f'<tr class="rv"><td class="cr-who"><img src="img/avatars/{c["id"]}.jpg" alt="" width="44" height="44" loading="lazy"><a href="{esc(c["url"])}" target="_blank" rel="noopener">{esc(c["name"])}</a></td><td class="num">{c["campaigns"]}</td><td class="num">{c["games"]}</td><td class="cr-where">{esc(c["where"])}</td></tr>' for c in D['creators'])
 
